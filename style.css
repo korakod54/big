@@ -67,3 +67,14 @@ input[type=search]{flex:1}select{max-width:48%}
 .hr b{font:700 .95rem var(--num);text-align:center}.hr .t2{text-align:right}.hr .dt{color:var(--mute)}
 .leg{font-size:.72rem;color:var(--mute);display:flex;gap:12px}
 .leg i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px}
+
+#leagues button{display:flex;align-items:center;gap:6px}
+#leagues img{width:16px;height:16px;object-fit:contain;background:#fff;border-radius:3px;padding:1px}
+#leagues small{color:var(--mute);font-size:.7rem}
+.chips button.on small{color:inherit;opacity:.7}
+.lg2{font-size:.68rem;color:var(--mute);font-weight:400}
+.fr{display:grid;grid-template-columns:1fr 92px 1fr;align-items:center;text-align:center;padding:3px 0;border-top:1px solid var(--line)}
+.fr em{font-style:normal;font-size:.72rem;color:var(--mute)}
+.fr span{font:700 1rem var(--num)}
+.why{display:grid;gap:3px;padding:8px 10px;border-radius:6px;background:var(--bg);font-size:.8rem}
+.q{font-size:.72rem;color:var(--mute)}
