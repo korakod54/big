@@ -1,39 +1,44 @@
-
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Football Predictor | คาดการณ์สกอร์ & สูง-ต่ำ</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16231c">
+<meta property="og:title" content="วิเคราะห์บอลด้วยสถิติ">
+<meta property="og:description" content="ความน่าจะเป็นผลบอล สกอร์ สูง-ต่ำ พร้อมผลจริงและความแม่นยำของโมเดล">
+<title>ลูกหนัง · วิเคราะห์บอลด้วยสถิติ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="header">
-    <div class="container">
-      <h1>⚽ AI Football Predictor</h1>
-      <p class="subtitle">วิเคราะห์ความน่าจะเป็นด้วยโมเดล Poisson (อัปเดตอัตโนมัติวันละ 2 รอบ)</p>
-      <div id="last-updated" class="updated-badge">กำลังโหลดข้อมูล...</div>
+<header class="top">
+  <div class="wrap">
+    <h1>ลูกหนัง</h1>
+    <p id="stamp">กำลังโหลด…</p>
+  </div>
+  <nav class="tabs wrap" id="tabs">
+    <button data-tab="fixtures" class="on">โปรแกรม</button>
+    <button data-tab="results">ผลบอล</button>
+    <button data-tab="model">ความแม่นโมเดล</button>
+  </nav>
+</header>
+<main class="wrap">
+  <section id="live"></section>
+  <div class="tools" id="tools">
+    <div class="chips" id="days"></div>
+    <div class="row">
+      <input id="q" type="search" placeholder="ค้นหาทีม" aria-label="ค้นหาทีม">
+      <select id="lg" aria-label="เลือกลีก"></select>
     </div>
-  </header>
-
-  <main class="container">
-    <section class="controls">
-      <div id="league-filters" class="filter-group"></div>
-      <label class="toggle-high-conf">
-        <input type="checkbox" id="high-conf-toggle" />
-        <span>🔥 เฉพาะคู่ความมั่นใจสูง (&ge; 65%)</span>
-      </label>
-    </section>
-
-    <section id="matches-grid" class="matches-grid">
-      <div class="empty-state">กำลังโหลดรายการแข่งขัน...</div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p>ข้อมูลสถิติจาก Football-Data.org • คำนวณเชิงสถิติเพื่อการศึกษาเท่านั้น</p>
-  </footer>
-
-  <script src="app.js"></script>
+    <label class="pick"><input type="checkbox" id="hot"> เฉพาะคู่ที่โมเดลเอียงชัด (ชนะ ≥ 55%)</label>
+  </div>
+  <section id="list"></section>
+</main>
+<footer class="wrap foot">
+  ตัวเลขทั้งหมดคำนวณจากสถิติ ไม่ใช่คำแนะนำการเดิมพันหรือการรับประกันผล · ข้อมูลจาก football-data.org
+</footer>
+<script src="app.js"></script>
 </body>
 </html>
