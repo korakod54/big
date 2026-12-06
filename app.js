@@ -1,134 +1,135 @@
-let allMatches = [];
-let selectedLeague = "ALL";
-let highConfidenceOnly = false;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const TZ = "Asia/Bangkok";
+const dayKey = (iso) => new Date(iso).toLocaleDateString("en-CA", { timeZone: TZ });
+const hhmm = (iso) => new Date(iso).toLocaleTimeString("th-TH", { timeZone: TZ, hour: "2-digit", minute: "2-digit", hour12: false });
+const dmy = (iso) => new Date(iso).toLocaleDateString("th-TH", { timeZone: TZ, weekday: "short", day: "numeric", month: "short" });
+const FALLBACK = "assets/default-crest.svg";
 
-const grid = document.getElementById("matches-grid");
-const filtersContainer = document.getElementById("league-filters");
-const updatedBadge = document.getElementById("last-updated");
-const highConfToggle = document.getElementById("high-conf-toggle");
+let D = { matches: [], results: [], live: [], stats: {} };
+let st = { tab: "fixtures", day: "all", league: "all", q: "", hot: false };
 
-function formatThaiTime(isoString) {
-  const date = new Date(isoString);
-  return new Intl.DateTimeFormat("th-TH", {
-    timeZone: "Asia/Bangkok",
-    day: "numeric",
-    month: "short",
-    hour: "2-digit",
-    minute: "2-digit",
-  }).format(date) + " น.";
+const crest = (t) => `<img src="${esc(t.crest || FALLBACK)}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK}'">`;
+const bar = (parts) => `<div class="bar">${parts.map(([w, c]) => `<i style="width:${w}%;background:${c}"></i>`).join("")}</div>`;
+const pct = (n) => (n == null ? "–" : n + "%");
+
+function filterBy(list) {
+  const q = st.q.trim().toLowerCase();
+  return list.filter((m) =>
+    (st.league === "all" || m.league_name === st.league) &&
+    (!q || (m.home_team.name + " " + m.away_team.name).toLowerCase().includes(q)) &&
+    (st.day === "all" || dayKey(m.utcDate) === st.day) &&
+    (st.tab !== "fixtures" || !st.hot || m.prediction.max_confidence >= 55));
 }
 
-function renderFilters() {
-  const leagues = ["ALL", ...new Set(allMatches.map((m) => m.league_name))];
-  filtersContainer.innerHTML = leagues
-    .map(
-      (lg) => `
-      <button class="filter-btn ${lg === selectedLeague ? "active" : ""}" data-league="${lg}">
-        ${lg === "ALL" ? "ทุกลีก" : lg}
-      </button>`
-    )
-    .join("");
-
-  filtersContainer.querySelectorAll(".filter-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      selectedLeague = btn.dataset.league;
-      renderFilters();
-      renderMatches();
-    });
-  });
+function groupBy(list, label) {
+  const g = {};
+  list.forEach((m) => (g[label(m)] ||= []).push(m));
+  return Object.entries(g);
 }
 
-function renderMatches() {
-  const filtered = allMatches.filter((m) => {
-    const matchLeague = selectedLeague === "ALL" || m.league_name === selectedLeague;
-    const matchConf = !highConfidenceOnly || m.prediction.max_confidence >= 65;
-    return matchLeague && matchConf;
-  });
+function krow(label, a, b) {
+  return `<div class="k"><b><span>${label}</span><em>${a}%${b != null ? " / " + b + "%" : ""}</em></b></div>`;
+}
 
-  if (filtered.length === 0) {
-    grid.innerHTML = `<div class="empty-state">ไม่พบคู่แข่งขันตามเงื่อนไขที่เลือก</div>`;
-    return;
+function fixture(m) {
+  const p = m.prediction, w = p.win_probs;
+  const lead = w.home >= w.away ? ["เจ้าบ้าน", w.home] : ["เยือน", w.away];
+  const ou = p.over_under_25;
+  return `<details class="m"><summary>
+    <div class="time">${hhmm(m.utcDate)}</div>
+    <div><div class="tm">${crest(m.home_team)}${esc(m.home_team.name)}</div><div class="tm">${crest(m.away_team)}${esc(m.away_team.name)}</div></div>
+    <div class="pr">${lead[1]}%<span>${lead[0]}ชนะ</span></div>
+    ${bar([[w.home, "var(--pitch)"], [w.draw, "var(--draw)"], [w.away, "var(--away)"]])}
+  </summary>
+  <div class="d">
+    <div class="k"><b><span>เจ้าบ้าน / เสมอ / เยือน</span><em>${w.home} / ${w.draw} / ${w.away}</em></b></div>
+    <div class="k"><b><span>สูง 2.5 / ต่ำ 2.5</span><em>${ou.over} / ${ou.under}</em></b>${bar([[ou.over, "var(--pitch)"], [ou.under, "var(--away)"]])}</div>
+    <div class="k"><b><span>สูง 1.5</span><em>${p.over_under_15.over}%</em></b></div>
+    <div class="k"><b><span>สูง 3.5</span><em>${p.over_under_35.over}%</em></b></div>
+    <div class="k"><b><span>ทั้งสองทีมยิงได้</span><em>${p.btts.yes}%</em></b></div>
+    <div class="k"><b><span>ประตูคาดการณ์ (xG)</span><em>${p.xg_home} - ${p.xg_away}</em></b></div>
+    <div class="sc">${p.top_scores.map((s) => `<div>${s.score}<small>${s.pct}%</small></div>`).join("")}</div>
+  </div></details>`;
+}
+
+function result(r) {
+  const c = r.check;
+  const mark = (ok, t) => `<span class="${ok ? "ok" : "no"}">${ok ? "✓" : "✗"} ${t}</span>`;
+  const pickTh = { home: "เจ้าบ้าน", draw: "เสมอ", away: "เยือน" };
+  return `<div class="res">
+    <div><div class="tm">${crest(r.home_team)}${esc(r.home_team.name)}</div><div class="tm">${crest(r.away_team)}${esc(r.away_team.name)}</div></div>
+    <div class="s">${r.score.h} - ${r.score.a}</div>
+    ${c ? `<div class="tag">${mark(c.pick_ok, "ทาย " + pickTh[c.pick])}${mark(c.ou_ok, "สูง/ต่ำ")}${mark(c.btts_ok, "BTTS")}</div>` : ""}
+  </div>`;
+}
+
+function renderLive() {
+  $("live").innerHTML = D.live.length
+    ? `<div class="live">${D.live.map((l) => `<div><span>${esc(l.home_team.name)} - ${esc(l.away_team.name)}</span><b>${l.score.h}-${l.score.a}</b></div>`).join("")}</div>`
+    : "";
+}
+
+function renderModel() {
+  const s = D.stats || {};
+  if (!s.sample) return `<div class="empty">ระบบเริ่มเก็บคำทำนายก่อนเตะแล้ว<br>เมื่อมีผลจริงออก ความแม่นจะแสดงที่นี่</div>`;
+  const card = (n, t, d) => `<div class="card"><div class="big">${pct(n)}</div><b>${t}</b><p>${d}</p></div>`;
+  return card(s.pick, "ทายผลชนะ-เสมอ-แพ้ถูก", "ทายด้านที่โมเดลให้ความน่าจะเป็นสูงสุด") +
+    card(s.ou25, "ทายสูง/ต่ำ 2.5 ถูก", "นับว่าสูง ถ้าโมเดลให้สูง ≥ 50%") +
+    card(s.btts, "ทายทั้งสองทีมยิงได้ถูก", "นับว่าใช่ ถ้าโมเดลให้ ≥ 50%") +
+    `<p class="empty">คำนวณจาก ${s.sample} คู่ที่บันทึกคำทำนายไว้ก่อนเตะ ยิ่งมีคู่มาก ตัวเลขยิ่งน่าเชื่อถือ</p>`;
+}
+
+function render() {
+  const tools = $("tools");
+  tools.hidden = st.tab === "model";
+  document.querySelector(".pick").style.display = st.tab === "fixtures" ? "flex" : "none";
+  let html = "";
+  if (st.tab === "model") html = renderModel();
+  else {
+    const src = st.tab === "fixtures" ? D.matches : D.results;
+    const list = filterBy(src);
+    if (!list.length) html = `<div class="empty">ไม่พบคู่ตามเงื่อนไข ลองเลือก "ทั้งหมด" หรือปิดตัวกรอง</div>`;
+    else html = groupBy(list, (m) => m.league_name + "|" + dmy(m.utcDate)).map(([k, ms]) => {
+      const [lg, d] = k.split("|");
+      return `<div class="group">${esc(lg)} · ${d}</div>${ms.map(st.tab === "fixtures" ? fixture : result).join("")}`;
+    }).join("");
   }
-
-  grid.innerHTML = filtered
-    .map((m) => {
-      const p = m.prediction;
-      const wp = p.win_probs;
-      const ou = p.over_under_25;
-      const scoresHtml = p.top_scores
-        .map((s) => `<div class="score-pill"><strong>${s.score}</strong><span>${s.pct}%</span></div>`)
-        .join("");
-
-      return `
-      <article class="card">
-        <div class="card-meta">
-          <span>${m.league_name}</span>
-          <span>${formatThaiTime(m.utcDate)}</span>
-        </div>
-
-        <div class="teams-row">
-          <div class="team">
-            <img src="${m.home_team.crest || 'assets/default-crest.svg'}" alt="${m.home_team.name}" onerror="this.onerror=null;this.src='assets/default-crest.svg';" />
-            <span class="team-name">${m.home_team.name}</span>
-          </div>
-          <span class="vs">VS</span>
-          <div class="team">
-            <img src="${m.away_team.crest || 'assets/default-crest.svg'}" alt="${m.away_team.name}" onerror="this.onerror=null;this.src='assets/default-crest.svg';" />
-            <span class="team-name">${m.away_team.name}</span>
-          </div>
-        </div>
-
-        <div class="stat-block">
-          <div class="stat-header">
-            <span>เจ้าบ้าน ${wp.home}%</span>
-            <span>เสมอ ${wp.draw}%</span>
-            <span>เยือน ${wp.away}%</span>
-          </div>
-          <div class="bar">
-            <div class="seg-home" style="width:${wp.home}%"></div>
-            <div class="seg-draw" style="width:${wp.draw}%"></div>
-            <div class="seg-away" style="width:${wp.away}%"></div>
-          </div>
-        </div>
-
-        <div class="stat-block">
-          <div class="stat-header">
-            <span>สูง 2.5 (${ou.over}%)</span>
-            <span>BTTS ทั้งคู่ยิงได้: ${p.btts.yes}%</span>
-            <span>ต่ำ 2.5 (${ou.under}%)</span>
-          </div>
-          <div class="bar">
-            <div class="seg-over" style="width:${ou.over}%"></div>
-            <div class="seg-under" style="width:${ou.under}%"></div>
-          </div>
-        </div>
-
-        <div class="scores-row">${scoresHtml}</div>
-      </article>`;
-    })
-    .join("");
+  $("list").innerHTML = html;
 }
 
-async function init() {
+function buildFilters() {
+  const src = st.tab === "results" ? D.results : D.matches;
+  const days = [...new Set(src.map((m) => dayKey(m.utcDate)))].sort();
+  if (st.tab === "results") days.reverse();
+  const today = dayKey(new Date().toISOString());
+  const name = (d) => (d === today ? "วันนี้" : dmy(d + "T12:00:00Z"));
+  $("days").innerHTML = [["all", "ทั้งหมด"], ...days.map((d) => [d, name(d)])]
+    .map(([v, t]) => `<button data-d="${v}" class="${st.day === v ? "on" : ""}">${t}</button>`).join("");
+  const leagues = [...new Set(src.map((m) => m.league_name))].sort();
+  $("lg").innerHTML = `<option value="all">ทุกลีก</option>` + leagues.map((l) => `<option ${st.league === l ? "selected" : ""}>${esc(l)}</option>`).join("");
+}
+
+$("tabs").onclick = (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  st.tab = b.dataset.tab; st.day = "all"; st.league = "all";
+  document.querySelectorAll(".tabs button").forEach((x) => x.classList.toggle("on", x === b));
+  buildFilters(); render();
+};
+$("days").onclick = (e) => { const b = e.target.closest("button"); if (b) { st.day = b.dataset.d; buildFilters(); render(); } };
+$("lg").onchange = (e) => { st.league = e.target.value; render(); };
+$("q").oninput = (e) => { st.q = e.target.value; render(); };
+$("hot").onchange = (e) => { st.hot = e.target.checked; render(); };
+
+(async () => {
   try {
-    const resp = await fetch("data/predictions.json?t=" + Date.now());
-    if (!resp.ok) throw new Error("ไม่พบไฟล์ข้อมูล");
-    const data = await resp.json();
-
-    updatedBadge.textContent = `อัปเดตล่าสุด: ${formatThaiTime(data.last_updated)} (${data.total_matches} คู่)`;
-    allMatches = data.matches || [];
-    renderFilters();
-    renderMatches();
-  } catch (err) {
-    updatedBadge.textContent = "ยังไม่มีข้อมูลคาดการณ์";
-    grid.innerHTML = `<div class="empty-state">กรุณาสั่งรัน GitHub Actions เพื่อสร้างไฟล์ <code>data/predictions.json</code> ก่อนใช้งาน</div>`;
+    const r = await fetch("data/predictions.json?t=" + Date.now());
+    if (!r.ok) throw 0;
+    D = Object.assign(D, await r.json());
+    $("stamp").textContent = `อัปเดต ${dmy(D.last_updated)} ${hhmm(D.last_updated)} น. · ${D.total_matches} คู่ข้างหน้า`;
+    renderLive(); buildFilters(); render();
+  } catch (e) {
+    $("stamp").textContent = "ยังไม่มีข้อมูล";
+    $("list").innerHTML = `<div class="empty">ยังไม่พบ data/predictions.json ให้สั่งรัน GitHub Actions ก่อน</div>`;
   }
-}
-
-highConfToggle.addEventListener("change", (e) => {
-  highConfidenceOnly = e.target.checked;
-  renderMatches();
-});
-
-init();
-
+})();
