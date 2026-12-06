@@ -1,1 +1,39 @@
 
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Football Predictor | คาดการณ์สกอร์ & สูง-ต่ำ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>⚽ AI Football Predictor</h1>
+      <p class="subtitle">วิเคราะห์ความน่าจะเป็นด้วยโมเดล Poisson (อัปเดตอัตโนมัติวันละ 2 รอบ)</p>
+      <div id="last-updated" class="updated-badge">กำลังโหลดข้อมูล...</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div id="league-filters" class="filter-group"></div>
+      <label class="toggle-high-conf">
+        <input type="checkbox" id="high-conf-toggle" />
+        <span>🔥 เฉพาะคู่ความมั่นใจสูง (&ge; 65%)</span>
+      </label>
+    </section>
+
+    <section id="matches-grid" class="matches-grid">
+      <div class="empty-state">กำลังโหลดรายการแข่งขัน...</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>ข้อมูลสถิติจาก Football-Data.org • คำนวณเชิงสถิติเพื่อการศึกษาเท่านั้น</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
