@@ -1,206 +1,200 @@
-import os
-import json
-import math
-import time
+import os, json, math, time
 from datetime import datetime, timedelta, timezone
 import requests
 
 API_KEY = os.environ.get("FOOTBALL_API_KEY")
-BASE_URL = "https://api.football-data.org/v4"
+BASE = "https://api.football-data.org/v4"
 HEADERS = {"X-Auth-Token": API_KEY}
-
-FREE_COMPETITIONS = {"PL", "PD", "BL1", "SA", "FL1", "CL", "BSA", "DED", "PPL", "ELC"}
-
-PRIOR_GAMES = 6      # ถ่วงค่าเฉลี่ยลีก ลดตัวเลขสุดโต่ง
-DC_RHO = -0.08       # Dixon-Coles correlation (สกอร์ต่ำ)
-MAX_GOALS = 8
+LEAGUES = {"PL", "PD", "BL1", "SA", "FL1", "CL", "BSA", "DED", "PPL", "ELC"}
+PRIOR_GAMES, DC_RHO, MAX_G = 6, -0.08, 8
+HISTORY_FILE, OUT_FILE = "data/history.json", "data/predictions.json"
 
 
-def api_get(endpoint, params=None):
-    url = f"{BASE_URL}{endpoint}"
-    resp = requests.get(url, headers=HEADERS, params=params, timeout=20)
-    if resp.status_code == 429:
-        print("Rate limit hit, waiting 65s...")
+def api_get(path, params=None):
+    r = requests.get(BASE + path, headers=HEADERS, params=params, timeout=20)
+    if r.status_code == 429:
+        print("Rate limit, waiting 65s")
         time.sleep(65)
-        resp = requests.get(url, headers=HEADERS, params=params, timeout=20)
-    resp.raise_for_status()
-    return resp.json()
+        r = requests.get(BASE + path, headers=HEADERS, params=params, timeout=20)
+    r.raise_for_status()
+    return r.json()
 
 
-def poisson_prob(k, lam):
-    return (math.exp(-lam) * (lam ** k)) / math.factorial(k)
+def pois(k, lam):
+    return math.exp(-lam) * lam ** k / math.factorial(k)
 
 
-def dc_tau(h, a, lam_h, lam_a, rho=DC_RHO):
-    if h == 0 and a == 0:
-        return 1 - lam_h * lam_a * rho
-    if h == 0 and a == 1:
-        return 1 + lam_h * rho
-    if h == 1 and a == 0:
-        return 1 + lam_a * rho
-    if h == 1 and a == 1:
-        return 1 - rho
+def tau(h, a, lh, la):
+    if h == 0 and a == 0: return 1 - lh * la * DC_RHO
+    if h == 0 and a == 1: return 1 + lh * DC_RHO
+    if h == 1 and a == 0: return 1 + la * DC_RHO
+    if h == 1 and a == 1: return 1 - DC_RHO
     return 1.0
 
 
-def build_team_stats(standings_data):
-    tables = {s["type"]: s["table"] for s in standings_data.get("standings", []) if s.get("table")}
-    home_table = tables.get("HOME") or tables.get("TOTAL") or []
-    away_table = tables.get("AWAY") or tables.get("TOTAL") or []
-
-    def parse_table(table, default_gf, default_ga):
-        total_games = sum(row.get("playedGames", 0) for row in table)
-        total_gf = sum(row.get("goalsFor", 0) for row in table)
-        total_ga = sum(row.get("goalsAgainst", 0) for row in table)
-
-        avg_gf = (total_gf / total_games) if total_games > 0 else default_gf
-        avg_ga = (total_ga / total_games) if total_games > 0 else default_ga
-        avg_gf = max(avg_gf, 0.5)
-        avg_ga = max(avg_ga, 0.5)
-
+def build_stats(data):
+    t = {s["type"]: s["table"] for s in data.get("standings", []) if s.get("table")}
+    def parse(table, dgf, dga):
+        g = sum(r.get("playedGames", 0) for r in table)
+        gf = sum(r.get("goalsFor", 0) for r in table)
+        ga = sum(r.get("goalsAgainst", 0) for r in table)
+        agf = max(gf / g if g else dgf, 0.5)
+        aga = max(ga / g if g else dga, 0.5)
         teams = {}
-        for row in table:
-            tid = row["team"]["id"]
-            played = row.get("playedGames", 0)
-            gf = row.get("goalsFor", 0)
-            ga = row.get("goalsAgainst", 0)
-
-            adj_gf = (gf + PRIOR_GAMES * avg_gf) / (played + PRIOR_GAMES)
-            adj_ga = (ga + PRIOR_GAMES * avg_ga) / (played + PRIOR_GAMES)
-
-            teams[tid] = {"attack": adj_gf / avg_gf, "defense": adj_ga / avg_ga}
-        return teams, avg_gf
-
-    home_stats, avg_home_gf = parse_table(home_table, 1.48, 1.18)
-    away_stats, avg_away_gf = parse_table(away_table, 1.18, 1.48)
-    return home_stats, away_stats, avg_home_gf, avg_away_gf
+        for r in table:
+            p = r.get("playedGames", 0)
+            teams[r["team"]["id"]] = {
+                "attack": ((r.get("goalsFor", 0) + PRIOR_GAMES * agf) / (p + PRIOR_GAMES)) / agf,
+                "defense": ((r.get("goalsAgainst", 0) + PRIOR_GAMES * aga) / (p + PRIOR_GAMES)) / aga,
+            }
+        return teams, agf
+    hs, ah = parse(t.get("HOME") or t.get("TOTAL") or [], 1.48, 1.18)
+    aw, aa = parse(t.get("AWAY") or t.get("TOTAL") or [], 1.18, 1.48)
+    return hs, aw, ah, aa
 
 
-def calculate_poisson(lam_home, lam_away, max_goals=MAX_GOALS):
-    lam_home = max(0.25, min(lam_home, 3.6))
-    lam_away = max(0.25, min(lam_away, 3.6))
-
-    grid = []
-    total = 0.0
-    for h in range(max_goals + 1):
-        p_h = poisson_prob(h, lam_home)
-        for a in range(max_goals + 1):
-            p = p_h * poisson_prob(a, lam_away) * dc_tau(h, a, lam_home, lam_away)
-            p = max(p, 0.0)
-            grid.append((h, a, p))
-            total += p
-
-    home_win = draw = over15 = over25 = over35 = btts = 0.0
+def calc(lh, la):
+    lh = max(0.25, min(lh, 3.6)); la = max(0.25, min(la, 3.6))
+    grid, total = [], 0.0
+    for h in range(MAX_G + 1):
+        for a in range(MAX_G + 1):
+            p = max(pois(h, lh) * pois(a, la) * tau(h, a, lh, la), 0.0)
+            grid.append((h, a, p)); total += p
+    hw = dr = o15 = o25 = o35 = bt = 0.0
     for h, a, p in grid:
-        if h > a:
-            home_win += p
-        elif h == a:
-            draw += p
+        if h > a: hw += p
+        elif h == a: dr += p
         g = h + a
-        if g > 1.5:
-            over15 += p
-        if g > 2.5:
-            over25 += p
-        if g > 3.5:
-            over35 += p
-        if h > 0 and a > 0:
-            btts += p
-
-    def pct(x):
-        return round(x / total * 100, 1)
-
-    home_pct = pct(home_win)
-    draw_pct = pct(draw)
-    away_pct = round(100.0 - home_pct - draw_pct, 1)
-
-    o15, o25, o35 = pct(over15), pct(over25), pct(over35)
-    btts_yes = pct(btts)
-
+        if g > 1.5: o15 += p
+        if g > 2.5: o25 += p
+        if g > 3.5: o35 += p
+        if h and a: bt += p
+    pc = lambda x: round(x / total * 100, 1)
+    H, D = pc(hw), pc(dr)
+    ou = lambda x: {"over": pc(x), "under": round(100 - pc(x), 1)}
     top = sorted(grid, key=lambda x: x[2], reverse=True)[:3]
-    top_scores = [{"score": f"{h}-{a}", "pct": pct(p)} for h, a, p in top]
-
     return {
-        "xg_home": round(lam_home, 2),
-        "xg_away": round(lam_away, 2),
-        "win_probs": {"home": home_pct, "draw": draw_pct, "away": away_pct},
-        "over_under_15": {"over": o15, "under": round(100 - o15, 1)},
-        "over_under_25": {"over": o25, "under": round(100 - o25, 1)},
-        "over_under_35": {"over": o35, "under": round(100 - o35, 1)},
-        "btts": {"yes": btts_yes, "no": round(100 - btts_yes, 1)},
-        "top_scores": top_scores,
-        "max_confidence": max(home_pct, away_pct),
+        "xg_home": round(lh, 2), "xg_away": round(la, 2),
+        "win_probs": {"home": H, "draw": D, "away": round(100 - H - D, 1)},
+        "over_under_15": ou(o15), "over_under_25": ou(o25), "over_under_35": ou(o35),
+        "btts": {"yes": pc(bt), "no": round(100 - pc(bt), 1)},
+        "top_scores": [{"score": f"{h}-{a}", "pct": pc(p)} for h, a, p in top],
+        "max_confidence": max(H, round(100 - H - D, 1)),
+    }
+
+
+def team(t):
+    return {"name": t.get("shortName") or t.get("name") or "?", "crest": t.get("crest") or ""}
+
+
+def load_history():
+    try:
+        with open(HISTORY_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def evaluate(snap, h, a):
+    """snap = prediction snapshot, h/a = final score"""
+    w = snap["win_probs"]
+    pick = max(w, key=w.get)
+    actual = "home" if h > a else "away" if h < a else "draw"
+    return {
+        "pick": pick, "pick_ok": pick == actual,
+        "ou_ok": (snap["over_under_25"]["over"] >= 50) == (h + a > 2.5),
+        "btts_ok": (snap["btts"]["yes"] >= 50) == (h > 0 and a > 0),
     }
 
 
 def main():
     if not API_KEY:
-        raise ValueError("Missing FOOTBALL_API_KEY environment variable")
+        raise ValueError("Missing FOOTBALL_API_KEY")
+    now = datetime.now(timezone.utc)
+    d_from = (now - timedelta(days=3)).strftime("%Y-%m-%d")
+    d_to = (now + timedelta(days=2)).strftime("%Y-%m-%d")
+    raw = api_get("/matches", {"dateFrom": d_from, "dateTo": d_to}).get("matches", [])
+    raw = [m for m in raw if m.get("competition", {}).get("code") in LEAGUES]
 
-    now_utc = datetime.now(timezone.utc)
-    date_from = now_utc.strftime("%Y-%m-%d")
-    date_to = (now_utc + timedelta(days=2)).strftime("%Y-%m-%d")
+    upcoming = [m for m in raw if m["status"] in ("SCHEDULED", "TIMED")]
+    live = [m for m in raw if m["status"] in ("IN_PLAY", "PAUSED")]
+    finished = [m for m in raw if m["status"] == "FINISHED"]
 
-    print(f"Fetching matches from {date_from} to {date_to}...")
-    matches_resp = api_get("/matches", params={"dateFrom": date_from, "dateTo": date_to})
-    raw_matches = matches_resp.get("matches", [])
-
-    upcoming = [
-        m for m in raw_matches
-        if m.get("status") in ("SCHEDULED", "TIMED")
-        and m.get("competition", {}).get("code") in FREE_COMPETITIONS
-    ]
-
-    needed_leagues = sorted({m["competition"]["code"] for m in upcoming})
-    league_cache = {}
-
-    for code in needed_leagues:
+    cache = {}
+    for code in sorted({m["competition"]["code"] for m in upcoming}):
         time.sleep(6.5)
         try:
-            print(f"Fetching standings for {code}...")
-            standings = api_get(f"/competitions/{code}/standings")
-            league_cache[code] = build_team_stats(standings)
+            print("standings", code)
+            cache[code] = build_stats(api_get(f"/competitions/{code}/standings"))
         except Exception as e:
-            print(f"Skipping standings for {code}: {e}")
+            print("skip", code, e)
 
-    predictions = []
+    history = load_history()
+    matches = []
     for m in upcoming:
-        comp = m["competition"]
-        code = comp["code"]
-        home = m["homeTeam"]
-        away = m["awayTeam"]
-
-        if code in league_cache:
-            home_stats, away_stats, avg_h, avg_a = league_cache[code]
-            h_stat = home_stats.get(home["id"], {"attack": 1.0, "defense": 1.0})
-            a_stat = away_stats.get(away["id"], {"attack": 1.0, "defense": 1.0})
-            lam_home = h_stat["attack"] * a_stat["defense"] * avg_h
-            lam_away = a_stat["attack"] * h_stat["defense"] * avg_a
+        code = m["competition"]["code"]
+        hid, aid = m["homeTeam"]["id"], m["awayTeam"]["id"]
+        if code in cache:
+            hs, aw, ah, aa = cache[code]
+            hst = hs.get(hid, {"attack": 1.0, "defense": 1.0})
+            ast = aw.get(aid, {"attack": 1.0, "defense": 1.0})
+            lh, la = hst["attack"] * ast["defense"] * ah, ast["attack"] * hst["defense"] * aa
         else:
-            lam_home, lam_away = 1.45, 1.15
+            lh, la = 1.45, 1.15
+        pred = calc(lh, la)
+        info = {"id": m["id"], "utcDate": m["utcDate"], "league_code": code,
+                "league_name": m["competition"]["name"],
+                "home_team": team(m["homeTeam"]), "away_team": team(m["awayTeam"])}
+        matches.append({**info, "prediction": pred})
+        key = str(m["id"])
+        if key not in history:  # เก็บคำทำนายก่อนเตะไว้ครั้งเดียว
+            history[key] = {**info, "pred": pred, "result": None}
 
-        pred = calculate_poisson(lam_home, lam_away)
-        predictions.append({
-            "id": m["id"],
-            "utcDate": m["utcDate"],
-            "league_code": code,
-            "league_name": comp["name"],
-            "home_team": {"name": home.get("shortName") or home["name"], "crest": home.get("crest") or ""},
-            "away_team": {"name": away.get("shortName") or away["name"], "crest": away.get("crest") or ""},
-            "prediction": pred,
+    # อัปเดตผลจริงเข้า history
+    results = []
+    for m in finished:
+        ft = m.get("score", {}).get("fullTime", {})
+        h, a = ft.get("home"), ft.get("away")
+        if h is None or a is None:
+            continue
+        key = str(m["id"])
+        rec = history.get(key)
+        ev = None
+        if rec:
+            rec["result"] = {"h": h, "a": a, **evaluate(rec["pred"], h, a)}
+            ev = rec["result"]
+        results.append({
+            "id": m["id"], "utcDate": m["utcDate"], "league_name": m["competition"]["name"],
+            "home_team": team(m["homeTeam"]), "away_team": team(m["awayTeam"]),
+            "score": {"h": h, "a": a},
+            "check": ({k: ev[k] for k in ("pick", "pick_ok", "ou_ok", "btts_ok")} if ev else None),
         })
+    results.sort(key=lambda x: x["utcDate"], reverse=True)
 
-    predictions.sort(key=lambda x: x["utcDate"])
+    live_list = [{
+        "id": m["id"], "league_name": m["competition"]["name"],
+        "home_team": team(m["homeTeam"]), "away_team": team(m["awayTeam"]),
+        "score": {"h": m["score"]["fullTime"].get("home") or 0, "a": m["score"]["fullTime"].get("away") or 0},
+    } for m in live]
 
+    # ตัดประวัติเก่ากว่า 90 วัน
+    cutoff = (now - timedelta(days=90)).isoformat()
+    history = {k: v for k, v in history.items() if v["utcDate"] >= cutoff}
+
+    done = [v["result"] for v in history.values() if v.get("result")]
+    n = len(done)
+    rate = lambda f: round(sum(1 for r in done if r[f]) / n * 100, 1) if n else None
+    stats = {"sample": n, "pick": rate("pick_ok"), "ou25": rate("ou_ok"), "btts": rate("btts_ok")}
+
+    matches.sort(key=lambda x: x["utcDate"])
     os.makedirs("data", exist_ok=True)
-    output = {
-        "last_updated": now_utc.isoformat(),
-        "total_matches": len(predictions),
-        "matches": predictions,
-    }
-    with open("data/predictions.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
-
-    print(f"Saved {len(predictions)} predictions to data/predictions.json")
+    with open(HISTORY_FILE, "w", encoding="utf-8") as f:
+        json.dump(history, f, ensure_ascii=False)
+    with open(OUT_FILE, "w", encoding="utf-8") as f:
+        json.dump({"last_updated": now.isoformat(), "total_matches": len(matches),
+                   "matches": matches, "live": live_list, "results": results, "stats": stats},
+                  f, ensure_ascii=False, indent=1)
+    print(f"upcoming={len(matches)} results={len(results)} live={len(live_list)} tracked={n}")
 
 
 if __name__ == "__main__":
