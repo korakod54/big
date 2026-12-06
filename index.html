@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#17181c">
-<meta property="og:title" content="วิเคราะห์บอลด้วยสถิติ">
-<meta property="og:description" content="ความน่าจะเป็นผลบอล สกอร์ สูง-ต่ำ พร้อมผลจริงและความแม่นยำของโมเดล">
+<meta property="og:title" content="ลูกหนัง · วิเคราะห์บอลด้วยสถิติ">
+<meta property="og:description" content="ความน่าจะเป็นผลบอล สูง-ต่ำ คัดคู่เด่นตามช่วงเวลา พร้อมผลจริงและความแม่นยำของโมเดล">
 <title>ลูกหนัง · วิเคราะห์บอลด้วยสถิติ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,8 +20,9 @@
   </div>
   <nav class="tabs wrap" id="tabs">
     <button data-tab="fixtures" class="on">โปรแกรม</button>
+    <button data-tab="picks">คัดคู่เด่น</button>
     <button data-tab="results">ผลบอล</button>
-    <button data-tab="model">ความแม่นโมเดล</button>
+    <button data-tab="model">ความแม่น</button>
   </nav>
 </header>
 <main class="wrap">
@@ -29,7 +30,7 @@
   <div class="tools" id="tools">
     <div class="chips" id="days"></div>
     <div class="chips" id="leagues"></div>
-    <div class="row">
+    <div class="row" id="rowq">
       <input id="q" type="search" placeholder="ค้นหาทีม" aria-label="ค้นหาทีม">
       <select id="sort" aria-label="เรียงตาม">
         <option value="time">เรียงตามเวลา</option>
@@ -40,10 +41,12 @@
     <div class="chips" id="quick"></div>
     <div class="leg"><span><i style="background:var(--pitch)"></i>เจ้าบ้าน</span><span><i style="background:var(--draw)"></i>เสมอ</span><span><i style="background:var(--away)"></i>เยือน</span></div>
   </div>
+  <section id="picks" hidden></section>
   <section id="list"></section>
 </main>
+<div id="toast" class="toast" hidden></div>
 <footer class="wrap foot">
-  ตัวเลขทั้งหมดคำนวณจากสถิติ ไม่ใช่คำแนะนำการเดิมพันหรือการรับประกันผล · ข้อมูลจาก football-data.org
+  ตัวเลขทั้งหมดคำนวณจากสถิติ ไม่ใช่คำแนะนำการเดิมพันหรือการรับประกันผล · ข้อมูลจาก football-data.org และ API-Football
 </footer>
 <script src="app.js"></script>
 </body>
