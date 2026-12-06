@@ -1,1 +1,40 @@
 
+name: Update Football Predictions
+
+on:
+  schedule:
+    # รันวันละ 2 รอบ: 08:00 น. และ 17:00 น. เวลาไทย (UTC+7)
+    - cron: '0 1 * * *'
+    - cron: '0 10 * * *'
+  workflow_dispatch: # เพิ่มปุ่มกดสั่งรันเองได้ตลอดเวลา
+
+permissions:
+  contents: write
+
+jobs:
+  predict:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run prediction script
+        env:
+          FOOTBALL_API_KEY: ${{ secrets.FOOTBALL_API_KEY }}
+        run: python scripts/predict.py
+
+      - name: Commit and push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/predictions.json
+          git diff --staged --quiet || git commit -m "chore: update football predictions"
+          git push
