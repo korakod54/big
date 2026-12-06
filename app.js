@@ -11,6 +11,23 @@ let st = { tab: "fixtures", day: "all", league: "all", q: "", hot: false };
 
 const crest = (t) => `<img src="${esc(t.crest || FALLBACK)}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK}'">`;
 const bar = (parts) => `<div class="bar">${parts.map(([w, c]) => `<i style="width:${w}%;background:${c}"></i>`).join("")}</div>`;
+const dm = (iso) => new Date(iso).toLocaleDateString("th-TH", { timeZone: TZ, day: "numeric", month: "short" });
+const dots = (f) => `<div class="dots">${(f || []).slice().reverse().map((r) => `<span class="dot ${r}">${{ W: "ช", D: "ส", L: "พ" }[r]}</span>`).join("") || "–"}</div>`;
+const hrow = (r) => `<div class="hr"><span class="dt">${dm(r.date)}</span><span>${esc(r.home)}</span><b>${r.hs}-${r.as}</b><span class="t2">${esc(r.away)}</span></div>`;
+const nxt = (n) => (n ? `<div class="hr"><span class="dt">${dm(n.date)}</span><span>${esc(n.home)}</span><b>vs</b><span class="t2">${esc(n.away)}</span></div>` : `<div class="hr"><span class="dt">–</span></div>`);
+const pos = (s) => (s.pos ? `อันดับ ${s.pos} · ${s.pts} แต้ม` : "");
+function detailHtml(m) {
+  const d = m.detail; if (!d) return "";
+  const h2 = d.h2h;
+  return `<div class="sec">อันดับและฟอร์ม 5 นัดล่าสุด (ขวาสุด = ล่าสุด)</div>
+    <div class="vs2"><div><b>${esc(m.home_team.name)}</b><span>${pos(d.home)}</span>${dots(d.home.form)}</div>
+    <div><b>${esc(m.away_team.name)}</b><span>${pos(d.away)}</span>${dots(d.away.form)}</div></div>
+    <div class="sec">${esc(m.home_team.name)} · เหย้าล่าสุด</div>${d.home.last.map(hrow).join("") || "–"}
+    <div class="sec">${esc(m.away_team.name)} · เยือนล่าสุด</div>${d.away.last.map(hrow).join("") || "–"}
+    <div class="sec">เจอกัน 5 ครั้งหลังสุด (${esc(m.home_team.name)} ชนะ ${h2.hw} · เสมอ ${h2.d} · แพ้ ${h2.aw})</div>${h2.rows.map(hrow).join("") || "–"}
+    <div class="sec">นัดถัดไป</div>${nxt(d.home.next)}${nxt(d.away.next)}
+    ${d.venue ? `<div class="sec">สนาม: ${esc(d.venue)}</div>` : ""}`;
+}
 const pct = (n) => (n == null ? "–" : n + "%");
 
 function filterBy(list) {
@@ -37,7 +54,7 @@ function fixture(m) {
   const lead = w.home >= w.away ? ["เจ้าบ้าน", w.home] : ["เยือน", w.away];
   const ou = p.over_under_25;
   return `<details class="m"><summary>
-    <div class="time">${hhmm(m.utcDate)}</div>
+    <div class="time">${hhmm(m.utcDate)}${m.detail && m.detail.matchday ? `<small>นัดที่ ${m.detail.matchday}</small>` : ""}</div>
     <div><div class="tm">${crest(m.home_team)}${esc(m.home_team.name)}</div><div class="tm">${crest(m.away_team)}${esc(m.away_team.name)}</div></div>
     <div class="pr">${lead[1]}%<span>${lead[0]}ชนะ</span></div>
     ${bar([[w.home, "var(--pitch)"], [w.draw, "var(--draw)"], [w.away, "var(--away)"]])}
@@ -50,6 +67,7 @@ function fixture(m) {
     <div class="k"><b><span>ทั้งสองทีมยิงได้</span><em>${p.btts.yes}%</em></b></div>
     <div class="k"><b><span>ประตูคาดการณ์ (xG)</span><em>${p.xg_home} - ${p.xg_away}</em></b></div>
     <div class="sc">${p.top_scores.map((s) => `<div>${s.score}<small>${s.pct}%</small></div>`).join("")}</div>
+    ${detailHtml(m)}
   </div></details>`;
 }
 
@@ -64,10 +82,21 @@ function result(r) {
   </div>`;
 }
 
+const LIVE_URL = "https://live.football-analysis.workers.dev/"; // ← ใส่ URL ของ Worker เช่น "https://live.ชื่อคุณ.workers.dev" (เว้นว่าง = ไม่ใช้สกอร์สด)
+
 function renderLive() {
   $("live").innerHTML = D.live.length
-    ? `<div class="live">${D.live.map((l) => `<div><span>${esc(l.home_team.name)} - ${esc(l.away_team.name)}</span><b>${l.score.h}-${l.score.a}</b></div>`).join("")}</div>`
+    ? `<div class="live">${D.live.map((l) => `<div><span>${l.minute ? l.minute + "′ " : ""}${esc(l.home_team.name)} - ${esc(l.away_team.name)}</span><b>${l.score.h}-${l.score.a}</b></div>`).join("")}</div>`
     : "";
+}
+
+async function pollLive() {
+  if (!LIVE_URL) return;
+  try {
+    const r = await fetch(LIVE_URL);
+    const j = await r.json();
+    if (!j.failed) { D.live = j.live; renderLive(); }
+  } catch (e) {}
 }
 
 function renderModel() {
@@ -128,6 +157,7 @@ $("hot").onchange = (e) => { st.hot = e.target.checked; render(); };
     D = Object.assign(D, await r.json());
     $("stamp").textContent = `อัปเดต ${dmy(D.last_updated)} ${hhmm(D.last_updated)} น. · ${D.total_matches} คู่ข้างหน้า`;
     renderLive(); buildFilters(); render();
+    pollLive(); setInterval(pollLive, 60000);
   } catch (e) {
     $("stamp").textContent = "ยังไม่มีข้อมูล";
     $("list").innerHTML = `<div class="empty">ยังไม่พบ data/predictions.json ให้สั่งรัน GitHub Actions ก่อน</div>`;
