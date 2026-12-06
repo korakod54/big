@@ -28,11 +28,16 @@
   <section id="live"></section>
   <div class="tools" id="tools">
     <div class="chips" id="days"></div>
+    <div class="chips" id="leagues"></div>
     <div class="row">
       <input id="q" type="search" placeholder="ค้นหาทีม" aria-label="ค้นหาทีม">
-      <select id="lg" aria-label="เลือกลีก"></select>
+      <select id="sort" aria-label="เรียงตาม">
+        <option value="time">เรียงตามเวลา</option>
+        <option value="conf">เอียงชัดสุดก่อน</option>
+        <option value="goals">ประตูเยอะสุดก่อน</option>
+      </select>
     </div>
-    <label class="pick"><input type="checkbox" id="hot"> เฉพาะคู่ที่โมเดลเอียงชัด (ชนะ ≥ 55%)</label>
+    <div class="chips" id="quick"></div>
     <div class="leg"><span><i style="background:var(--pitch)"></i>เจ้าบ้าน</span><span><i style="background:var(--draw)"></i>เสมอ</span><span><i style="background:var(--away)"></i>เยือน</span></div>
   </div>
   <section id="list"></section>
