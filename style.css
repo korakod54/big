@@ -78,3 +78,21 @@ input[type=search]{flex:1}select{max-width:48%}
 .fr span{font:700 1rem var(--num)}
 .why{display:grid;gap:3px;padding:8px 10px;border-radius:6px;background:var(--bg);font-size:.8rem}
 .q{font-size:.72rem;color:var(--mute)}
+.opt{display:grid;gap:5px;margin-bottom:10px}
+.opt>b{font-size:.78rem;color:var(--mute);font-weight:500}
+.opt input[type=datetime-local]{font:400 .85rem "Anuphan";padding:7px 8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;min-width:0;flex:1}
+.pk{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;background:var(--surface);padding:11px 12px;border-top:1px solid var(--line)}
+.pk:first-of-type{border-radius:8px 8px 0 0;border-top:0}.pk:last-of-type{border-radius:0 0 8px 8px}.pk:only-of-type{border-radius:8px}
+.rk{font:700 1.3rem var(--num);color:var(--mute);text-align:center}
+.pt{font-weight:500;font-size:.92rem}
+.pm{font-size:.72rem;color:var(--mute)}
+.pl{font-size:.85rem;margin-top:2px}.pl b{font-weight:700}
+.pw{font-size:.72rem;color:var(--mute);margin-top:2px}
+.pp{font:700 1.7rem var(--num);text-align:right;line-height:1}.pp small{display:block;font:400 .62rem "Anuphan";color:var(--mute);text-align:right}
+.acts{display:flex;gap:8px;margin:12px 0}
+.acts button{flex:1;padding:10px;border:1px solid var(--line);background:var(--ink);color:var(--bg);border-radius:8px;font:500 .9rem "Anuphan";cursor:pointer}
+.acts button.alt{background:var(--surface);color:var(--ink)}
+.note{font-size:.75rem;color:var(--mute);margin-top:8px}
+.ij{display:flex;justify-content:space-between;gap:6px;font-size:.78rem;padding:2px 0;border-top:1px solid var(--line)}
+.ij em{font-style:normal;color:var(--mute);text-align:right}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:99px;font-size:.85rem;z-index:20}
