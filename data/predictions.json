@@ -1,1340 +1,2661 @@
 {
-  "last_updated": "2026-12-06T06:51:33.784394+00:00",
-  "total_matches": 29,
-  "matches": [
-    {
-      "id": 558815,
-      "utcDate": "2026-12-06T11:15:00Z",
-      "league_code": "DED",
-      "league_name": "Eredivisie",
-      "home_team": {
-        "name": "Heerenveen",
-        "crest": "https://crests.football-data.org/673.png"
-      },
-      "away_team": {
-        "name": "Cambuur",
-        "crest": "https://crests.football-data.org/1909.png"
-      },
-      "prediction": {
-        "xg_home": 2.34,
-        "xg_away": 1.55,
-        "win_probs": {
-          "home": 54.9,
-          "draw": 19.8,
-          "away": 25.3
-        },
-        "over_under_25": {
-          "over": 74.3,
-          "under": 25.7
-        },
-        "btts": {
-          "yes": 71.2,
-          "no": 28.8
-        },
-        "top_scores": [
-          {
-            "score": "2-1",
-            "pct": 8.8
-          },
-          {
-            "score": "1-1",
-            "pct": 7.5
-          },
-          {
-            "score": "3-1",
-            "pct": 6.8
-          }
-        ],
-        "max_confidence": 74.3
-      }
+ "last_updated": "2026-12-06T07:33:32.351878+00:00",
+ "total_matches": 29,
+ "matches": [
+  {
+   "id": 558815,
+   "utcDate": "2026-12-06T11:15:00Z",
+   "league_code": "DED",
+   "league_name": "Eredivisie",
+   "home_team": {
+    "name": "Heerenveen",
+    "crest": "https://crests.football-data.org/673.png"
+   },
+   "away_team": {
+    "name": "Cambuur",
+    "crest": "https://crests.football-data.org/1909.png"
+   },
+   "prediction": {
+    "xg_home": 2.27,
+    "xg_away": 1.61,
+    "win_probs": {
+     "home": 52.1,
+     "draw": 21.3,
+     "away": 26.6
     },
-    {
-      "id": 558499,
-      "utcDate": "2026-12-06T11:30:00Z",
-      "league_code": "SA",
-      "league_name": "Serie A",
-      "home_team": {
-        "name": "Genoa",
-        "crest": "https://crests.football-data.org/107.png"
-      },
-      "away_team": {
-        "name": "Torino",
-        "crest": "https://crests.football-data.org/586.png"
-      },
-      "prediction": {
-        "xg_home": 1.1,
-        "xg_away": 1.29,
-        "win_probs": {
-          "home": 31.7,
-          "draw": 27.6,
-          "away": 40.7
-        },
-        "over_under_25": {
-          "over": 42.7,
-          "under": 57.3
-        },
-        "btts": {
-          "yes": 48.3,
-          "no": 51.7
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 13.0
-          },
-          {
-            "score": "0-1",
-            "pct": 11.8
-          },
-          {
-            "score": "1-0",
-            "pct": 10.1
-          }
-        ],
-        "max_confidence": 57.3
-      }
+    "over_under_15": {
+     "over": 90.5,
+     "under": 9.5
     },
-    {
-      "id": 561987,
-      "utcDate": "2026-12-06T12:00:00Z",
-      "league_code": "ELC",
-      "league_name": "Championship",
-      "home_team": {
-        "name": "Burnley",
-        "crest": "https://crests.football-data.org/328.png"
-      },
-      "away_team": {
-        "name": "Preston NE",
-        "crest": "https://crests.football-data.org/1081.png"
-      },
-      "prediction": {
-        "xg_home": 1.69,
-        "xg_away": 1.45,
-        "win_probs": {
-          "home": 43.2,
-          "draw": 23.6,
-          "away": 33.2
-        },
-        "over_under_25": {
-          "over": 60.7,
-          "under": 39.3
-        },
-        "btts": {
-          "yes": 62.5,
-          "no": 37.5
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 10.6
-          },
-          {
-            "score": "2-1",
-            "pct": 9.0
-          },
-          {
-            "score": "1-2",
-            "pct": 7.7
-          }
-        ],
-        "max_confidence": 60.7
-      }
+    "over_under_25": {
+     "over": 74.3,
+     "under": 25.7
     },
-    {
-      "id": 564768,
-      "utcDate": "2026-12-06T13:00:00Z",
-      "league_code": "PD",
-      "league_name": "Primera Division",
-      "home_team": {
-        "name": "Osasuna",
-        "crest": "https://crests.football-data.org/79.png"
-      },
-      "away_team": {
-        "name": "Elche",
-        "crest": "https://crests.football-data.org/285.png"
-      },
-      "prediction": {
-        "xg_home": 1.22,
-        "xg_away": 1.42,
-        "win_probs": {
-          "home": 32.4,
-          "draw": 26.0,
-          "away": 41.6
-        },
-        "over_under_25": {
-          "over": 49.2,
-          "under": 50.8
-        },
-        "btts": {
-          "yes": 53.5,
-          "no": 46.5
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 12.4
-          },
-          {
-            "score": "0-1",
-            "pct": 10.1
-          },
-          {
-            "score": "1-2",
-            "pct": 8.8
-          }
-        ],
-        "max_confidence": 50.8
-      }
+    "over_under_35": {
+     "over": 54.2,
+     "under": 45.8
     },
-    {
-      "id": 558811,
-      "utcDate": "2026-12-06T13:30:00Z",
-      "league_code": "DED",
-      "league_name": "Eredivisie",
-      "home_team": {
-        "name": "Ajax",
-        "crest": "https://crests.football-data.org/678.png"
-      },
-      "away_team": {
-        "name": "Utrecht",
-        "crest": "https://crests.football-data.org/676.png"
-      },
-      "prediction": {
-        "xg_home": 3.51,
-        "xg_away": 1.3,
-        "win_probs": {
-          "home": 76.9,
-          "draw": 12.5,
-          "away": 10.6
-        },
-        "over_under_25": {
-          "over": 84.8,
-          "under": 15.2
-        },
-        "btts": {
-          "yes": 70.5,
-          "no": 29.5
-        },
-        "top_scores": [
-          {
-            "score": "3-1",
-            "pct": 8.2
-          },
-          {
-            "score": "4-1",
-            "pct": 7.2
-          },
-          {
-            "score": "2-1",
-            "pct": 7.0
-          }
-        ],
-        "max_confidence": 84.8
-      }
+    "btts": {
+     "yes": 72.3,
+     "no": 27.7
     },
-    {
-      "id": 558818,
-      "utcDate": "2026-12-06T13:30:00Z",
-      "league_code": "DED",
-      "league_name": "Eredivisie",
-      "home_team": {
-        "name": "Go Ahead",
-        "crest": "https://crests.football-data.org/718.png"
-      },
-      "away_team": {
-        "name": "Twente",
-        "crest": "https://crests.football-data.org/666.png"
-      },
-      "prediction": {
-        "xg_home": 1.02,
-        "xg_away": 2.68,
-        "win_probs": {
-          "home": 12.1,
-          "draw": 15.8,
-          "away": 72.1
-        },
-        "over_under_25": {
-          "over": 70.9,
-          "under": 29.1
-        },
-        "btts": {
-          "yes": 59.4,
-          "no": 40.6
-        },
-        "top_scores": [
-          {
-            "score": "1-2",
-            "pct": 9.2
-          },
-          {
-            "score": "0-2",
-            "pct": 9.1
-          },
-          {
-            "score": "1-3",
-            "pct": 8.3
-          }
-        ],
-        "max_confidence": 72.1
-      }
+    "top_scores": [
+     {
+      "score": "2-1",
+      "pct": 8.6
+     },
+     {
+      "score": "1-1",
+      "pct": 8.2
+     },
+     {
+      "score": "2-2",
+      "pct": 6.9
+     }
+    ],
+    "max_confidence": 52.1
+   }
+  },
+  {
+   "id": 558499,
+   "utcDate": "2026-12-06T11:30:00Z",
+   "league_code": "SA",
+   "league_name": "Serie A",
+   "home_team": {
+    "name": "Genoa",
+    "crest": "https://crests.football-data.org/107.png"
+   },
+   "away_team": {
+    "name": "Torino",
+    "crest": "https://crests.football-data.org/586.png"
+   },
+   "prediction": {
+    "xg_home": 1.17,
+    "xg_away": 1.33,
+    "win_probs": {
+     "home": 31.8,
+     "draw": 29.0,
+     "away": 39.2
     },
-    {
-      "id": 560675,
-      "utcDate": "2026-12-06T14:00:00Z",
-      "league_code": "PL",
-      "league_name": "Premier League",
-      "home_team": {
-        "name": "Newcastle",
-        "crest": "https://crests.football-data.org/67.png"
-      },
-      "away_team": {
-        "name": "Sunderland",
-        "crest": "https://crests.football-data.org/71.png"
-      },
-      "prediction": {
-        "xg_home": 1.58,
-        "xg_away": 0.86,
-        "win_probs": {
-          "home": 54.1,
-          "draw": 25.3,
-          "away": 20.6
-        },
-        "over_under_25": {
-          "over": 43.9,
-          "under": 56.1
-        },
-        "btts": {
-          "yes": 45.8,
-          "no": 54.2
-        },
-        "top_scores": [
-          {
-            "score": "1-0",
-            "pct": 13.8
-          },
-          {
-            "score": "1-1",
-            "pct": 11.9
-          },
-          {
-            "score": "2-0",
-            "pct": 10.9
-          }
-        ],
-        "max_confidence": 56.1
-      }
+    "over_under_15": {
+     "over": 72.2,
+     "under": 27.8
     },
-    {
-      "id": 559603,
-      "utcDate": "2026-12-06T14:00:00Z",
-      "league_code": "FL1",
-      "league_name": "Ligue 1",
-      "home_team": {
-        "name": "Troyes",
-        "crest": "https://crests.football-data.org/531.png"
-      },
-      "away_team": {
-        "name": "Olympique Lyon",
-        "crest": "https://crests.football-data.org/523.png"
-      },
-      "prediction": {
-        "xg_home": 0.76,
-        "xg_away": 1.71,
-        "win_probs": {
-          "home": 16.5,
-          "draw": 23.6,
-          "away": 59.9
-        },
-        "over_under_25": {
-          "over": 44.9,
-          "under": 55.1
-        },
-        "btts": {
-          "yes": 43.8,
-          "no": 56.2
-        },
-        "top_scores": [
-          {
-            "score": "0-1",
-            "pct": 14.4
-          },
-          {
-            "score": "0-2",
-            "pct": 12.3
-          },
-          {
-            "score": "1-1",
-            "pct": 11.0
-          }
-        ],
-        "max_confidence": 59.9
-      }
+    "over_under_25": {
+     "over": 45.5,
+     "under": 54.5
     },
-    {
-      "id": 558504,
-      "utcDate": "2026-12-06T14:00:00Z",
-      "league_code": "SA",
-      "league_name": "Serie A",
-      "home_team": {
-        "name": "Lazio",
-        "crest": "https://crests.football-data.org/110.png"
-      },
-      "away_team": {
-        "name": "Atalanta",
-        "crest": "https://crests.football-data.org/102.png"
-      },
-      "prediction": {
-        "xg_home": 2.6,
-        "xg_away": 1.02,
-        "win_probs": {
-          "home": 70.7,
-          "draw": 16.4,
-          "away": 12.9
-        },
-        "over_under_25": {
-          "over": 69.6,
-          "under": 30.4
-        },
-        "btts": {
-          "yes": 59.2,
-          "no": 40.8
-        },
-        "top_scores": [
-          {
-            "score": "2-1",
-            "pct": 9.4
-          },
-          {
-            "score": "2-0",
-            "pct": 9.2
-          },
-          {
-            "score": "3-1",
-            "pct": 8.1
-          }
-        ],
-        "max_confidence": 70.7
-      }
+    "over_under_35": {
+     "over": 24.2,
+     "under": 75.8
     },
-    {
-      "id": 560681,
-      "utcDate": "2026-12-06T14:00:00Z",
-      "league_code": "PL",
-      "league_name": "Premier League",
-      "home_team": {
-        "name": "Everton",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "away_team": {
-        "name": "Fulham",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "prediction": {
-        "xg_home": 1.03,
-        "xg_away": 1.03,
-        "win_probs": {
-          "home": 35.1,
-          "draw": 30.3,
-          "away": 34.6
-        },
-        "over_under_25": {
-          "over": 33.9,
-          "under": 66.1
-        },
-        "btts": {
-          "yes": 41.3,
-          "no": 58.7
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 13.5
-          },
-          {
-            "score": "1-0",
-            "pct": 13.2
-          },
-          {
-            "score": "0-1",
-            "pct": 13.1
-          }
-        ],
-        "max_confidence": 66.1
-      }
+    "btts": {
+     "yes": 51.7,
+     "no": 48.3
     },
-    {
-      "id": 565876,
-      "utcDate": "2026-12-06T14:30:00Z",
-      "league_code": "BL1",
-      "league_name": "Bundesliga",
-      "home_team": {
-        "name": "Schalke",
-        "crest": "https://crests.football-data.org/6.png"
-      },
-      "away_team": {
-        "name": "Dortmund",
-        "crest": "https://crests.football-data.org/4.png"
-      },
-      "prediction": {
-        "xg_home": 0.47,
-        "xg_away": 1.67,
-        "win_probs": {
-          "home": 10.0,
-          "draw": 23.1,
-          "away": 66.9
-        },
-        "over_under_25": {
-          "over": 35.9,
-          "under": 64.1
-        },
-        "btts": {
-          "yes": 30.4,
-          "no": 69.6
-        },
-        "top_scores": [
-          {
-            "score": "0-1",
-            "pct": 19.7
-          },
-          {
-            "score": "0-2",
-            "pct": 16.4
-          },
-          {
-            "score": "0-0",
-            "pct": 11.8
-          }
-        ],
-        "max_confidence": 66.9
-      }
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 13.8
+     },
+     {
+      "score": "0-1",
+      "pct": 9.9
+     },
+     {
+      "score": "0-0",
+      "pct": 9.3
+     }
+    ],
+    "max_confidence": 39.2
+   }
+  },
+  {
+   "id": 561987,
+   "utcDate": "2026-12-06T12:00:00Z",
+   "league_code": "ELC",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Burnley",
+    "crest": "https://crests.football-data.org/328.png"
+   },
+   "away_team": {
+    "name": "Preston NE",
+    "crest": "https://crests.football-data.org/1081.png"
+   },
+   "prediction": {
+    "xg_home": 1.66,
+    "xg_away": 1.46,
+    "win_probs": {
+     "home": 41.5,
+     "draw": 25.4,
+     "away": 33.1
     },
-    {
-      "id": 564775,
-      "utcDate": "2026-12-06T15:15:00Z",
-      "league_code": "PD",
-      "league_name": "Primera Division",
-      "home_team": {
-        "name": "Athletic",
-        "crest": "https://crests.football-data.org/77.png"
-      },
-      "away_team": {
-        "name": "Real Madrid",
-        "crest": "https://crests.football-data.org/86.png"
-      },
-      "prediction": {
-        "xg_home": 0.96,
-        "xg_away": 1.93,
-        "win_probs": {
-          "home": 18.2,
-          "draw": 21.8,
-          "away": 60.0
-        },
-        "over_under_25": {
-          "over": 54.9,
-          "under": 45.1
-        },
-        "btts": {
-          "yes": 52.6,
-          "no": 47.4
-        },
-        "top_scores": [
-          {
-            "score": "0-1",
-            "pct": 10.8
-          },
-          {
-            "score": "0-2",
-            "pct": 10.4
-          },
-          {
-            "score": "1-1",
-            "pct": 10.3
-          }
-        ],
-        "max_confidence": 60.0
-      }
+    "over_under_15": {
+     "over": 82.6,
+     "under": 17.4
     },
-    {
-      "id": 567371,
-      "utcDate": "2026-12-06T15:30:00Z",
-      "league_code": "PPL",
-      "league_name": "Primeira Liga",
-      "home_team": {
-        "name": "Rio Ave",
-        "crest": "https://crests.football-data.org/496.png"
-      },
-      "away_team": {
-        "name": "Casa Pia",
-        "crest": "https://crests.football-data.org/6618.png"
-      },
-      "prediction": {
-        "xg_home": 1.08,
-        "xg_away": 1.02,
-        "win_probs": {
-          "home": 36.5,
-          "draw": 30.0,
-          "away": 33.5
-        },
-        "over_under_25": {
-          "over": 35.0,
-          "under": 65.0
-        },
-        "btts": {
-          "yes": 42.2,
-          "no": 57.8
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 13.5
-          },
-          {
-            "score": "1-0",
-            "pct": 13.2
-          },
-          {
-            "score": "0-1",
-            "pct": 12.5
-          }
-        ],
-        "max_confidence": 65.0
-      }
+    "over_under_25": {
+     "over": 60.3,
+     "under": 39.7
     },
-    {
-      "id": 567366,
-      "utcDate": "2026-12-06T15:30:00Z",
-      "league_code": "PPL",
-      "league_name": "Primeira Liga",
-      "home_team": {
-        "name": "Amadora",
-        "crest": "https://crests.football-data.org/9136.png"
-      },
-      "away_team": {
-        "name": "Gil Vicente",
-        "crest": "https://crests.football-data.org/5533.png"
-      },
-      "prediction": {
-        "xg_home": 0.95,
-        "xg_away": 1.61,
-        "win_probs": {
-          "home": 22.3,
-          "draw": 25.0,
-          "away": 52.7
-        },
-        "over_under_25": {
-          "over": 47.0,
-          "under": 53.0
-        },
-        "btts": {
-          "yes": 49.0,
-          "no": 51.0
-        },
-        "top_scores": [
-          {
-            "score": "0-1",
-            "pct": 12.5
-          },
-          {
-            "score": "1-1",
-            "pct": 11.8
-          },
-          {
-            "score": "0-2",
-            "pct": 10.0
-          }
-        ],
-        "max_confidence": 53.0
-      }
+    "over_under_35": {
+     "over": 37.9,
+     "under": 62.1
     },
-    {
-      "id": 558810,
-      "utcDate": "2026-12-06T15:45:00Z",
-      "league_code": "DED",
-      "league_name": "Eredivisie",
-      "home_team": {
-        "name": "Den Haag",
-        "crest": "https://crests.football-data.org/680.png"
-      },
-      "away_team": {
-        "name": "Excelsior",
-        "crest": "https://crests.football-data.org/670.png"
-      },
-      "prediction": {
-        "xg_home": 1.66,
-        "xg_away": 1.78,
-        "win_probs": {
-          "home": 36.4,
-          "draw": 22.5,
-          "away": 41.1
-        },
-        "over_under_25": {
-          "over": 66.7,
-          "under": 33.3
-        },
-        "btts": {
-          "yes": 67.3,
-          "no": 32.7
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 9.5
-          },
-          {
-            "score": "1-2",
-            "pct": 8.5
-          },
-          {
-            "score": "2-1",
-            "pct": 7.9
-          }
-        ],
-        "max_confidence": 66.7
-      }
+    "btts": {
+     "yes": 63.0,
+     "no": 37.0
     },
-    {
-      "id": 559608,
-      "utcDate": "2026-12-06T16:15:00Z",
-      "league_code": "FL1",
-      "league_name": "Ligue 1",
-      "home_team": {
-        "name": "Stade Rennais",
-        "crest": "https://crests.football-data.org/529.png"
-      },
-      "away_team": {
-        "name": "Brest",
-        "crest": "https://crests.football-data.org/512.png"
-      },
-      "prediction": {
-        "xg_home": 1.41,
-        "xg_away": 2.17,
-        "win_probs": {
-          "home": 24.7,
-          "draw": 20.7,
-          "away": 54.6
-        },
-        "over_under_25": {
-          "over": 69.2,
-          "under": 30.8
-        },
-        "btts": {
-          "yes": 66.9,
-          "no": 33.1
-        },
-        "top_scores": [
-          {
-            "score": "1-2",
-            "pct": 9.3
-          },
-          {
-            "score": "1-1",
-            "pct": 8.6
-          },
-          {
-            "score": "1-3",
-            "pct": 6.7
-          }
-        ],
-        "max_confidence": 69.2
-      }
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 11.6
+     },
+     {
+      "score": "2-1",
+      "pct": 8.9
+     },
+     {
+      "score": "1-2",
+      "pct": 7.8
+     }
+    ],
+    "max_confidence": 41.5
+   }
+  },
+  {
+   "id": 564768,
+   "utcDate": "2026-12-06T13:00:00Z",
+   "league_code": "PD",
+   "league_name": "Primera Division",
+   "home_team": {
+    "name": "Osasuna",
+    "crest": "https://crests.football-data.org/79.png"
+   },
+   "away_team": {
+    "name": "Elche",
+    "crest": "https://crests.football-data.org/285.png"
+   },
+   "prediction": {
+    "xg_home": 1.27,
+    "xg_away": 1.44,
+    "win_probs": {
+     "home": 32.4,
+     "draw": 27.6,
+     "away": 40.0
     },
-    {
-      "id": 560672,
-      "utcDate": "2026-12-06T16:30:00Z",
-      "league_code": "PL",
-      "league_name": "Premier League",
-      "home_team": {
-        "name": "Tottenham",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "away_team": {
-        "name": "Arsenal",
-        "crest": "https://crests.football-data.org/57.png"
-      },
-      "prediction": {
-        "xg_home": 0.77,
-        "xg_away": 1.1,
-        "win_probs": {
-          "home": 25.2,
-          "draw": 31.5,
-          "away": 43.3
-        },
-        "over_under_25": {
-          "over": 28.8,
-          "under": 71.2
-        },
-        "btts": {
-          "yes": 35.8,
-          "no": 64.2
-        },
-        "top_scores": [
-          {
-            "score": "0-1",
-            "pct": 17.0
-          },
-          {
-            "score": "0-0",
-            "pct": 15.4
-          },
-          {
-            "score": "1-1",
-            "pct": 13.0
-          }
-        ],
-        "max_confidence": 71.2
-      }
+    "over_under_15": {
+     "over": 76.2,
+     "under": 23.8
     },
-    {
-      "id": 565880,
-      "utcDate": "2026-12-06T16:30:00Z",
-      "league_code": "BL1",
-      "league_name": "Bundesliga",
-      "home_team": {
-        "name": "Elversberg",
-        "crest": "https://crests.football-data.org/719.png"
-      },
-      "away_team": {
-        "name": "Stuttgart",
-        "crest": "https://crests.football-data.org/10.png"
-      },
-      "prediction": {
-        "xg_home": 1.46,
-        "xg_away": 1.93,
-        "win_probs": {
-          "home": 29.4,
-          "draw": 22.2,
-          "away": 48.4
-        },
-        "over_under_25": {
-          "over": 65.6,
-          "under": 34.4
-        },
-        "btts": {
-          "yes": 65.6,
-          "no": 34.4
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 9.6
-          },
-          {
-            "score": "1-2",
-            "pct": 9.2
-          },
-          {
-            "score": "2-1",
-            "pct": 7.0
-          }
-        ],
-        "max_confidence": 65.6
-      }
+    "over_under_25": {
+     "over": 50.7,
+     "under": 49.3
     },
-    {
-      "id": 558500,
-      "utcDate": "2026-12-06T17:00:00Z",
-      "league_code": "SA",
-      "league_name": "Serie A",
-      "home_team": {
-        "name": "Juventus",
-        "crest": "https://crests.football-data.org/109.png"
-      },
-      "away_team": {
-        "name": "Udinese",
-        "crest": "https://crests.football-data.org/115.png"
-      },
-      "prediction": {
-        "xg_home": 1.83,
-        "xg_away": 0.93,
-        "win_probs": {
-          "home": 58.6,
-          "draw": 22.7,
-          "away": 18.7
-        },
-        "over_under_25": {
-          "over": 52.0,
-          "under": 48.0
-        },
-        "btts": {
-          "yes": 50.7,
-          "no": 49.3
-        },
-        "top_scores": [
-          {
-            "score": "1-0",
-            "pct": 11.6
-          },
-          {
-            "score": "1-1",
-            "pct": 10.8
-          },
-          {
-            "score": "2-0",
-            "pct": 10.7
-          }
-        ],
-        "max_confidence": 58.6
-      }
+    "over_under_35": {
+     "over": 28.7,
+     "under": 71.3
     },
-    {
-      "id": 564774,
-      "utcDate": "2026-12-06T17:30:00Z",
-      "league_code": "PD",
-      "league_name": "Primera Division",
-      "home_team": {
-        "name": "Getafe",
-        "crest": "https://crests.football-data.org/82.png"
-      },
-      "away_team": {
-        "name": "Valencia",
-        "crest": "https://crests.football-data.org/95.png"
-      },
-      "prediction": {
-        "xg_home": 0.74,
-        "xg_away": 0.86,
-        "win_probs": {
-          "home": 29.0,
-          "draw": 35.3,
-          "away": 35.7
-        },
-        "over_under_25": {
-          "over": 21.5,
-          "under": 78.5
-        },
-        "btts": {
-          "yes": 30.1,
-          "no": 69.9
-        },
-        "top_scores": [
-          {
-            "score": "0-0",
-            "pct": 20.3
-          },
-          {
-            "score": "0-1",
-            "pct": 17.4
-          },
-          {
-            "score": "1-0",
-            "pct": 15.0
-          }
-        ],
-        "max_confidence": 78.5
-      }
+    "btts": {
+     "yes": 55.7,
+     "no": 44.3
     },
-    {
-      "id": 567370,
-      "utcDate": "2026-12-06T18:00:00Z",
-      "league_code": "PPL",
-      "league_name": "Primeira Liga",
-      "home_team": {
-        "name": "Estoril Praia",
-        "crest": "https://crests.football-data.org/582.png"
-      },
-      "away_team": {
-        "name": "Vitória SC",
-        "crest": "https://crests.football-data.org/5543.png"
-      },
-      "prediction": {
-        "xg_home": 0.6,
-        "xg_away": 1.53,
-        "win_probs": {
-          "home": 14.5,
-          "draw": 25.6,
-          "away": 59.9
-        },
-        "over_under_25": {
-          "over": 36.0,
-          "under": 64.0
-        },
-        "btts": {
-          "yes": 35.6,
-          "no": 64.4
-        },
-        "top_scores": [
-          {
-            "score": "0-1",
-            "pct": 18.1
-          },
-          {
-            "score": "0-2",
-            "pct": 13.9
-          },
-          {
-            "score": "0-0",
-            "pct": 11.8
-          }
-        ],
-        "max_confidence": 64.0
-      }
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 13.2
+     },
+     {
+      "score": "1-2",
+      "pct": 8.7
+     },
+     {
+      "score": "0-1",
+      "pct": 8.6
+     }
+    ],
+    "max_confidence": 40.0
+   }
+  },
+  {
+   "id": 558811,
+   "utcDate": "2026-12-06T13:30:00Z",
+   "league_code": "DED",
+   "league_name": "Eredivisie",
+   "home_team": {
+    "name": "Ajax",
+    "crest": "https://crests.football-data.org/678.png"
+   },
+   "away_team": {
+    "name": "Utrecht",
+    "crest": "https://crests.football-data.org/676.png"
+   },
+   "prediction": {
+    "xg_home": 3.23,
+    "xg_away": 1.39,
+    "win_probs": {
+     "home": 72.8,
+     "draw": 14.5,
+     "away": 12.7
     },
-    {
-      "id": 559607,
-      "utcDate": "2026-12-06T19:45:00Z",
-      "league_code": "FL1",
-      "league_name": "Ligue 1",
-      "home_team": {
-        "name": "Marseille",
-        "crest": "https://crests.football-data.org/516.png"
-      },
-      "away_team": {
-        "name": "Nice",
-        "crest": "https://crests.football-data.org/522.png"
-      },
-      "prediction": {
-        "xg_home": 1.88,
-        "xg_away": 1.65,
-        "win_probs": {
-          "home": 43.6,
-          "draw": 22.2,
-          "away": 34.2
-        },
-        "over_under_25": {
-          "over": 68.2,
-          "under": 31.8
-        },
-        "btts": {
-          "yes": 68.3,
-          "no": 31.7
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 9.2
-          },
-          {
-            "score": "2-1",
-            "pct": 8.6
-          },
-          {
-            "score": "1-2",
-            "pct": 7.5
-          }
-        ],
-        "max_confidence": 68.2
-      }
+    "over_under_15": {
+     "over": 94.8,
+     "under": 5.2
     },
-    {
-      "id": 558505,
-      "utcDate": "2026-12-06T19:45:00Z",
-      "league_code": "SA",
-      "league_name": "Serie A",
-      "home_team": {
-        "name": "Milan",
-        "crest": "https://crests.football-data.org/98.png"
-      },
-      "away_team": {
-        "name": "Parma",
-        "crest": "https://crests.football-data.org/112.png"
-      },
-      "prediction": {
-        "xg_home": 2.52,
-        "xg_away": 0.69,
-        "win_probs": {
-          "home": 76.9,
-          "draw": 14.9,
-          "away": 8.2
-        },
-        "over_under_25": {
-          "over": 61.8,
-          "under": 38.2
-        },
-        "btts": {
-          "yes": 45.8,
-          "no": 54.2
-        },
-        "top_scores": [
-          {
-            "score": "2-0",
-            "pct": 13.0
-          },
-          {
-            "score": "3-0",
-            "pct": 10.9
-          },
-          {
-            "score": "1-0",
-            "pct": 10.3
-          }
-        ],
-        "max_confidence": 76.9
-      }
+    "over_under_25": {
+     "over": 83.8,
+     "under": 16.2
     },
-    {
-      "id": 564771,
-      "utcDate": "2026-12-06T20:00:00Z",
-      "league_code": "PD",
-      "league_name": "Primera Division",
-      "home_team": {
-        "name": "Atleti",
-        "crest": "https://crests.football-data.org/78.png"
-      },
-      "away_team": {
-        "name": "Real Betis",
-        "crest": "https://crests.football-data.org/90.png"
-      },
-      "prediction": {
-        "xg_home": 1.63,
-        "xg_away": 1.03,
-        "win_probs": {
-          "home": 51.1,
-          "draw": 24.8,
-          "away": 24.1
-        },
-        "over_under_25": {
-          "over": 49.6,
-          "under": 50.4
-        },
-        "btts": {
-          "yes": 51.7,
-          "no": 48.3
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 11.8
-          },
-          {
-            "score": "1-0",
-            "pct": 11.4
-          },
-          {
-            "score": "2-1",
-            "pct": 9.6
-          }
-        ],
-        "max_confidence": 51.1
-      }
+    "over_under_35": {
+     "over": 67.6,
+     "under": 32.4
     },
-    {
-      "id": 567373,
-      "utcDate": "2026-12-06T20:30:00Z",
-      "league_code": "PPL",
-      "league_name": "Primeira Liga",
-      "home_team": {
-        "name": "Famalicão",
-        "crest": "https://crests.football-data.org/5531.png"
-      },
-      "away_team": {
-        "name": "Acad. Viseu",
-        "crest": "https://crests.football-data.org/5527.png"
-      },
-      "prediction": {
-        "xg_home": 1.2,
-        "xg_away": 1.46,
-        "win_probs": {
-          "home": 31.1,
-          "draw": 25.8,
-          "away": 43.1
-        },
-        "over_under_25": {
-          "over": 49.5,
-          "under": 50.5
-        },
-        "btts": {
-          "yes": 53.5,
-          "no": 46.5
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 12.3
-          },
-          {
-            "score": "0-1",
-            "pct": 10.3
-          },
-          {
-            "score": "1-2",
-            "pct": 9.0
-          }
-        ],
-        "max_confidence": 50.5
-      }
+    "btts": {
+     "yes": 72.5,
+     "no": 27.5
     },
-    {
-      "id": 558506,
-      "utcDate": "2026-12-07T17:30:00Z",
-      "league_code": "SA",
-      "league_name": "Serie A",
-      "home_team": {
-        "name": "Venezia FC",
-        "crest": "https://crests.football-data.org/454.png"
-      },
-      "away_team": {
-        "name": "Sassuolo",
-        "crest": "https://crests.football-data.org/471.png"
-      },
-      "prediction": {
-        "xg_home": 1.14,
-        "xg_away": 1.55,
-        "win_probs": {
-          "home": 28.0,
-          "draw": 25.3,
-          "away": 46.7
-        },
-        "over_under_25": {
-          "over": 50.3,
-          "under": 49.7
-        },
-        "btts": {
-          "yes": 53.5,
-          "no": 46.5
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 12.0
-          },
-          {
-            "score": "0-1",
-            "pct": 10.5
-          },
-          {
-            "score": "1-2",
-            "pct": 9.3
-          }
-        ],
-        "max_confidence": 50.3
-      }
+    "top_scores": [
+     {
+      "score": "3-1",
+      "pct": 7.7
+     },
+     {
+      "score": "2-1",
+      "pct": 7.2
+     },
+     {
+      "score": "4-1",
+      "pct": 6.2
+     }
+    ],
+    "max_confidence": 72.8
+   }
+  },
+  {
+   "id": 558818,
+   "utcDate": "2026-12-06T13:30:00Z",
+   "league_code": "DED",
+   "league_name": "Eredivisie",
+   "home_team": {
+    "name": "Go Ahead",
+    "crest": "https://crests.football-data.org/718.png"
+   },
+   "away_team": {
+    "name": "Twente",
+    "crest": "https://crests.football-data.org/666.png"
+   },
+   "prediction": {
+    "xg_home": 1.14,
+    "xg_away": 2.55,
+    "win_probs": {
+     "home": 14.5,
+     "draw": 18.3,
+     "away": 67.2
     },
-    {
-      "id": 558503,
-      "utcDate": "2026-12-07T19:45:00Z",
-      "league_code": "SA",
-      "league_name": "Serie A",
-      "home_team": {
-        "name": "Fiorentina",
-        "crest": "https://crests.football-data.org/99.png"
-      },
-      "away_team": {
-        "name": "Cagliari",
-        "crest": "https://crests.football-data.org/104.png"
-      },
-      "prediction": {
-        "xg_home": 1.24,
-        "xg_away": 1.25,
-        "win_probs": {
-          "home": 36.3,
-          "draw": 27.1,
-          "away": 36.6
-        },
-        "over_under_25": {
-          "over": 45.2,
-          "under": 54.8
-        },
-        "btts": {
-          "yes": 50.6,
-          "no": 49.4
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 12.9
-          },
-          {
-            "score": "0-1",
-            "pct": 10.4
-          },
-          {
-            "score": "1-0",
-            "pct": 10.3
-          }
-        ],
-        "max_confidence": 54.8
-      }
+    "over_under_15": {
+     "over": 88.9,
+     "under": 11.1
     },
-    {
-      "id": 564769,
-      "utcDate": "2026-12-07T20:00:00Z",
-      "league_code": "PD",
-      "league_name": "Primera Division",
-      "home_team": {
-        "name": "Sevilla FC",
-        "crest": "https://crests.football-data.org/559.png"
-      },
-      "away_team": {
-        "name": "Málaga",
-        "crest": "https://crests.football-data.org/84.png"
-      },
-      "prediction": {
-        "xg_home": 2.0,
-        "xg_away": 1.01,
-        "win_probs": {
-          "home": 60.1,
-          "draw": 21.3,
-          "away": 18.6
-        },
-        "over_under_25": {
-          "over": 57.8,
-          "under": 42.2
-        },
-        "btts": {
-          "yes": 55.0,
-          "no": 45.0
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 10.0
-          },
-          {
-            "score": "2-1",
-            "pct": 10.0
-          },
-          {
-            "score": "1-0",
-            "pct": 9.9
-          }
-        ],
-        "max_confidence": 60.1
-      }
+    "over_under_25": {
+     "over": 71.3,
+     "under": 28.7
     },
-    {
-      "id": 567367,
-      "utcDate": "2026-12-07T20:15:00Z",
-      "league_code": "PPL",
-      "league_name": "Primeira Liga",
-      "home_team": {
-        "name": "Alverca",
-        "crest": "https://crests.football-data.org/7822.png"
-      },
-      "away_team": {
-        "name": "Moreirense",
-        "crest": "https://crests.football-data.org/583.png"
-      },
-      "prediction": {
-        "xg_home": 1.59,
-        "xg_away": 1.13,
-        "win_probs": {
-          "home": 48.0,
-          "draw": 25.0,
-          "away": 27.0
-        },
-        "over_under_25": {
-          "over": 51.0,
-          "under": 49.0
-        },
-        "btts": {
-          "yes": 53.8,
-          "no": 46.2
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "pct": 11.9
-          },
-          {
-            "score": "1-0",
-            "pct": 10.5
-          },
-          {
-            "score": "2-1",
-            "pct": 9.4
-          }
-        ],
-        "max_confidence": 51.0
-      }
-    }
-  ]
+    "over_under_35": {
+     "over": 50.4,
+     "under": 49.6
+    },
+    "btts": {
+     "yes": 63.3,
+     "no": 36.7
+    },
+    "top_scores": [
+     {
+      "score": "1-2",
+      "pct": 9.3
+     },
+     {
+      "score": "0-2",
+      "pct": 8.1
+     },
+     {
+      "score": "1-3",
+      "pct": 7.9
+     }
+    ],
+    "max_confidence": 67.2
+   }
+  },
+  {
+   "id": 558504,
+   "utcDate": "2026-12-06T14:00:00Z",
+   "league_code": "SA",
+   "league_name": "Serie A",
+   "home_team": {
+    "name": "Lazio",
+    "crest": "https://crests.football-data.org/110.png"
+   },
+   "away_team": {
+    "name": "Atalanta",
+    "crest": "https://crests.football-data.org/102.png"
+   },
+   "prediction": {
+    "xg_home": 2.42,
+    "xg_away": 1.12,
+    "win_probs": {
+     "home": 65.4,
+     "draw": 19.3,
+     "away": 15.3
+    },
+    "over_under_15": {
+     "over": 87.4,
+     "under": 12.6
+    },
+    "over_under_25": {
+     "over": 68.5,
+     "under": 31.5
+    },
+    "over_under_35": {
+     "over": 47.0,
+     "under": 53.0
+    },
+    "btts": {
+     "yes": 61.9,
+     "no": 38.1
+    },
+    "top_scores": [
+     {
+      "score": "2-1",
+      "pct": 9.5
+     },
+     {
+      "score": "2-0",
+      "pct": 8.5
+     },
+     {
+      "score": "1-1",
+      "pct": 8.5
+     }
+    ],
+    "max_confidence": 65.4
+   }
+  },
+  {
+   "id": 560681,
+   "utcDate": "2026-12-06T14:00:00Z",
+   "league_code": "PL",
+   "league_name": "Premier League",
+   "home_team": {
+    "name": "Everton",
+    "crest": "https://crests.football-data.org/62.png"
+   },
+   "away_team": {
+    "name": "Fulham",
+    "crest": "https://crests.football-data.org/63.png"
+   },
+   "prediction": {
+    "xg_home": 1.09,
+    "xg_away": 1.08,
+    "win_probs": {
+     "home": 34.4,
+     "draw": 31.6,
+     "away": 34.0
+    },
+    "over_under_15": {
+     "over": 64.8,
+     "under": 35.2
+    },
+    "over_under_25": {
+     "over": 36.8,
+     "under": 63.2
+    },
+    "over_under_35": {
+     "over": 17.4,
+     "under": 82.6
+    },
+    "btts": {
+     "yes": 44.8,
+     "no": 55.2
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 14.5
+     },
+     {
+      "score": "0-0",
+      "pct": 12.5
+     },
+     {
+      "score": "1-0",
+      "pct": 11.4
+     }
+    ],
+    "max_confidence": 34.4
+   }
+  },
+  {
+   "id": 559603,
+   "utcDate": "2026-12-06T14:00:00Z",
+   "league_code": "FL1",
+   "league_name": "Ligue 1",
+   "home_team": {
+    "name": "Troyes",
+    "crest": "https://crests.football-data.org/531.png"
+   },
+   "away_team": {
+    "name": "Olympique Lyon",
+    "crest": "https://crests.football-data.org/523.png"
+   },
+   "prediction": {
+    "xg_home": 0.87,
+    "xg_away": 1.67,
+    "win_probs": {
+     "home": 18.4,
+     "draw": 26.1,
+     "away": 55.5
+    },
+    "over_under_15": {
+     "over": 72.9,
+     "under": 27.1
+    },
+    "over_under_25": {
+     "over": 46.6,
+     "under": 53.4
+    },
+    "over_under_35": {
+     "over": 25.0,
+     "under": 75.0
+    },
+    "btts": {
+     "yes": 48.0,
+     "no": 52.0
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 12.4
+     },
+     {
+      "score": "0-1",
+      "pct": 12.3
+     },
+     {
+      "score": "0-2",
+      "pct": 11.0
+     }
+    ],
+    "max_confidence": 55.5
+   }
+  },
+  {
+   "id": 560675,
+   "utcDate": "2026-12-06T14:00:00Z",
+   "league_code": "PL",
+   "league_name": "Premier League",
+   "home_team": {
+    "name": "Newcastle",
+    "crest": "https://crests.football-data.org/67.png"
+   },
+   "away_team": {
+    "name": "Sunderland",
+    "crest": "https://crests.football-data.org/71.png"
+   },
+   "prediction": {
+    "xg_home": 1.54,
+    "xg_away": 0.95,
+    "win_probs": {
+     "home": 50.3,
+     "draw": 27.5,
+     "away": 22.2
+    },
+    "over_under_15": {
+     "over": 72.1,
+     "under": 27.9
+    },
+    "over_under_25": {
+     "over": 45.4,
+     "under": 54.6
+    },
+    "over_under_35": {
+     "over": 24.0,
+     "under": 76.0
+    },
+    "btts": {
+     "yes": 49.1,
+     "no": 50.9
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 13.1
+     },
+     {
+      "score": "1-0",
+      "pct": 11.8
+     },
+     {
+      "score": "2-0",
+      "pct": 9.9
+     }
+    ],
+    "max_confidence": 50.3
+   }
+  },
+  {
+   "id": 565876,
+   "utcDate": "2026-12-06T14:30:00Z",
+   "league_code": "BL1",
+   "league_name": "Bundesliga",
+   "home_team": {
+    "name": "Schalke",
+    "crest": "https://crests.football-data.org/6.png"
+   },
+   "away_team": {
+    "name": "Dortmund",
+    "crest": "https://crests.football-data.org/4.png"
+   },
+   "prediction": {
+    "xg_home": 0.63,
+    "xg_away": 1.67,
+    "win_probs": {
+     "home": 12.9,
+     "draw": 25.3,
+     "away": 61.8
+    },
+    "over_under_15": {
+     "over": 67.9,
+     "under": 32.1
+    },
+    "over_under_25": {
+     "over": 40.6,
+     "under": 59.4
+    },
+    "over_under_35": {
+     "over": 20.2,
+     "under": 79.8
+    },
+    "btts": {
+     "yes": 39.0,
+     "no": 61.0
+    },
+    "top_scores": [
+     {
+      "score": "0-1",
+      "pct": 15.8
+     },
+     {
+      "score": "0-2",
+      "pct": 13.9
+     },
+     {
+      "score": "1-1",
+      "pct": 11.4
+     }
+    ],
+    "max_confidence": 61.8
+   }
+  },
+  {
+   "id": 564775,
+   "utcDate": "2026-12-06T15:15:00Z",
+   "league_code": "PD",
+   "league_name": "Primera Division",
+   "home_team": {
+    "name": "Athletic",
+    "crest": "https://crests.football-data.org/77.png"
+   },
+   "away_team": {
+    "name": "Real Madrid",
+    "crest": "https://crests.football-data.org/86.png"
+   },
+   "prediction": {
+    "xg_home": 1.03,
+    "xg_away": 1.89,
+    "win_probs": {
+     "home": 19.5,
+     "draw": 23.9,
+     "away": 56.6
+    },
+    "over_under_15": {
+     "over": 79.8,
+     "under": 20.2
+    },
+    "over_under_25": {
+     "over": 56.0,
+     "under": 44.0
+    },
+    "over_under_35": {
+     "over": 33.6,
+     "under": 66.4
+    },
+    "btts": {
+     "yes": 55.5,
+     "no": 44.5
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 11.3
+     },
+     {
+      "score": "1-2",
+      "pct": 9.9
+     },
+     {
+      "score": "0-2",
+      "pct": 9.6
+     }
+    ],
+    "max_confidence": 56.6
+   }
+  },
+  {
+   "id": 567371,
+   "utcDate": "2026-12-06T15:30:00Z",
+   "league_code": "PPL",
+   "league_name": "Primeira Liga",
+   "home_team": {
+    "name": "Rio Ave",
+    "crest": "https://crests.football-data.org/496.png"
+   },
+   "away_team": {
+    "name": "Casa Pia",
+    "crest": "https://crests.football-data.org/6618.png"
+   },
+   "prediction": {
+    "xg_home": 1.14,
+    "xg_away": 1.11,
+    "win_probs": {
+     "home": 35.3,
+     "draw": 30.9,
+     "away": 33.8
+    },
+    "over_under_15": {
+     "over": 66.7,
+     "under": 33.3
+    },
+    "over_under_25": {
+     "over": 39.0,
+     "under": 61.0
+    },
+    "over_under_35": {
+     "over": 19.0,
+     "under": 81.0
+    },
+    "btts": {
+     "yes": 46.6,
+     "no": 53.4
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 14.4
+     },
+     {
+      "score": "0-0",
+      "pct": 11.6
+     },
+     {
+      "score": "1-0",
+      "pct": 11.0
+     }
+    ],
+    "max_confidence": 35.3
+   }
+  },
+  {
+   "id": 567366,
+   "utcDate": "2026-12-06T15:30:00Z",
+   "league_code": "PPL",
+   "league_name": "Primeira Liga",
+   "home_team": {
+    "name": "Amadora",
+    "crest": "https://crests.football-data.org/9136.png"
+   },
+   "away_team": {
+    "name": "Gil Vicente",
+    "crest": "https://crests.football-data.org/5533.png"
+   },
+   "prediction": {
+    "xg_home": 1.02,
+    "xg_away": 1.57,
+    "win_probs": {
+     "home": 23.6,
+     "draw": 27.2,
+     "away": 49.2
+    },
+    "over_under_15": {
+     "over": 74.1,
+     "under": 25.9
+    },
+    "over_under_25": {
+     "over": 48.0,
+     "under": 52.0
+    },
+    "over_under_35": {
+     "over": 26.3,
+     "under": 73.7
+    },
+    "btts": {
+     "yes": 51.7,
+     "no": 48.3
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 13.0
+     },
+     {
+      "score": "0-1",
+      "pct": 10.8
+     },
+     {
+      "score": "1-2",
+      "pct": 9.4
+     }
+    ],
+    "max_confidence": 49.2
+   }
+  },
+  {
+   "id": 558810,
+   "utcDate": "2026-12-06T15:45:00Z",
+   "league_code": "DED",
+   "league_name": "Eredivisie",
+   "home_team": {
+    "name": "Den Haag",
+    "crest": "https://crests.football-data.org/680.png"
+   },
+   "away_team": {
+    "name": "Excelsior",
+    "crest": "https://crests.football-data.org/670.png"
+   },
+   "prediction": {
+    "xg_home": 1.7,
+    "xg_away": 1.8,
+    "win_probs": {
+     "home": 36.1,
+     "draw": 23.7,
+     "away": 40.2
+    },
+    "over_under_15": {
+     "over": 87.2,
+     "under": 12.8
+    },
+    "over_under_25": {
+     "over": 68.0,
+     "under": 32.0
+    },
+    "over_under_35": {
+     "over": 46.5,
+     "under": 53.5
+    },
+    "btts": {
+     "yes": 69.1,
+     "no": 30.9
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 10.0
+     },
+     {
+      "score": "1-2",
+      "pct": 8.3
+     },
+     {
+      "score": "2-1",
+      "pct": 7.9
+     }
+    ],
+    "max_confidence": 40.2
+   }
+  },
+  {
+   "id": 559608,
+   "utcDate": "2026-12-06T16:15:00Z",
+   "league_code": "FL1",
+   "league_name": "Ligue 1",
+   "home_team": {
+    "name": "Stade Rennais",
+    "crest": "https://crests.football-data.org/529.png"
+   },
+   "away_team": {
+    "name": "Brest",
+    "crest": "https://crests.football-data.org/512.png"
+   },
+   "prediction": {
+    "xg_home": 1.43,
+    "xg_away": 2.05,
+    "win_probs": {
+     "home": 26.2,
+     "draw": 22.8,
+     "away": 51.0
+    },
+    "over_under_15": {
+     "over": 86.9,
+     "under": 13.1
+    },
+    "over_under_25": {
+     "over": 67.6,
+     "under": 32.4
+    },
+    "over_under_35": {
+     "over": 45.9,
+     "under": 54.1
+    },
+    "btts": {
+     "yes": 67.1,
+     "no": 32.9
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 9.8
+     },
+     {
+      "score": "1-2",
+      "pct": 9.2
+     },
+     {
+      "score": "2-2",
+      "pct": 6.6
+     }
+    ],
+    "max_confidence": 51.0
+   }
+  },
+  {
+   "id": 560672,
+   "utcDate": "2026-12-06T16:30:00Z",
+   "league_code": "PL",
+   "league_name": "Premier League",
+   "home_team": {
+    "name": "Tottenham",
+    "crest": "https://crests.football-data.org/73.png"
+   },
+   "away_team": {
+    "name": "Arsenal",
+    "crest": "https://crests.football-data.org/57.png"
+   },
+   "prediction": {
+    "xg_home": 0.85,
+    "xg_away": 1.15,
+    "win_probs": {
+     "home": 26.0,
+     "draw": 32.4,
+     "away": 41.6
+    },
+    "over_under_15": {
+     "over": 60.6,
+     "under": 39.4
+    },
+    "over_under_25": {
+     "over": 32.5,
+     "under": 67.5
+    },
+    "over_under_35": {
+     "over": 14.4,
+     "under": 85.6
+    },
+    "btts": {
+     "yes": 40.3,
+     "no": 59.7
+    },
+    "top_scores": [
+     {
+      "score": "0-0",
+      "pct": 14.5
+     },
+     {
+      "score": "0-1",
+      "pct": 14.4
+     },
+     {
+      "score": "1-1",
+      "pct": 14.3
+     }
+    ],
+    "max_confidence": 41.6
+   }
+  },
+  {
+   "id": 565880,
+   "utcDate": "2026-12-06T16:30:00Z",
+   "league_code": "BL1",
+   "league_name": "Bundesliga",
+   "home_team": {
+    "name": "Elversberg",
+    "crest": "https://crests.football-data.org/719.png"
+   },
+   "away_team": {
+    "name": "Stuttgart",
+    "crest": "https://crests.football-data.org/10.png"
+   },
+   "prediction": {
+    "xg_home": 1.5,
+    "xg_away": 1.89,
+    "win_probs": {
+     "home": 30.1,
+     "draw": 23.8,
+     "away": 46.1
+    },
+    "over_under_15": {
+     "over": 86.0,
+     "under": 14.0
+    },
+    "over_under_25": {
+     "over": 65.9,
+     "under": 34.1
+    },
+    "over_under_35": {
+     "over": 44.0,
+     "under": 56.0
+    },
+    "btts": {
+     "yes": 66.8,
+     "no": 33.2
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 10.3
+     },
+     {
+      "score": "1-2",
+      "pct": 9.0
+     },
+     {
+      "score": "2-1",
+      "pct": 7.2
+     }
+    ],
+    "max_confidence": 46.1
+   }
+  },
+  {
+   "id": 558500,
+   "utcDate": "2026-12-06T17:00:00Z",
+   "league_code": "SA",
+   "league_name": "Serie A",
+   "home_team": {
+    "name": "Juventus",
+    "crest": "https://crests.football-data.org/109.png"
+   },
+   "away_team": {
+    "name": "Udinese",
+    "crest": "https://crests.football-data.org/115.png"
+   },
+   "prediction": {
+    "xg_home": 1.79,
+    "xg_away": 1.01,
+    "win_probs": {
+     "home": 54.7,
+     "draw": 24.9,
+     "away": 20.4
+    },
+    "over_under_15": {
+     "over": 77.8,
+     "under": 22.2
+    },
+    "over_under_25": {
+     "over": 53.1,
+     "under": 46.9
+    },
+    "over_under_35": {
+     "over": 30.9,
+     "under": 69.1
+    },
+    "btts": {
+     "yes": 53.9,
+     "no": 46.1
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 11.9
+     },
+     {
+      "score": "1-0",
+      "pct": 10.0
+     },
+     {
+      "score": "2-1",
+      "pct": 9.8
+     }
+    ],
+    "max_confidence": 54.7
+   }
+  },
+  {
+   "id": 564774,
+   "utcDate": "2026-12-06T17:30:00Z",
+   "league_code": "PD",
+   "league_name": "Primera Division",
+   "home_team": {
+    "name": "Getafe",
+    "crest": "https://crests.football-data.org/82.png"
+   },
+   "away_team": {
+    "name": "Valencia",
+    "crest": "https://crests.football-data.org/95.png"
+   },
+   "prediction": {
+    "xg_home": 0.85,
+    "xg_away": 0.95,
+    "win_probs": {
+     "home": 29.8,
+     "draw": 34.9,
+     "away": 35.3
+    },
+    "over_under_15": {
+     "over": 54.9,
+     "under": 45.1
+    },
+    "over_under_25": {
+     "over": 27.0,
+     "under": 73.0
+    },
+    "over_under_35": {
+     "over": 10.9,
+     "under": 89.1
+    },
+    "btts": {
+     "yes": 36.3,
+     "no": 63.7
+    },
+    "top_scores": [
+     {
+      "score": "0-0",
+      "pct": 17.5
+     },
+     {
+      "score": "0-1",
+      "pct": 14.6
+     },
+     {
+      "score": "1-1",
+      "pct": 14.4
+     }
+    ],
+    "max_confidence": 35.3
+   }
+  },
+  {
+   "id": 567370,
+   "utcDate": "2026-12-06T18:00:00Z",
+   "league_code": "PPL",
+   "league_name": "Primeira Liga",
+   "home_team": {
+    "name": "Estoril Praia",
+    "crest": "https://crests.football-data.org/582.png"
+   },
+   "away_team": {
+    "name": "Vitória SC",
+    "crest": "https://crests.football-data.org/5543.png"
+   },
+   "prediction": {
+    "xg_home": 0.72,
+    "xg_away": 1.51,
+    "win_probs": {
+     "home": 16.8,
+     "draw": 27.8,
+     "away": 55.4
+    },
+    "over_under_15": {
+     "over": 66.3,
+     "under": 33.7
+    },
+    "over_under_25": {
+     "over": 38.7,
+     "under": 61.3
+    },
+    "over_under_35": {
+     "over": 18.7,
+     "under": 81.3
+    },
+    "btts": {
+     "yes": 41.0,
+     "no": 59.0
+    },
+    "top_scores": [
+     {
+      "score": "0-1",
+      "pct": 15.3
+     },
+     {
+      "score": "1-1",
+      "pct": 12.6
+     },
+     {
+      "score": "0-2",
+      "pct": 12.3
+     }
+    ],
+    "max_confidence": 55.4
+   }
+  },
+  {
+   "id": 558505,
+   "utcDate": "2026-12-06T19:45:00Z",
+   "league_code": "SA",
+   "league_name": "Serie A",
+   "home_team": {
+    "name": "Milan",
+    "crest": "https://crests.football-data.org/98.png"
+   },
+   "away_team": {
+    "name": "Parma",
+    "crest": "https://crests.football-data.org/112.png"
+   },
+   "prediction": {
+    "xg_home": 2.35,
+    "xg_away": 0.8,
+    "win_probs": {
+     "home": 71.3,
+     "draw": 18.3,
+     "away": 10.4
+    },
+    "over_under_15": {
+     "over": 83.0,
+     "under": 17.0
+    },
+    "over_under_25": {
+     "over": 61.1,
+     "under": 38.9
+    },
+    "over_under_35": {
+     "over": 38.8,
+     "under": 61.2
+    },
+    "btts": {
+     "yes": 50.6,
+     "no": 49.4
+    },
+    "top_scores": [
+     {
+      "score": "2-0",
+      "pct": 11.8
+     },
+     {
+      "score": "2-1",
+      "pct": 9.5
+     },
+     {
+      "score": "1-0",
+      "pct": 9.4
+     }
+    ],
+    "max_confidence": 71.3
+   }
+  },
+  {
+   "id": 559607,
+   "utcDate": "2026-12-06T19:45:00Z",
+   "league_code": "FL1",
+   "league_name": "Ligue 1",
+   "home_team": {
+    "name": "Marseille",
+    "crest": "https://crests.football-data.org/516.png"
+   },
+   "away_team": {
+    "name": "Nice",
+    "crest": "https://crests.football-data.org/522.png"
+   },
+   "prediction": {
+    "xg_home": 1.81,
+    "xg_away": 1.62,
+    "win_probs": {
+     "home": 42.1,
+     "draw": 23.9,
+     "away": 34.0
+    },
+    "over_under_15": {
+     "over": 86.4,
+     "under": 13.6
+    },
+    "over_under_25": {
+     "over": 66.6,
+     "under": 33.4
+    },
+    "over_under_35": {
+     "over": 44.8,
+     "under": 55.2
+    },
+    "btts": {
+     "yes": 67.9,
+     "no": 32.1
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 10.2
+     },
+     {
+      "score": "2-1",
+      "pct": 8.6
+     },
+     {
+      "score": "1-2",
+      "pct": 7.7
+     }
+    ],
+    "max_confidence": 42.1
+   }
+  },
+  {
+   "id": 564771,
+   "utcDate": "2026-12-06T20:00:00Z",
+   "league_code": "PD",
+   "league_name": "Primera Division",
+   "home_team": {
+    "name": "Atleti",
+    "crest": "https://crests.football-data.org/78.png"
+   },
+   "away_team": {
+    "name": "Real Betis",
+    "crest": "https://crests.football-data.org/90.png"
+   },
+   "prediction": {
+    "xg_home": 1.62,
+    "xg_away": 1.1,
+    "win_probs": {
+     "home": 48.4,
+     "draw": 26.6,
+     "away": 25.0
+    },
+    "over_under_15": {
+     "over": 76.3,
+     "under": 23.7
+    },
+    "over_under_25": {
+     "over": 51.0,
+     "under": 49.0
+    },
+    "over_under_35": {
+     "over": 28.9,
+     "under": 71.1
+    },
+    "btts": {
+     "yes": 54.4,
+     "no": 45.6
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 12.7
+     },
+     {
+      "score": "1-0",
+      "pct": 9.8
+     },
+     {
+      "score": "2-1",
+      "pct": 9.5
+     }
+    ],
+    "max_confidence": 48.4
+   }
+  },
+  {
+   "id": 567373,
+   "utcDate": "2026-12-06T20:30:00Z",
+   "league_code": "PPL",
+   "league_name": "Primeira Liga",
+   "home_team": {
+    "name": "Famalicão",
+    "crest": "https://crests.football-data.org/5531.png"
+   },
+   "away_team": {
+    "name": "Acad. Viseu",
+    "crest": "https://crests.football-data.org/5527.png"
+   },
+   "prediction": {
+    "xg_home": 1.22,
+    "xg_away": 1.44,
+    "win_probs": {
+     "home": 31.0,
+     "draw": 27.8,
+     "away": 41.2
+    },
+    "over_under_15": {
+     "over": 75.4,
+     "under": 24.6
+    },
+    "over_under_25": {
+     "over": 49.7,
+     "under": 50.3
+    },
+    "over_under_35": {
+     "over": 27.7,
+     "under": 72.3
+    },
+    "btts": {
+     "yes": 54.8,
+     "no": 45.2
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 13.3
+     },
+     {
+      "score": "0-1",
+      "pct": 9.1
+     },
+     {
+      "score": "1-2",
+      "pct": 8.8
+     }
+    ],
+    "max_confidence": 41.2
+   }
+  },
+  {
+   "id": 558506,
+   "utcDate": "2026-12-07T17:30:00Z",
+   "league_code": "SA",
+   "league_name": "Serie A",
+   "home_team": {
+    "name": "Venezia FC",
+    "crest": "https://crests.football-data.org/454.png"
+   },
+   "away_team": {
+    "name": "Sassuolo",
+    "crest": "https://crests.football-data.org/471.png"
+   },
+   "prediction": {
+    "xg_home": 1.25,
+    "xg_away": 1.55,
+    "win_probs": {
+     "home": 29.7,
+     "draw": 26.8,
+     "away": 43.5
+    },
+    "over_under_15": {
+     "over": 77.9,
+     "under": 22.1
+    },
+    "over_under_25": {
+     "over": 53.1,
+     "under": 46.9
+    },
+    "over_under_35": {
+     "over": 30.8,
+     "under": 69.2
+    },
+    "btts": {
+     "yes": 57.2,
+     "no": 42.8
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 12.7
+     },
+     {
+      "score": "1-2",
+      "pct": 9.1
+     },
+     {
+      "score": "0-1",
+      "pct": 8.5
+     }
+    ],
+    "max_confidence": 43.5
+   }
+  },
+  {
+   "id": 558503,
+   "utcDate": "2026-12-07T19:45:00Z",
+   "league_code": "SA",
+   "league_name": "Serie A",
+   "home_team": {
+    "name": "Fiorentina",
+    "crest": "https://crests.football-data.org/99.png"
+   },
+   "away_team": {
+    "name": "Cagliari",
+    "crest": "https://crests.football-data.org/104.png"
+   },
+   "prediction": {
+    "xg_home": 1.29,
+    "xg_away": 1.32,
+    "win_probs": {
+     "home": 34.9,
+     "draw": 28.3,
+     "away": 36.8
+    },
+    "over_under_15": {
+     "over": 74.4,
+     "under": 25.6
+    },
+    "over_under_25": {
+     "over": 48.4,
+     "under": 51.6
+    },
+    "over_under_35": {
+     "over": 26.6,
+     "under": 73.4
+    },
+    "btts": {
+     "yes": 54.1,
+     "no": 45.9
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 13.5
+     },
+     {
+      "score": "0-1",
+      "pct": 8.7
+     },
+     {
+      "score": "1-0",
+      "pct": 8.5
+     }
+    ],
+    "max_confidence": 36.8
+   }
+  },
+  {
+   "id": 564769,
+   "utcDate": "2026-12-07T20:00:00Z",
+   "league_code": "PD",
+   "league_name": "Primera Division",
+   "home_team": {
+    "name": "Sevilla FC",
+    "crest": "https://crests.football-data.org/559.png"
+   },
+   "away_team": {
+    "name": "Málaga",
+    "crest": "https://crests.football-data.org/84.png"
+   },
+   "prediction": {
+    "xg_home": 1.92,
+    "xg_away": 1.09,
+    "win_probs": {
+     "home": 55.9,
+     "draw": 23.7,
+     "away": 20.4
+    },
+    "over_under_15": {
+     "over": 81.0,
+     "under": 19.0
+    },
+    "over_under_25": {
+     "over": 57.8,
+     "under": 42.2
+    },
+    "over_under_35": {
+     "over": 35.4,
+     "under": 64.6
+    },
+    "btts": {
+     "yes": 57.4,
+     "no": 42.6
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 11.1
+     },
+     {
+      "score": "2-1",
+      "pct": 9.9
+     },
+     {
+      "score": "2-0",
+      "pct": 9.1
+     }
+    ],
+    "max_confidence": 55.9
+   }
+  },
+  {
+   "id": 567367,
+   "utcDate": "2026-12-07T20:15:00Z",
+   "league_code": "PPL",
+   "league_name": "Primeira Liga",
+   "home_team": {
+    "name": "Alverca",
+    "crest": "https://crests.football-data.org/7822.png"
+   },
+   "away_team": {
+    "name": "Moreirense",
+    "crest": "https://crests.football-data.org/583.png"
+   },
+   "prediction": {
+    "xg_home": 1.55,
+    "xg_away": 1.16,
+    "win_probs": {
+     "home": 45.3,
+     "draw": 27.1,
+     "away": 27.6
+    },
+    "over_under_15": {
+     "over": 76.3,
+     "under": 23.7
+    },
+    "over_under_25": {
+     "over": 51.0,
+     "under": 49.0
+    },
+    "over_under_35": {
+     "over": 28.9,
+     "under": 71.1
+    },
+    "btts": {
+     "yes": 55.1,
+     "no": 44.9
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 12.9
+     },
+     {
+      "score": "1-0",
+      "pct": 9.3
+     },
+     {
+      "score": "2-1",
+      "pct": 9.3
+     }
+    ],
+    "max_confidence": 45.3
+   }
+  }
+ ],
+ "live": [],
+ "results": [
+  {
+   "id": 567372,
+   "utcDate": "2026-12-05T20:30:00Z",
+   "league_name": "Primeira Liga",
+   "home_team": {
+    "name": "Braga",
+    "crest": "https://crests.football-data.org/5613.png"
+   },
+   "away_team": {
+    "name": "Arouca",
+    "crest": "https://crests.football-data.org/712.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 564773,
+   "utcDate": "2026-12-05T20:00:00Z",
+   "league_name": "Primera Division",
+   "home_team": {
+    "name": "Barça",
+    "crest": "https://crests.football-data.org/81.png"
+   },
+   "away_team": {
+    "name": "Celta",
+    "crest": "https://crests.football-data.org/558.png"
+   },
+   "score": {
+    "h": 4,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 558813,
+   "utcDate": "2026-12-05T20:00:00Z",
+   "league_name": "Eredivisie",
+   "home_team": {
+    "name": "Sittard",
+    "crest": "https://crests.football-data.org/1920.png"
+   },
+   "away_team": {
+    "name": "Zwolle",
+    "crest": "https://crests.football-data.org/684.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 560677,
+   "utcDate": "2026-12-05T20:00:00Z",
+   "league_name": "Premier League",
+   "home_team": {
+    "name": "Brentford",
+    "crest": "https://crests.football-data.org/402.png"
+   },
+   "away_team": {
+    "name": "Man City",
+    "crest": "https://crests.football-data.org/65.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 558508,
+   "utcDate": "2026-12-05T19:45:00Z",
+   "league_name": "Serie A",
+   "home_team": {
+    "name": "Napoli",
+    "crest": "https://crests.football-data.org/113.png"
+   },
+   "away_team": {
+    "name": "Lecce",
+    "crest": "https://crests.football-data.org/5890.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 559604,
+   "utcDate": "2026-12-05T19:45:00Z",
+   "league_name": "Ligue 1",
+   "home_team": {
+    "name": "Monaco",
+    "crest": "https://crests.football-data.org/548.png"
+   },
+   "away_team": {
+    "name": "Angers SCO",
+    "crest": "https://crests.football-data.org/532.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 559610,
+   "utcDate": "2026-12-05T19:45:00Z",
+   "league_name": "Ligue 1",
+   "home_team": {
+    "name": "Strasbourg",
+    "crest": "https://crests.football-data.org/576.png"
+   },
+   "away_team": {
+    "name": "Lorient",
+    "crest": "https://crests.football-data.org/525.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 559605,
+   "utcDate": "2026-12-05T19:45:00Z",
+   "league_name": "Ligue 1",
+   "home_team": {
+    "name": "RC Lens",
+    "crest": "https://crests.football-data.org/546.png"
+   },
+   "away_team": {
+    "name": "Le Havre",
+    "crest": "https://crests.football-data.org/533.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 559611,
+   "utcDate": "2026-12-05T19:45:00Z",
+   "league_name": "Ligue 1",
+   "home_team": {
+    "name": "Paris FC",
+    "crest": "https://crests.football-data.org/1045.png"
+   },
+   "away_team": {
+    "name": "Le Mans",
+    "crest": "https://crests.football-data.org/535.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 558814,
+   "utcDate": "2026-12-05T19:00:00Z",
+   "league_name": "Eredivisie",
+   "home_team": {
+    "name": "AZ",
+    "crest": "https://crests.football-data.org/682.png"
+   },
+   "away_team": {
+    "name": "PSV",
+    "crest": "https://crests.football-data.org/674.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 567368,
+   "utcDate": "2026-12-05T18:00:00Z",
+   "league_name": "Primeira Liga",
+   "home_team": {
+    "name": "Santa Clara",
+    "crest": "https://crests.football-data.org/5530.png"
+   },
+   "away_team": {
+    "name": "Porto",
+    "crest": "https://crests.football-data.org/503.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 558817,
+   "utcDate": "2026-12-05T17:45:00Z",
+   "league_name": "Eredivisie",
+   "home_team": {
+    "name": "Sparta",
+    "crest": "https://crests.football-data.org/6806.png"
+   },
+   "away_team": {
+    "name": "NEC",
+    "crest": "https://crests.football-data.org/1915.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 3
+   },
+   "check": null
+  },
+  {
+   "id": 560680,
+   "utcDate": "2026-12-05T17:30:00Z",
+   "league_name": "Premier League",
+   "home_team": {
+    "name": "Nottingham",
+    "crest": "https://crests.football-data.org/351.png"
+   },
+   "away_team": {
+    "name": "Brighton Hove",
+    "crest": "https://crests.football-data.org/397.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 565878,
+   "utcDate": "2026-12-05T17:30:00Z",
+   "league_name": "Bundesliga",
+   "home_team": {
+    "name": "Frankfurt",
+    "crest": "https://crests.football-data.org/19.png"
+   },
+   "away_team": {
+    "name": "Bremen",
+    "crest": "https://crests.football-data.org/12.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 564776,
+   "utcDate": "2026-12-05T17:30:00Z",
+   "league_name": "Primera Division",
+   "home_team": {
+    "name": "Villarreal",
+    "crest": "https://crests.football-data.org/94.png"
+   },
+   "away_team": {
+    "name": "Real Sociedad",
+    "crest": "https://crests.football-data.org/92.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 558501,
+   "utcDate": "2026-12-05T17:00:00Z",
+   "league_name": "Serie A",
+   "home_team": {
+    "name": "Frosinone",
+    "crest": "https://crests.football-data.org/470.png"
+   },
+   "away_team": {
+    "name": "Inter",
+    "crest": "https://crests.football-data.org/108.png"
+   },
+   "score": {
+    "h": 4,
+    "a": 4
+   },
+   "check": null
+  },
+  {
+   "id": 560673,
+   "utcDate": "2026-12-05T16:35:00Z",
+   "league_name": "Premier League",
+   "home_team": {
+    "name": "Man United",
+    "crest": "https://crests.football-data.org/66.png"
+   },
+   "away_team": {
+    "name": "Coventry City",
+    "crest": "https://crests.football-data.org/1076.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 559606,
+   "utcDate": "2026-12-05T16:15:00Z",
+   "league_name": "Ligue 1",
+   "home_team": {
+    "name": "Lille",
+    "crest": "https://crests.football-data.org/521.png"
+   },
+   "away_team": {
+    "name": "Auxerre",
+    "crest": "https://crests.football-data.org/519.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 567369,
+   "utcDate": "2026-12-05T15:30:00Z",
+   "league_name": "Primeira Liga",
+   "home_team": {
+    "name": "CD Nacional",
+    "crest": "https://crests.football-data.org/5529.png"
+   },
+   "away_team": {
+    "name": "SL Benfica",
+    "crest": "https://crests.football-data.org/1903.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 4
+   },
+   "check": null
+  },
+  {
+   "id": 558816,
+   "utcDate": "2026-12-05T15:30:00Z",
+   "league_name": "Eredivisie",
+   "home_team": {
+    "name": "Willem II",
+    "crest": "https://crests.football-data.org/672.png"
+   },
+   "away_team": {
+    "name": "Feyenoord",
+    "crest": "https://crests.football-data.org/675.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 564777,
+   "utcDate": "2026-12-05T15:15:00Z",
+   "league_name": "Primera Division",
+   "home_team": {
+    "name": "Rayo Vallecano",
+    "crest": "https://crests.football-data.org/87.png"
+   },
+   "away_team": {
+    "name": "Levante",
+    "crest": "https://crests.football-data.org/88.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 560678,
+   "utcDate": "2026-12-05T15:00:00Z",
+   "league_name": "Premier League",
+   "home_team": {
+    "name": "Bournemouth",
+    "crest": "https://crests.football-data.org/bournemouth.png"
+   },
+   "away_team": {
+    "name": "Hull City",
+    "crest": "https://crests.football-data.org/322.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 560674,
+   "utcDate": "2026-12-05T15:00:00Z",
+   "league_name": "Premier League",
+   "home_team": {
+    "name": "Leeds United",
+    "crest": "https://crests.football-data.org/341.png"
+   },
+   "away_team": {
+    "name": "Ipswich Town",
+    "crest": "https://crests.football-data.org/349.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 561985,
+   "utcDate": "2026-12-05T15:00:00Z",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Portsmouth",
+    "crest": "https://crests.football-data.org/325.png"
+   },
+   "away_team": {
+    "name": "West Brom",
+    "crest": "https://crests.football-data.org/74.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 561981,
+   "utcDate": "2026-12-05T15:00:00Z",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Charlton",
+    "crest": "https://crests.football-data.org/348.png"
+   },
+   "away_team": {
+    "name": "Birmingham",
+    "crest": "https://crests.football-data.org/332.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 561978,
+   "utcDate": "2026-12-05T15:00:00Z",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Cardiff",
+    "crest": "https://crests.football-data.org/715.png"
+   },
+   "away_team": {
+    "name": "Lincoln City",
+    "crest": "https://crests.football-data.org/1126.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 561980,
+   "utcDate": "2026-12-05T15:00:00Z",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Norwich",
+    "crest": "https://crests.football-data.org/68.png"
+   },
+   "away_team": {
+    "name": "Wrexham",
+    "crest": "https://crests.football-data.org/404.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 560679,
+   "utcDate": "2026-12-05T15:00:00Z",
+   "league_name": "Premier League",
+   "home_team": {
+    "name": "Aston Villa",
+    "crest": "https://crests.football-data.org/58.png"
+   },
+   "away_team": {
+    "name": "Crystal Palace",
+    "crest": "https://crests.football-data.org/354.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 3
+   },
+   "check": null
+  },
+  {
+   "id": 561986,
+   "utcDate": "2026-12-05T15:00:00Z",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Stoke",
+    "crest": "https://crests.football-data.org/70.png"
+   },
+   "away_team": {
+    "name": "QPR",
+    "crest": "https://crests.football-data.org/69.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 561982,
+   "utcDate": "2026-12-05T15:00:00Z",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Wolverhampton",
+    "crest": "https://crests.football-data.org/76.png"
+   },
+   "away_team": {
+    "name": "Southampton",
+    "crest": "https://crests.football-data.org/340.png"
+   },
+   "score": {
+    "h": 4,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 565881,
+   "utcDate": "2026-12-05T14:30:00Z",
+   "league_name": "Bundesliga",
+   "home_team": {
+    "name": "Freiburg",
+    "crest": "https://crests.football-data.org/17.png"
+   },
+   "away_team": {
+    "name": "Hoffenheim",
+    "crest": "https://crests.football-data.org/2.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 565877,
+   "utcDate": "2026-12-05T14:30:00Z",
+   "league_name": "Bundesliga",
+   "home_team": {
+    "name": "Leverkusen",
+    "crest": "https://crests.football-data.org/3.png"
+   },
+   "away_team": {
+    "name": "M'gladbach",
+    "crest": "https://crests.football-data.org/18.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 565883,
+   "utcDate": "2026-12-05T14:30:00Z",
+   "league_name": "Bundesliga",
+   "home_team": {
+    "name": "Augsburg",
+    "crest": "https://crests.football-data.org/16.png"
+   },
+   "away_team": {
+    "name": "1. FC Köln",
+    "crest": "https://crests.football-data.org/1.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 565879,
+   "utcDate": "2026-12-05T14:30:00Z",
+   "league_name": "Bundesliga",
+   "home_team": {
+    "name": "RB Leipzig",
+    "crest": "https://crests.football-data.org/721.png"
+   },
+   "away_team": {
+    "name": "Mainz",
+    "crest": "https://crests.football-data.org/15.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 3
+   },
+   "check": null
+  },
+  {
+   "id": 565875,
+   "utcDate": "2026-12-05T14:30:00Z",
+   "league_name": "Bundesliga",
+   "home_team": {
+    "name": "Union Berlin",
+    "crest": "https://crests.football-data.org/28.png"
+   },
+   "away_team": {
+    "name": "HSV",
+    "crest": "https://crests.football-data.org/7.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 558507,
+   "utcDate": "2026-12-05T14:00:00Z",
+   "league_name": "Serie A",
+   "home_team": {
+    "name": "Monza",
+    "crest": "https://crests.football-data.org/5911.png"
+   },
+   "away_team": {
+    "name": "Como 1907",
+    "crest": "https://crests.football-data.org/7397.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 564772,
+   "utcDate": "2026-12-05T13:00:00Z",
+   "league_name": "Primera Division",
+   "home_team": {
+    "name": "Santander",
+    "crest": "https://crests.football-data.org/5335.png"
+   },
+   "away_team": {
+    "name": "Deportivo",
+    "crest": "https://crests.football-data.org/560.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 561983,
+   "utcDate": "2026-12-05T12:30:00Z",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Bolton",
+    "crest": "https://crests.football-data.org/60.png"
+   },
+   "away_team": {
+    "name": "Blackburn",
+    "crest": "https://crests.football-data.org/59.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 561977,
+   "utcDate": "2026-12-05T12:30:00Z",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Bristol City",
+    "crest": "https://crests.football-data.org/387.png"
+   },
+   "away_team": {
+    "name": "Swansea",
+    "crest": "https://crests.football-data.org/72.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 4
+   },
+   "check": null
+  },
+  {
+   "id": 560676,
+   "utcDate": "2026-12-05T12:30:00Z",
+   "league_name": "Premier League",
+   "home_team": {
+    "name": "Chelsea",
+    "crest": "https://crests.football-data.org/61.png"
+   },
+   "away_team": {
+    "name": "Liverpool",
+    "crest": "https://crests.football-data.org/64.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 561988,
+   "utcDate": "2026-12-05T12:30:00Z",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Middlesbrough",
+    "crest": "https://crests.football-data.org/343.png"
+   },
+   "away_team": {
+    "name": "Derby County",
+    "crest": "https://crests.football-data.org/342.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 561984,
+   "utcDate": "2026-12-05T12:30:00Z",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Watford",
+    "crest": "https://crests.football-data.org/346.png"
+   },
+   "away_team": {
+    "name": "Millwall",
+    "crest": "https://crests.football-data.org/384.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 567365,
+   "utcDate": "2026-12-04T20:15:00Z",
+   "league_name": "Primeira Liga",
+   "home_team": {
+    "name": "Sporting CP",
+    "crest": "https://crests.football-data.org/498.png"
+   },
+   "away_team": {
+    "name": "Marítimo",
+    "crest": "https://crests.football-data.org/5575.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 561979,
+   "utcDate": "2026-12-04T20:00:00Z",
+   "league_name": "Championship",
+   "home_team": {
+    "name": "Sheffield Utd",
+    "crest": "https://crests.football-data.org/356.png"
+   },
+   "away_team": {
+    "name": "West Ham",
+    "crest": "https://crests.football-data.org/563.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 564770,
+   "utcDate": "2026-12-04T20:00:00Z",
+   "league_name": "Primera Division",
+   "home_team": {
+    "name": "Alavés",
+    "crest": "https://crests.football-data.org/263.png"
+   },
+   "away_team": {
+    "name": "Espanyol",
+    "crest": "https://crests.football-data.org/80.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 558502,
+   "utcDate": "2026-12-04T19:45:00Z",
+   "league_name": "Serie A",
+   "home_team": {
+    "name": "Bologna",
+    "crest": "https://crests.football-data.org/103.png"
+   },
+   "away_team": {
+    "name": "Roma",
+    "crest": "https://crests.football-data.org/100.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 559609,
+   "utcDate": "2026-12-04T19:45:00Z",
+   "league_name": "Ligue 1",
+   "home_team": {
+    "name": "Toulouse",
+    "crest": "https://crests.football-data.org/511.png"
+   },
+   "away_team": {
+    "name": "PSG",
+    "crest": "https://crests.football-data.org/524.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 565882,
+   "utcDate": "2026-12-04T19:30:00Z",
+   "league_name": "Bundesliga",
+   "home_team": {
+    "name": "Bayern",
+    "crest": "https://crests.football-data.org/5.png"
+   },
+   "away_team": {
+    "name": "SC Paderborn",
+    "crest": "https://crests.football-data.org/29.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 558812,
+   "utcDate": "2026-12-04T19:00:00Z",
+   "league_name": "Eredivisie",
+   "home_team": {
+    "name": "Telstar",
+    "crest": "https://crests.football-data.org/1912.png"
+   },
+   "away_team": {
+    "name": "Groningen",
+    "crest": "https://crests.football-data.org/677.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 560662,
+   "utcDate": "2026-12-03T20:00:00Z",
+   "league_name": "Premier League",
+   "home_team": {
+    "name": "Tottenham",
+    "crest": "https://crests.football-data.org/73.png"
+   },
+   "away_team": {
+    "name": "Fulham",
+    "crest": "https://crests.football-data.org/63.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 555115,
+   "utcDate": "2026-12-03T00:30:00Z",
+   "league_name": "Campeonato Brasileiro Série A",
+   "home_team": {
+    "name": "Grêmio",
+    "crest": "https://crests.football-data.org/1767.png"
+   },
+   "away_team": {
+    "name": "Mirassol",
+    "crest": "https://crests.football-data.org/4364.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 555111,
+   "utcDate": "2026-12-03T00:30:00Z",
+   "league_name": "Campeonato Brasileiro Série A",
+   "home_team": {
+    "name": "Bahia",
+    "crest": "https://crests.football-data.org/1777.png"
+   },
+   "away_team": {
+    "name": "Mineiro",
+    "crest": "https://crests.football-data.org/1766.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 555117,
+   "utcDate": "2026-12-03T00:30:00Z",
+   "league_name": "Campeonato Brasileiro Série A",
+   "home_team": {
+    "name": "Clube do Remo",
+    "crest": "https://crests.football-data.org/4287.png"
+   },
+   "away_team": {
+    "name": "Corinthians",
+    "crest": "https://crests.football-data.org/1779.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 3
+   },
+   "check": null
+  },
+  {
+   "id": 555113,
+   "utcDate": "2026-12-03T00:30:00Z",
+   "league_name": "Campeonato Brasileiro Série A",
+   "home_team": {
+    "name": "Cruzeiro",
+    "crest": "https://crests.football-data.org/1771.png"
+   },
+   "away_team": {
+    "name": "Internacional",
+    "crest": "https://crests.football-data.org/6684.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 2
+   },
+   "check": null
+  },
+  {
+   "id": 555119,
+   "utcDate": "2026-12-03T00:30:00Z",
+   "league_name": "Campeonato Brasileiro Série A",
+   "home_team": {
+    "name": "Vasco da Gama",
+    "crest": "https://crests.football-data.org/1780.png"
+   },
+   "away_team": {
+    "name": "Vitória",
+    "crest": "https://crests.football-data.org/1782.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 555110,
+   "utcDate": "2026-12-03T00:30:00Z",
+   "league_name": "Campeonato Brasileiro Série A",
+   "home_team": {
+    "name": "Paranaense",
+    "crest": "https://crests.football-data.org/1768.png"
+   },
+   "away_team": {
+    "name": "São Paulo",
+    "crest": "https://crests.football-data.org/1776.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 555116,
+   "utcDate": "2026-12-03T00:30:00Z",
+   "league_name": "Campeonato Brasileiro Série A",
+   "home_team": {
+    "name": "Palmeiras",
+    "crest": "https://crests.football-data.org/1769.png"
+   },
+   "away_team": {
+    "name": "Coritiba",
+    "crest": "https://crests.football-data.org/4241.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 555112,
+   "utcDate": "2026-12-03T00:30:00Z",
+   "league_name": "Campeonato Brasileiro Série A",
+   "home_team": {
+    "name": "Bragantino",
+    "crest": "https://crests.football-data.org/4286.png"
+   },
+   "away_team": {
+    "name": "Fluminense",
+    "crest": "https://crests.football-data.org/1765.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 555118,
+   "utcDate": "2026-12-03T00:30:00Z",
+   "league_name": "Campeonato Brasileiro Série A",
+   "home_team": {
+    "name": "Santos",
+    "crest": "https://crests.football-data.org/6685.png"
+   },
+   "away_team": {
+    "name": "Botafogo",
+    "crest": "https://crests.football-data.org/1770.png"
+   },
+   "score": {
+    "h": 4,
+    "a": 0
+   },
+   "check": null
+  },
+  {
+   "id": 555114,
+   "utcDate": "2026-12-03T00:30:00Z",
+   "league_name": "Campeonato Brasileiro Série A",
+   "home_team": {
+    "name": "Flamengo",
+    "crest": "https://crests.football-data.org/1783.png"
+   },
+   "away_team": {
+    "name": "Chapecoense",
+    "crest": "https://crests.football-data.org/1772_large.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 0
+   },
+   "check": null
+  }
+ ],
+ "stats": {
+  "sample": 0,
+  "pick": null,
+  "ou25": null,
+  "btts": null
+ }
 }
