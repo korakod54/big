@@ -3,9 +3,8 @@ name: Update Football Predictions
 
 on:
   schedule:
-    # รันวันละ 2 รอบ: 08:00 น. และ 17:00 น. เวลาไทย (UTC+7)
-    - cron: '0 1 * * *'
-    - cron: '0 10 * * *'
+      - cron: '0 1,6,11,17,22 * * *'
+    
   workflow_dispatch: # เพิ่มปุ่มกดสั่งรันเองได้ตลอดเวลา
 
 permissions:
@@ -35,6 +34,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/predictions.json
+          git add data
           git diff --staged --quiet || git commit -m "chore: update football predictions"
           git push
