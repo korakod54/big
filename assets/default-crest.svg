@@ -1,1 +1,21 @@
 
+<svg xmlns="http://w3.org" viewBox="0 0 840 1000" width="840" height="1000">
+  <!-- ตัวโล่ (พื้นหลังสีน้ำเงินเข้มและขอบสีฟ้าเทา) -->
+  <path 
+    d="M 420 50 L 790 190 V 460 C 790 715 620 885 420 960 C 220 885 50 715 50 460 V 190 Z" 
+    fill="#232E3F" 
+    stroke="#6C7C93" 
+    stroke-width="44" 
+    stroke-linejoin="round" 
+  />
+  
+  <!-- วงกลมตรงกลาง -->
+  <circle 
+    cx="420" 
+    cy="475" 
+    r="165" 
+    fill="none" 
+    stroke="#9BA8BB" 
+    stroke-width="34" 
+  />
+</svg>
