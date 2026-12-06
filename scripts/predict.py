@@ -50,7 +50,8 @@ def build_stats(data):
         return teams, agf
     hs, ah = parse(t.get("HOME") or t.get("TOTAL") or [], 1.48, 1.18)
     aw, aa = parse(t.get("AWAY") or t.get("TOTAL") or [], 1.18, 1.48)
-    return hs, aw, ah, aa
+    meta = {r['team']['id']: {'pos': r.get('position'), 'pts': r.get('points')} for r in t.get('TOTAL', [])}
+    return hs, aw, ah, aa, meta
 
 
 def calc(lh, la):
@@ -85,6 +86,60 @@ def calc(lh, la):
 
 def team(t):
     return {"name": t.get("shortName") or t.get("name") or "?", "crest": t.get("crest") or ""}
+
+
+def short(t):
+    return t.get("shortName") or t.get("name") or "?"
+
+
+def fin(ms):
+    out = [x for x in ms if x.get("status") == "FINISHED"
+           and (x.get("score") or {}).get("fullTime", {}).get("home") is not None
+           and (x.get("score") or {}).get("fullTime", {}).get("away") is not None]
+    return sorted(out, key=lambda x: x["utcDate"], reverse=True)
+
+
+def row_for(x, tid):
+    ft = x["score"]["fullTime"]
+    h, a = ft["home"], ft["away"]
+    mine, oth = (h, a) if x["homeTeam"]["id"] == tid else (a, h)
+    return {"date": x["utcDate"], "home": short(x["homeTeam"]), "away": short(x["awayTeam"]),
+            "hs": h, "as": a, "r": "W" if mine > oth else "L" if mine < oth else "D"}
+
+
+def recent(done, tid, side=None, n=5):
+    rows = []
+    for x in done:
+        ish, isa = x["homeTeam"]["id"] == tid, x["awayTeam"]["id"] == tid
+        if not (ish or isa) or (side == "home" and not ish) or (side == "away" and not isa):
+            continue
+        rows.append(row_for(x, tid))
+        if len(rows) == n:
+            break
+    return rows
+
+
+def next_game(sched, tid, skip_id, now_iso):
+    for x in sched:
+        if x["id"] != skip_id and x["utcDate"] >= now_iso and tid in (x["homeTeam"]["id"], x["awayTeam"]["id"]):
+            return {"date": x["utcDate"], "home": short(x["homeTeam"]), "away": short(x["awayTeam"]),
+                    "side": "H" if x["homeTeam"]["id"] == tid else "A"}
+    return None
+
+
+def build_detail(m, meta, done, sched, now_iso):
+    hid, aid = m["homeTeam"]["id"], m["awayTeam"]["id"]
+    def side(tid, which):
+        mt = meta.get(tid, {})
+        return {"pos": mt.get("pos"), "pts": mt.get("pts"),
+                "form": [r["r"] for r in recent(done, tid)],
+                "last": recent(done, tid, which),
+                "next": next_game(sched, tid, m["id"], now_iso)}
+    h2h = [row_for(x, hid) for x in done if {x["homeTeam"]["id"], x["awayTeam"]["id"]} == {hid, aid}][:5]
+    return {"matchday": m.get("matchday"), "venue": m.get("venue"),
+            "home": side(hid, "home"), "away": side(aid, "away"),
+            "h2h": {"rows": h2h, "hw": sum(r["r"] == "W" for r in h2h),
+                    "d": sum(r["r"] == "D" for r in h2h), "aw": sum(r["r"] == "L" for r in h2h)}}
 
 
 def load_history():
@@ -129,23 +184,39 @@ def main():
         except Exception as e:
             print("skip", code, e)
 
+    DONE, SCHED = {}, {}
+    for code in cache:
+        try:
+            yr = int(next(x["season"]["startDate"] for x in upcoming if x["competition"]["code"] == code)[:4])
+            allm = []
+            for y in (yr, yr - 1):
+                time.sleep(6.5)
+                print("matches", code, y)
+                allm += api_get(f"/competitions/{code}/matches", {"season": y}).get("matches", [])
+            DONE[code] = fin(allm)
+            SCHED[code] = sorted([x for x in allm if x["status"] in ("SCHEDULED", "TIMED")], key=lambda x: x["utcDate"])
+        except Exception as e:
+            print("skip matches", code, e)
+
     history = load_history()
     matches = []
     for m in upcoming:
         code = m["competition"]["code"]
         hid, aid = m["homeTeam"]["id"], m["awayTeam"]["id"]
         if code in cache:
-            hs, aw, ah, aa = cache[code]
+            hs, aw, ah, aa, meta = cache[code]
             hst = hs.get(hid, {"attack": 1.0, "defense": 1.0})
             ast = aw.get(aid, {"attack": 1.0, "defense": 1.0})
             lh, la = hst["attack"] * ast["defense"] * ah, ast["attack"] * hst["defense"] * aa
         else:
             lh, la = 1.45, 1.15
+            meta = {}
         pred = calc(lh, la)
         info = {"id": m["id"], "utcDate": m["utcDate"], "league_code": code,
                 "league_name": m["competition"]["name"],
                 "home_team": team(m["homeTeam"]), "away_team": team(m["awayTeam"])}
-        matches.append({**info, "prediction": pred})
+        detail = build_detail(m, meta, DONE[code], SCHED[code], now.isoformat()) if code in DONE else None
+        matches.append({**info, "prediction": pred, "detail": detail})
         key = str(m["id"])
         if key not in history:  # เก็บคำทำนายก่อนเตะไว้ครั้งเดียว
             history[key] = {**info, "pred": pred, "result": None}
