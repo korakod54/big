@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-08T11:52:24.850794+00:00",
+ "last_updated": "2026-12-08T17:49:05.181192+00:00",
  "total_matches": 31,
  "matches": [
   {
@@ -29,16 +29,16 @@
      "under": 12.9
     },
     "over_under_25": {
-     "over": 67.9,
-     "under": 32.1
+     "over": 67.8,
+     "under": 32.2
     },
     "over_under_35": {
-     "over": 46.3,
-     "under": 53.7
+     "over": 46.2,
+     "under": 53.8
     },
     "btts": {
-     "yes": 65.2,
-     "no": 34.8
+     "yes": 65.1,
+     "no": 34.9
     },
     "top_scores": [
      {
@@ -194,8 +194,8 @@
      "away": 25.3
     },
     "over_under_15": {
-     "over": 90.1,
-     "under": 9.9
+     "over": 90.2,
+     "under": 9.8
     },
     "over_under_25": {
      "over": 73.6,
@@ -383,24 +383,24 @@
     "xg_away": 1.5,
     "win_probs": {
      "home": 31.5,
-     "draw": 27.1,
-     "away": 41.4
+     "draw": 27.2,
+     "away": 41.3
     },
     "over_under_15": {
      "over": 77.4,
      "under": 22.6
     },
     "over_under_25": {
-     "over": 52.5,
-     "under": 47.5
+     "over": 52.4,
+     "under": 47.6
     },
     "over_under_35": {
-     "over": 30.3,
-     "under": 69.7
+     "over": 30.2,
+     "under": 69.8
     },
     "btts": {
-     "yes": 57.0,
-     "no": 43.0
+     "yes": 56.9,
+     "no": 43.1
     },
     "top_scores": [
      {
@@ -416,7 +416,7 @@
       "pct": 8.4
      }
     ],
-    "max_confidence": 41.4
+    "max_confidence": 41.3
    },
    "detail": {
     "matchday": 20,
@@ -847,20 +847,20 @@
     "crest": "https://crests.football-data.org/60.png"
    },
    "prediction": {
-    "xg_home": 2.2,
+    "xg_home": 2.19,
     "xg_away": 1.25,
     "win_probs": {
      "home": 58.0,
-     "draw": 21.5,
-     "away": 20.5
+     "draw": 21.6,
+     "away": 20.4
     },
     "over_under_15": {
      "over": 86.6,
      "under": 13.4
     },
     "over_under_25": {
-     "over": 67.0,
-     "under": 33.0
+     "over": 66.9,
+     "under": 33.1
     },
     "over_under_35": {
      "over": 45.2,
@@ -877,7 +877,7 @@
      },
      {
       "score": "1-1",
-      "pct": 9.4
+      "pct": 9.5
      },
      {
       "score": "2-0",
@@ -1076,8 +1076,8 @@
      "under": 26.0
     },
     "over_under_25": {
-     "over": 47.8,
-     "under": 52.2
+     "over": 47.9,
+     "under": 52.1
     },
     "over_under_35": {
      "over": 26.1,
@@ -1281,20 +1281,20 @@
     "crest": "https://crests.football-data.org/715.png"
    },
    "prediction": {
-    "xg_home": 2.35,
+    "xg_home": 2.34,
     "xg_away": 0.99,
     "win_probs": {
-     "home": 66.9,
+     "home": 66.8,
      "draw": 19.4,
-     "away": 13.7
+     "away": 13.8
     },
     "over_under_15": {
      "over": 85.2,
      "under": 14.8
     },
     "over_under_25": {
-     "over": 64.8,
-     "under": 35.2
+     "over": 64.7,
+     "under": 35.3
     },
     "over_under_35": {
      "over": 42.7,
@@ -1318,7 +1318,7 @@
       "pct": 8.9
      }
     ],
-    "max_confidence": 66.9
+    "max_confidence": 66.8
    },
    "detail": {
     "matchday": 20,
@@ -1510,8 +1510,8 @@
      "under": 26.1
     },
     "over_under_25": {
-     "over": 47.6,
-     "under": 52.4
+     "over": 47.7,
+     "under": 52.3
     },
     "over_under_35": {
      "over": 26.0,
@@ -1546,7 +1546,7 @@
       1517
      ],
      "attack": [
-      97,
+      96,
       108
      ],
      "defense": [
@@ -1732,7 +1732,7 @@
     "crest": "https://crests.football-data.org/524.png"
    },
    "prediction": {
-    "xg_home": 1.91,
+    "xg_home": 1.92,
     "xg_away": 2.44,
     "win_probs": {
      "home": 30.3,
@@ -2548,21 +2548,21 @@
     "xg_home": 1.53,
     "xg_away": 1.81,
     "win_probs": {
-     "home": 31.9,
+     "home": 32.0,
      "draw": 24.2,
-     "away": 43.9
+     "away": 43.8
     },
     "over_under_15": {
-     "over": 85.3,
-     "under": 14.7
+     "over": 85.4,
+     "under": 14.6
     },
     "over_under_25": {
      "over": 64.8,
      "under": 35.2
     },
     "over_under_35": {
-     "over": 42.7,
-     "under": 57.3
+     "over": 42.8,
+     "under": 57.2
     },
     "btts": {
      "yes": 66.2,
@@ -2582,7 +2582,7 @@
       "pct": 7.5
      }
     ],
-    "max_confidence": 43.9
+    "max_confidence": 43.8
    },
    "detail": {
     "matchday": 6,
@@ -2598,7 +2598,7 @@
      ],
      "defense": [
       88,
-      105
+      104
      ],
      "form": [
       [
@@ -2971,8 +2971,8 @@
      "under": 29.8
     },
     "over_under_35": {
-     "over": 49.0,
-     "under": 51.0
+     "over": 49.1,
+     "under": 50.9
     },
     "btts": {
      "yes": 70.7,
@@ -3151,9 +3151,9 @@
     "xg_home": 1.68,
     "xg_away": 1.39,
     "win_probs": {
-     "home": 43.6,
+     "home": 43.7,
      "draw": 25.5,
-     "away": 30.9
+     "away": 30.8
     },
     "over_under_15": {
      "over": 81.9,
@@ -3164,8 +3164,8 @@
      "under": 40.9
     },
     "over_under_35": {
-     "over": 36.7,
-     "under": 63.3
+     "over": 36.8,
+     "under": 63.2
     },
     "btts": {
      "yes": 61.9,
@@ -3185,7 +3185,7 @@
       "pct": 7.5
      }
     ],
-    "max_confidence": 43.6
+    "max_confidence": 43.7
    },
    "detail": {
     "matchday": 20,
@@ -3381,8 +3381,8 @@
      "under": 15.9
     },
     "over_under_35": {
-     "over": 68.0,
-     "under": 32.0
+     "over": 67.9,
+     "under": 32.1
     },
     "btts": {
      "yes": 77.1,
@@ -3754,9 +3754,9 @@
     "xg_home": 1.02,
     "xg_away": 1.67,
     "win_probs": {
-     "home": 22.3,
+     "home": 22.2,
      "draw": 26.2,
-     "away": 51.5
+     "away": 51.6
     },
     "over_under_15": {
      "over": 75.9,
@@ -3788,7 +3788,7 @@
       "pct": 9.7
      }
     ],
-    "max_confidence": 51.5
+    "max_confidence": 51.6
    },
    "detail": {
     "matchday": 6,
@@ -4155,7 +4155,7 @@
    },
    "prediction": {
     "xg_home": 1.35,
-    "xg_away": 1.11,
+    "xg_away": 1.12,
     "win_probs": {
      "home": 41.2,
      "draw": 29.0,
@@ -4400,25 +4400,25 @@
      "under": 31.3
     },
     "over_under_25": {
-     "over": 41.2,
-     "under": 58.8
+     "over": 41.3,
+     "under": 58.7
     },
     "over_under_35": {
-     "over": 20.7,
-     "under": 79.3
+     "over": 20.8,
+     "under": 79.2
     },
     "btts": {
-     "yes": 48.4,
-     "no": 51.6
+     "yes": 48.5,
+     "no": 51.5
     },
     "top_scores": [
      {
       "score": "1-1",
-      "pct": 14.3
+      "pct": 14.2
      },
      {
       "score": "0-0",
-      "pct": 10.8
+      "pct": 10.7
      },
      {
       "score": "0-1",
@@ -5072,8 +5072,8 @@
      "under": 40.6
     },
     "over_under_35": {
-     "over": 37.1,
-     "under": 62.9
+     "over": 37.0,
+     "under": 63.0
     },
     "btts": {
      "yes": 59.9,
@@ -5467,8 +5467,8 @@
      "under": 31.4
     },
     "over_under_35": {
-     "over": 47.1,
-     "under": 52.9
+     "over": 47.2,
+     "under": 52.8
     },
     "btts": {
      "yes": 68.1,
@@ -5678,7 +5678,7 @@
      },
      {
       "score": "2-2",
-      "pct": 6.8
+      "pct": 6.7
      }
     ],
     "max_confidence": 53.6
@@ -6051,16 +6051,16 @@
      "under": 13.8
     },
     "over_under_25": {
-     "over": 66.6,
-     "under": 33.4
+     "over": 66.5,
+     "under": 33.5
     },
     "over_under_35": {
-     "over": 44.8,
-     "under": 55.2
+     "over": 44.7,
+     "under": 55.3
     },
     "btts": {
-     "yes": 55.0,
-     "no": 45.0
+     "yes": 54.9,
+     "no": 45.1
     },
     "top_scores": [
      {
@@ -6264,8 +6264,8 @@
      "away": 19.3
     },
     "over_under_15": {
-     "over": 90.4,
-     "under": 9.6
+     "over": 90.3,
+     "under": 9.7
     },
     "over_under_25": {
      "over": 74.1,
@@ -6282,7 +6282,7 @@
     "top_scores": [
      {
       "score": "2-1",
-      "pct": 8.9
+      "pct": 9.0
      },
      {
       "score": "1-1",
@@ -6753,17 +6753,17 @@
    }
   },
   {
-   "id": 559607,
+   "id": 558505,
    "utcDate": "2026-12-06T19:45:00Z",
-   "league_name": "Ligue 1",
-   "league_emblem": "https://crests.football-data.org/FL1.png",
+   "league_name": "Serie A",
+   "league_emblem": "https://crests.football-data.org/c111.png",
    "home_team": {
-    "name": "Marseille",
-    "crest": "https://crests.football-data.org/516.png"
+    "name": "Milan",
+    "crest": "https://crests.football-data.org/98.png"
    },
    "away_team": {
-    "name": "Nice",
-    "crest": "https://crests.football-data.org/522.png"
+    "name": "Parma",
+    "crest": "https://crests.football-data.org/112.png"
    },
    "score": {
     "h": 1,
@@ -6777,17 +6777,17 @@
    }
   },
   {
-   "id": 558505,
+   "id": 559607,
    "utcDate": "2026-12-06T19:45:00Z",
-   "league_name": "Serie A",
-   "league_emblem": "https://crests.football-data.org/c111.png",
+   "league_name": "Ligue 1",
+   "league_emblem": "https://crests.football-data.org/FL1.png",
    "home_team": {
-    "name": "Milan",
-    "crest": "https://crests.football-data.org/98.png"
+    "name": "Marseille",
+    "crest": "https://crests.football-data.org/516.png"
    },
    "away_team": {
-    "name": "Parma",
-    "crest": "https://crests.football-data.org/112.png"
+    "name": "Nice",
+    "crest": "https://crests.football-data.org/522.png"
    },
    "score": {
     "h": 1,
@@ -7079,6 +7079,30 @@
    }
   },
   {
+   "id": 559603,
+   "utcDate": "2026-12-06T14:00:00Z",
+   "league_name": "Ligue 1",
+   "league_emblem": "https://crests.football-data.org/FL1.png",
+   "home_team": {
+    "name": "Troyes",
+    "crest": "https://crests.football-data.org/531.png"
+   },
+   "away_team": {
+    "name": "Olympique Lyon",
+    "crest": "https://crests.football-data.org/523.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": true,
+    "ou_ok": false,
+    "btts_ok": false
+   }
+  },
+  {
    "id": 560675,
    "utcDate": "2026-12-06T14:00:00Z",
    "league_name": "Premier League",
@@ -7122,30 +7146,6 @@
    "check": {
     "pick": "home",
     "pick_ok": false,
-    "ou_ok": false,
-    "btts_ok": false
-   }
-  },
-  {
-   "id": 559603,
-   "utcDate": "2026-12-06T14:00:00Z",
-   "league_name": "Ligue 1",
-   "league_emblem": "https://crests.football-data.org/FL1.png",
-   "home_team": {
-    "name": "Troyes",
-    "crest": "https://crests.football-data.org/531.png"
-   },
-   "away_team": {
-    "name": "Olympique Lyon",
-    "crest": "https://crests.football-data.org/523.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 2
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": true,
     "ou_ok": false,
     "btts_ok": false
    }
@@ -8345,6 +8345,25 @@
    "check": null
   },
   {
+   "id": 565881,
+   "utcDate": "2026-12-05T14:30:00Z",
+   "league_name": "Bundesliga",
+   "league_emblem": "https://crests.football-data.org/BL1.png",
+   "home_team": {
+    "name": "Freiburg",
+    "crest": "https://crests.football-data.org/17.png"
+   },
+   "away_team": {
+    "name": "Hoffenheim",
+    "crest": "https://crests.football-data.org/2.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": null
+  },
+  {
    "id": 565877,
    "utcDate": "2026-12-05T14:30:00Z",
    "league_name": "Bundesliga",
@@ -8398,25 +8417,6 @@
    "score": {
     "h": 1,
     "a": 2
-   },
-   "check": null
-  },
-  {
-   "id": 565881,
-   "utcDate": "2026-12-05T14:30:00Z",
-   "league_name": "Bundesliga",
-   "league_emblem": "https://crests.football-data.org/BL1.png",
-   "home_team": {
-    "name": "Freiburg",
-    "crest": "https://crests.football-data.org/17.png"
-   },
-   "away_team": {
-    "name": "Hoffenheim",
-    "crest": "https://crests.football-data.org/2.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 1
    },
    "check": null
   },
