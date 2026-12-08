@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-08T02:14:59.124050+00:00",
+ "last_updated": "2026-12-08T06:58:15.739943+00:00",
  "total_matches": 31,
  "matches": [
   {
@@ -1033,240 +1033,6 @@
    }
   },
   {
-   "id": 561992,
-   "utcDate": "2026-12-08T19:45:00Z",
-   "league_code": "ELC",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
-   "home_team": {
-    "name": "Wrexham",
-    "crest": "https://crests.football-data.org/404.png"
-   },
-   "away_team": {
-    "name": "Charlton",
-    "crest": "https://crests.football-data.org/348.png"
-   },
-   "prediction": {
-    "xg_home": 1.48,
-    "xg_away": 0.84,
-    "win_probs": {
-     "home": 51.2,
-     "draw": 28.3,
-     "away": 20.5
-    },
-    "over_under_15": {
-     "over": 68.5,
-     "under": 31.5
-    },
-    "over_under_25": {
-     "over": 41.1,
-     "under": 58.9
-    },
-    "over_under_35": {
-     "over": 20.6,
-     "under": 79.4
-    },
-    "btts": {
-     "yes": 45.1,
-     "no": 54.9
-    },
-    "top_scores": [
-     {
-      "score": "1-0",
-      "pct": 13.5
-     },
-     {
-      "score": "1-1",
-      "pct": 13.2
-     },
-     {
-      "score": "0-0",
-      "pct": 10.7
-     }
-    ],
-    "max_confidence": 51.2
-   },
-   "detail": {
-    "matchday": 20,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1553,
-      1417
-     ],
-     "attack": [
-      94,
-      82
-     ],
-     "defense": [
-      109,
-      99
-     ],
-     "form": [
-      [
-       9,
-       5
-      ],
-      [
-       9,
-       5
-      ]
-     ],
-     "rest": [
-      3,
-      3
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "high"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 13,
-     "pts": 26,
-     "form": [
-      "D",
-      "W",
-      "D",
-      "W",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-11-28T15:00:00Z",
-       "home": "Wrexham",
-       "away": "Portsmouth",
-       "hs": 1,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-07T12:30:00Z",
-       "home": "Wrexham",
-       "away": "Wolverhampton",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-04T19:45:00Z",
-       "home": "Wrexham",
-       "away": "Middlesbrough",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-17T14:00:00Z",
-       "home": "Wrexham",
-       "away": "Preston NE",
-       "hs": 4,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-13T18:45:00Z",
-       "home": "Wrexham",
-       "away": "West Brom",
-       "hs": 1,
-       "as": 2,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2026-12-11T20:00:00Z",
-      "home": "Bolton",
-      "away": "Wrexham",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 16,
-     "pts": 23,
-     "form": [
-      "W",
-      "L",
-      "W",
-      "L",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-11-28T12:30:00Z",
-       "home": "Blackburn",
-       "away": "Charlton",
-       "hs": 1,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-21T15:00:00Z",
-       "home": "Wolverhampton",
-       "away": "Charlton",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-31T15:00:00Z",
-       "home": "Middlesbrough",
-       "away": "Charlton",
-       "hs": 3,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-17T11:30:00Z",
-       "home": "Watford",
-       "away": "Charlton",
-       "hs": 2,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-13T18:45:00Z",
-       "home": "Burnley",
-       "away": "Charlton",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      }
-     ],
-     "next": {
-      "date": "2026-12-12T15:00:00Z",
-      "home": "Charlton",
-      "away": "Swansea",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [
-      {
-       "date": "2026-02-28T15:00:00Z",
-       "home": "Charlton",
-       "away": "Wrexham",
-       "hs": 0,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2025-11-08T15:00:00Z",
-       "home": "Wrexham",
-       "away": "Charlton",
-       "hs": 1,
-       "as": 0,
-       "r": "W"
-      }
-     ],
-     "hw": 2,
-     "d": 0,
-     "aw": 0
-    }
-   }
-  },
-  {
    "id": 561994,
    "utcDate": "2026-12-08T19:45:00Z",
    "league_code": "ELC",
@@ -1714,6 +1480,240 @@
      "hw": 0,
      "d": 0,
      "aw": 2
+    }
+   }
+  },
+  {
+   "id": 561992,
+   "utcDate": "2026-12-08T19:45:00Z",
+   "league_code": "ELC",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "Wrexham",
+    "crest": "https://crests.football-data.org/404.png"
+   },
+   "away_team": {
+    "name": "Charlton",
+    "crest": "https://crests.football-data.org/348.png"
+   },
+   "prediction": {
+    "xg_home": 1.48,
+    "xg_away": 0.84,
+    "win_probs": {
+     "home": 51.2,
+     "draw": 28.3,
+     "away": 20.5
+    },
+    "over_under_15": {
+     "over": 68.5,
+     "under": 31.5
+    },
+    "over_under_25": {
+     "over": 41.1,
+     "under": 58.9
+    },
+    "over_under_35": {
+     "over": 20.6,
+     "under": 79.4
+    },
+    "btts": {
+     "yes": 45.1,
+     "no": 54.9
+    },
+    "top_scores": [
+     {
+      "score": "1-0",
+      "pct": 13.5
+     },
+     {
+      "score": "1-1",
+      "pct": 13.2
+     },
+     {
+      "score": "0-0",
+      "pct": 10.7
+     }
+    ],
+    "max_confidence": 51.2
+   },
+   "detail": {
+    "matchday": 20,
+    "venue": null,
+    "factors": {
+     "elo": [
+      1553,
+      1417
+     ],
+     "attack": [
+      94,
+      82
+     ],
+     "defense": [
+      109,
+      99
+     ],
+     "form": [
+      [
+       9,
+       5
+      ],
+      [
+       9,
+       5
+      ]
+     ],
+     "rest": [
+      3,
+      3
+     ],
+     "missing": [
+      0,
+      0
+     ],
+     "quality": "high"
+    },
+    "injuries": null,
+    "home": {
+     "pos": 13,
+     "pts": 26,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "W",
+      "D"
+     ],
+     "last": [
+      {
+       "date": "2026-11-28T15:00:00Z",
+       "home": "Wrexham",
+       "away": "Portsmouth",
+       "hs": 1,
+       "as": 0,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-07T12:30:00Z",
+       "home": "Wrexham",
+       "away": "Wolverhampton",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      },
+      {
+       "date": "2026-11-04T19:45:00Z",
+       "home": "Wrexham",
+       "away": "Middlesbrough",
+       "hs": 2,
+       "as": 0,
+       "r": "W"
+      },
+      {
+       "date": "2026-10-17T14:00:00Z",
+       "home": "Wrexham",
+       "away": "Preston NE",
+       "hs": 4,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2026-10-13T18:45:00Z",
+       "home": "Wrexham",
+       "away": "West Brom",
+       "hs": 1,
+       "as": 2,
+       "r": "L"
+      }
+     ],
+     "next": {
+      "date": "2026-12-11T20:00:00Z",
+      "home": "Bolton",
+      "away": "Wrexham",
+      "side": "A"
+     }
+    },
+    "away": {
+     "pos": 16,
+     "pts": 23,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "last": [
+      {
+       "date": "2026-11-28T12:30:00Z",
+       "home": "Blackburn",
+       "away": "Charlton",
+       "hs": 1,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-21T15:00:00Z",
+       "home": "Wolverhampton",
+       "away": "Charlton",
+       "hs": 2,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-31T15:00:00Z",
+       "home": "Middlesbrough",
+       "away": "Charlton",
+       "hs": 3,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-17T11:30:00Z",
+       "home": "Watford",
+       "away": "Charlton",
+       "hs": 2,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-13T18:45:00Z",
+       "home": "Burnley",
+       "away": "Charlton",
+       "hs": 2,
+       "as": 2,
+       "r": "D"
+      }
+     ],
+     "next": {
+      "date": "2026-12-12T15:00:00Z",
+      "home": "Charlton",
+      "away": "Swansea",
+      "side": "H"
+     }
+    },
+    "h2h": {
+     "rows": [
+      {
+       "date": "2026-02-28T15:00:00Z",
+       "home": "Charlton",
+       "away": "Wrexham",
+       "hs": 0,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2025-11-08T15:00:00Z",
+       "home": "Wrexham",
+       "away": "Charlton",
+       "hs": 1,
+       "as": 0,
+       "r": "W"
+      }
+     ],
+     "hw": 2,
+     "d": 0,
+     "aw": 0
     }
    }
   },
@@ -7870,25 +7870,6 @@
    "check": null
   },
   {
-   "id": 560680,
-   "utcDate": "2026-12-05T17:30:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Nottingham",
-    "crest": "https://crests.football-data.org/351.png"
-   },
-   "away_team": {
-    "name": "Brighton Hove",
-    "crest": "https://crests.football-data.org/397.png"
-   },
-   "score": {
-    "h": 0,
-    "a": 0
-   },
-   "check": null
-  },
-  {
    "id": 565878,
    "utcDate": "2026-12-05T17:30:00Z",
    "league_name": "Bundesliga",
@@ -7904,6 +7885,25 @@
    "score": {
     "h": 2,
     "a": 1
+   },
+   "check": null
+  },
+  {
+   "id": 560680,
+   "utcDate": "2026-12-05T17:30:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Nottingham",
+    "crest": "https://crests.football-data.org/351.png"
+   },
+   "away_team": {
+    "name": "Brighton Hove",
+    "crest": "https://crests.football-data.org/397.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 0
    },
    "check": null
   },
