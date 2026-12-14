@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-13T22:54:43.863501+00:00",
+ "last_updated": "2026-12-14T02:48:11.085487+00:00",
  "total_matches": 5,
  "matches": [
   {
@@ -927,25 +927,25 @@
      "away": 13.1
     },
     "over_under_15": {
-     "over": 84.3,
-     "under": 15.7
+     "over": 84.2,
+     "under": 15.8
     },
     "over_under_25": {
-     "over": 63.2,
-     "under": 36.8
+     "over": 63.0,
+     "under": 37.0
     },
     "over_under_35": {
-     "over": 41.0,
-     "under": 59.0
+     "over": 40.8,
+     "under": 59.2
     },
     "btts": {
-     "yes": 55.7,
-     "no": 44.3
+     "yes": 55.5,
+     "no": 44.5
     },
     "top_scores": [
      {
       "score": "2-0",
-      "pct": 10.3
+      "pct": 10.4
      },
      {
       "score": "2-1",
@@ -967,7 +967,7 @@
       1576
      ],
      "attack": [
-      168,
+      167,
       109
      ],
      "defense": [
@@ -1646,6 +1646,30 @@
    }
   },
   {
+   "id": 560682,
+   "utcDate": "2026-12-13T14:00:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Sunderland",
+    "crest": "https://crests.football-data.org/71.png"
+   },
+   "away_team": {
+    "name": "Nottingham",
+    "crest": "https://crests.football-data.org/351.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": false,
+    "ou_ok": false,
+    "btts_ok": false
+   }
+  },
+  {
    "id": 560688,
    "utcDate": "2026-12-13T14:00:00Z",
    "league_name": "Premier League",
@@ -1691,30 +1715,6 @@
     "pick_ok": false,
     "ou_ok": true,
     "btts_ok": true
-   }
-  },
-  {
-   "id": 560682,
-   "utcDate": "2026-12-13T14:00:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Sunderland",
-    "crest": "https://crests.football-data.org/71.png"
-   },
-   "away_team": {
-    "name": "Nottingham",
-    "crest": "https://crests.football-data.org/351.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 2
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": false,
-    "ou_ok": false,
-    "btts_ok": false
    }
   },
   {
@@ -2270,6 +2270,30 @@
    }
   },
   {
+   "id": 562001,
+   "utcDate": "2026-12-12T15:00:00Z",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "Charlton",
+    "crest": "https://crests.football-data.org/348.png"
+   },
+   "away_team": {
+    "name": "Swansea",
+    "crest": "https://crests.football-data.org/72.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
    "id": 562011,
    "utcDate": "2026-12-12T15:00:00Z",
    "league_name": "Championship",
@@ -2339,30 +2363,6 @@
     "pick_ok": true,
     "ou_ok": true,
     "btts_ok": false
-   }
-  },
-  {
-   "id": 562001,
-   "utcDate": "2026-12-12T15:00:00Z",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
-   "home_team": {
-    "name": "Charlton",
-    "crest": "https://crests.football-data.org/348.png"
-   },
-   "away_team": {
-    "name": "Swansea",
-    "crest": "https://crests.football-data.org/72.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 1
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": false,
-    "ou_ok": true,
-    "btts_ok": true
    }
   },
   {
