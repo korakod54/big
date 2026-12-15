@@ -1,930 +1,12 @@
 {
- "last_updated": "2026-12-15T18:10:12.620927+00:00",
- "total_matches": 5,
- "matches": [
-  {
-   "id": 558497,
-   "utcDate": "2026-12-14T17:30:00Z",
-   "league_code": "SA",
-   "league_name": "Serie A",
-   "league_emblem": "https://crests.football-data.org/c111.png",
-   "home_team": {
-    "name": "Atalanta",
-    "crest": "https://crests.football-data.org/102.png"
-   },
-   "away_team": {
-    "name": "Genoa",
-    "crest": "https://crests.football-data.org/107.png"
-   },
-   "prediction": {
-    "xg_home": 1.84,
-    "xg_away": 1.15,
-    "win_probs": {
-     "home": 52.5,
-     "draw": 24.5,
-     "away": 23.0
-    },
-    "over_under_15": {
-     "over": 80.8,
-     "under": 19.2
-    },
-    "over_under_25": {
-     "over": 57.5,
-     "under": 42.5
-    },
-    "over_under_35": {
-     "over": 35.0,
-     "under": 65.0
-    },
-    "btts": {
-     "yes": 58.4,
-     "no": 41.6
-    },
-    "top_scores": [
-     {
-      "score": "1-1",
-      "pct": 11.5
-     },
-     {
-      "score": "2-1",
-      "pct": 9.8
-     },
-     {
-      "score": "2-0",
-      "pct": 8.5
-     }
-    ],
-    "max_confidence": 52.5
-   },
-   "detail": {
-    "matchday": 15,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1534,
-      1467
-     ],
-     "attack": [
-      112,
-      83
-     ],
-     "defense": [
-      91,
-      99
-     ],
-     "form": [
-      [
-       8,
-       5
-      ],
-      [
-       7,
-       5
-      ]
-     ],
-     "rest": [
-      8,
-      8
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "high"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 9,
-     "pts": 22,
-     "form": [
-      "D",
-      "W",
-      "D",
-      "W",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-11-22T19:45:00Z",
-       "home": "Atalanta",
-       "away": "Inter",
-       "hs": 4,
-       "as": 4,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-02T19:45:00Z",
-       "home": "Atalanta",
-       "away": "Parma",
-       "hs": 0,
-       "as": 3,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-25T14:00:00Z",
-       "home": "Atalanta",
-       "away": "Frosinone",
-       "hs": 4,
-       "as": 4,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-12T16:30:00Z",
-       "home": "Atalanta",
-       "away": "Venezia FC",
-       "hs": 3,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-09-12T18:45:00Z",
-       "home": "Atalanta",
-       "away": "Cagliari",
-       "hs": 1,
-       "as": 2,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2026-12-20T19:45:00Z",
-      "home": "Atalanta",
-      "away": "Napoli",
-      "side": "H"
-     }
-    },
-    "away": {
-     "pos": 11,
-     "pts": 17,
-     "form": [
-      "D",
-      "L",
-      "W",
-      "L",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-11-28T19:45:00Z",
-       "home": "Inter",
-       "away": "Genoa",
-       "hs": 4,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-22T14:00:00Z",
-       "home": "Sassuolo",
-       "away": "Genoa",
-       "hs": 0,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-01T17:00:00Z",
-       "home": "Lecce",
-       "away": "Genoa",
-       "hs": 1,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-17T18:45:00Z",
-       "home": "Roma",
-       "away": "Genoa",
-       "hs": 2,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-09-20T13:00:00Z",
-       "home": "Parma",
-       "away": "Genoa",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2026-12-20T17:00:00Z",
-      "home": "Genoa",
-      "away": "Udinese",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [
-      {
-       "date": "2026-05-02T18:45:00Z",
-       "home": "Atalanta",
-       "away": "Genoa",
-       "hs": 0,
-       "as": 0,
-       "r": "D"
-      },
-      {
-       "date": "2025-12-21T19:45:00Z",
-       "home": "Genoa",
-       "away": "Atalanta",
-       "hs": 0,
-       "as": 1,
-       "r": "W"
-      }
-     ],
-     "hw": 1,
-     "d": 1,
-     "aw": 0
-    }
-   }
-  },
-  {
-   "id": 558496,
-   "utcDate": "2026-12-14T19:45:00Z",
-   "league_code": "SA",
-   "league_name": "Serie A",
-   "league_emblem": "https://crests.football-data.org/c111.png",
-   "home_team": {
-    "name": "Juventus",
-    "crest": "https://crests.football-data.org/109.png"
-   },
-   "away_team": {
-    "name": "Monza",
-    "crest": "https://crests.football-data.org/5911.png"
-   },
-   "prediction": {
-    "xg_home": 2.3,
-    "xg_away": 1.05,
-    "win_probs": {
-     "home": 64.8,
-     "draw": 20.1,
-     "away": 15.1
-    },
-    "over_under_15": {
-     "over": 85.3,
-     "under": 14.7
-    },
-    "over_under_25": {
-     "over": 64.9,
-     "under": 35.1
-    },
-    "over_under_35": {
-     "over": 42.9,
-     "under": 57.1
-    },
-    "btts": {
-     "yes": 59.0,
-     "no": 41.0
-    },
-    "top_scores": [
-     {
-      "score": "2-1",
-      "pct": 9.8
-     },
-     {
-      "score": "2-0",
-      "pct": 9.3
-     },
-     {
-      "score": "1-1",
-      "pct": 9.2
-     }
-    ],
-    "max_confidence": 64.8
-   },
-   "detail": {
-    "matchday": 15,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1603,
-      1473
-     ],
-     "attack": [
-      112,
-      106
-     ],
-     "defense": [
-      126,
-      80
-     ],
-     "form": [
-      [
-       10,
-       5
-      ],
-      [
-       6,
-       5
-      ]
-     ],
-     "rest": [
-      8,
-      9
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "mid"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 7,
-     "pts": 24,
-     "form": [
-      "W",
-      "L",
-      "W",
-      "D",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-06T17:00:00Z",
-       "home": "Juventus",
-       "away": "Udinese",
-       "hs": 4,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-22T11:30:00Z",
-       "home": "Juventus",
-       "away": "Venezia FC",
-       "hs": 4,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-01T19:45:00Z",
-       "home": "Juventus",
-       "away": "Napoli",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-18T18:45:00Z",
-       "home": "Juventus",
-       "away": "Lazio",
-       "hs": 0,
-       "as": 3,
-       "r": "L"
-      },
-      {
-       "date": "2026-09-20T16:00:00Z",
-       "home": "Juventus",
-       "away": "Atalanta",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2026-12-19T19:45:00Z",
-      "home": "Roma",
-      "away": "Juventus",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 14,
-     "pts": 16,
-     "form": [
-      "W",
-      "L",
-      "W",
-      "L",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-11-29T17:00:00Z",
-       "home": "Roma",
-       "away": "Monza",
-       "hs": 4,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-31T14:00:00Z",
-       "home": "Bologna",
-       "away": "Monza",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-23T18:45:00Z",
-       "home": "Torino",
-       "away": "Monza",
-       "hs": 3,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-11T13:00:00Z",
-       "home": "Lazio",
-       "away": "Monza",
-       "hs": 3,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-09-13T13:00:00Z",
-       "home": "Lecce",
-       "away": "Monza",
-       "hs": 3,
-       "as": 2,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2026-12-20T14:00:00Z",
-      "home": "Venezia FC",
-      "away": "Monza",
-      "side": "A"
-     }
-    },
-    "h2h": {
-     "rows": [],
-     "hw": 0,
-     "d": 0,
-     "aw": 0
-    }
-   }
-  },
-  {
-   "id": 564778,
-   "utcDate": "2026-12-14T20:00:00Z",
-   "league_code": "PD",
-   "league_name": "Primera Division",
-   "league_emblem": "https://crests.football-data.org/laliga.png",
-   "home_team": {
-    "name": "Espanyol",
-    "crest": "https://crests.football-data.org/80.png"
-   },
-   "away_team": {
-    "name": "Celta",
-    "crest": "https://crests.football-data.org/558.png"
-   },
-   "prediction": {
-    "xg_home": 1.1,
-    "xg_away": 0.84,
-    "win_probs": {
-     "home": 40.3,
-     "draw": 33.2,
-     "away": 26.5
-    },
-    "over_under_15": {
-     "over": 58.8,
-     "under": 41.2
-    },
-    "over_under_25": {
-     "over": 30.7,
-     "under": 69.3
-    },
-    "over_under_35": {
-     "over": 13.2,
-     "under": 86.8
-    },
-    "btts": {
-     "yes": 38.9,
-     "no": 61.1
-    },
-    "top_scores": [
-     {
-      "score": "0-0",
-      "pct": 15.4
-     },
-     {
-      "score": "1-0",
-      "pct": 14.8
-     },
-     {
-      "score": "1-1",
-      "pct": 14.3
-     }
-    ],
-    "max_confidence": 40.3
-   },
-   "detail": {
-    "matchday": 16,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1444,
-      1456
-     ],
-     "attack": [
-      77,
-      79
-     ],
-     "defense": [
-      118,
-      110
-     ],
-     "form": [
-      [
-       7,
-       5
-      ],
-      [
-       2,
-       5
-      ]
-     ],
-     "rest": [
-      0,
-      0
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "high"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 13,
-     "pts": 18,
-     "form": [
-      "D",
-      "D",
-      "D",
-      "W",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-12-14T20:00:00Z",
-       "home": "Espanyol",
-       "away": "Celta",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-30T20:00:00Z",
-       "home": "Espanyol",
-       "away": "Getafe",
-       "hs": 0,
-       "as": 0,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-07T15:15:00Z",
-       "home": "Espanyol",
-       "away": "Deportivo",
-       "hs": 0,
-       "as": 0,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-17T12:00:00Z",
-       "home": "Espanyol",
-       "away": "Atleti",
-       "hs": 0,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-09-18T19:00:00Z",
-       "home": "Espanyol",
-       "away": "Elche",
-       "hs": 1,
-       "as": 3,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2026-12-19T15:15:00Z",
-      "home": "Valencia",
-      "away": "Espanyol",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 16,
-     "pts": 14,
-     "form": [
-      "D",
-      "L",
-      "L",
-      "L",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-12-14T20:00:00Z",
-       "home": "Espanyol",
-       "away": "Celta",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-12-05T20:00:00Z",
-       "home": "Barça",
-       "away": "Celta",
-       "hs": 4,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-21T20:00:00Z",
-       "home": "Real Madrid",
-       "away": "Celta",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-31T15:15:00Z",
-       "home": "Rayo Vallecano",
-       "away": "Celta",
-       "hs": 3,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-11T12:00:00Z",
-       "home": "Elche",
-       "away": "Celta",
-       "hs": 0,
-       "as": 0,
-       "r": "D"
-      }
-     ],
-     "next": {
-      "date": "2026-12-20T15:15:00Z",
-      "home": "Celta",
-      "away": "Atleti",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [
-      {
-       "date": "2026-12-14T20:00:00Z",
-       "home": "Espanyol",
-       "away": "Celta",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-02-14T13:00:00Z",
-       "home": "Espanyol",
-       "away": "Celta",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      },
-      {
-       "date": "2025-11-30T17:30:00Z",
-       "home": "Celta",
-       "away": "Espanyol",
-       "hs": 0,
-       "as": 1,
-       "r": "W"
-      }
-     ],
-     "hw": 1,
-     "d": 2,
-     "aw": 0
-    }
-   }
-  },
-  {
-   "id": 560684,
-   "utcDate": "2026-12-14T20:00:00Z",
-   "league_code": "PL",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Hull City",
-    "crest": "https://crests.football-data.org/322.png"
-   },
-   "away_team": {
-    "name": "Tottenham",
-    "crest": "https://crests.football-data.org/73.png"
-   },
-   "prediction": {
-    "xg_home": 1.43,
-    "xg_away": 0.78,
-    "win_probs": {
-     "home": 51.5,
-     "draw": 29.1,
-     "away": 19.4
-    },
-    "over_under_15": {
-     "over": 65.6,
-     "under": 34.4
-    },
-    "over_under_25": {
-     "over": 37.8,
-     "under": 62.2
-    },
-    "over_under_35": {
-     "over": 18.1,
-     "under": 81.9
-    },
-    "btts": {
-     "yes": 42.0,
-     "no": 58.0
-    },
-    "top_scores": [
-     {
-      "score": "1-0",
-      "pct": 14.8
-     },
-     {
-      "score": "1-1",
-      "pct": 13.2
-     },
-     {
-      "score": "0-0",
-      "pct": 12.0
-     }
-    ],
-    "max_confidence": 51.5
-   },
-   "detail": {
-    "matchday": 15,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1573,
-      1470
-     ],
-     "attack": [
-      103,
-      86
-     ],
-     "defense": [
-      128,
-      115
-     ],
-     "form": [
-      [
-       13,
-       5
-      ],
-      [
-       8,
-       5
-      ]
-     ],
-     "rest": [
-      0,
-      0
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "mid"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 6,
-     "pts": 24,
-     "form": [
-      "W",
-      "W",
-      "D",
-      "W",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-14T20:00:00Z",
-       "home": "Hull City",
-       "away": "Tottenham",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-12-02T19:30:00Z",
-       "home": "Hull City",
-       "away": "Nottingham",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-22T14:00:00Z",
-       "home": "Hull City",
-       "away": "Brighton Hove",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-31T15:00:00Z",
-       "home": "Hull City",
-       "away": "Ipswich Town",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-25T14:00:00Z",
-       "home": "Hull City",
-       "away": "Brentford",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      }
-     ],
-     "next": {
-      "date": "2026-12-19T15:00:00Z",
-      "home": "Man City",
-      "away": "Hull City",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 12,
-     "pts": 20,
-     "form": [
-      "L",
-      "D",
-      "D",
-      "W",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-14T20:00:00Z",
-       "home": "Hull City",
-       "away": "Tottenham",
-       "hs": 2,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-29T14:05:00Z",
-       "home": "Sunderland",
-       "away": "Tottenham",
-       "hs": 0,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-07T12:30:00Z",
-       "home": "Leeds United",
-       "away": "Tottenham",
-       "hs": 1,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-24T16:30:00Z",
-       "home": "Chelsea",
-       "away": "Tottenham",
-       "hs": 0,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-10T16:30:00Z",
-       "home": "Man United",
-       "away": "Tottenham",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      }
-     ],
-     "next": {
-      "date": "2026-12-19T17:30:00Z",
-      "home": "Liverpool",
-      "away": "Tottenham",
-      "side": "A"
-     }
-    },
-    "h2h": {
-     "rows": [
-      {
-       "date": "2026-12-14T20:00:00Z",
-       "home": "Hull City",
-       "away": "Tottenham",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      }
-     ],
-     "hw": 1,
-     "d": 0,
-     "aw": 0
-    }
-   }
-  },
+ "last_updated": "2026-12-15T23:00:23.608966+00:00",
+ "total_matches": 0,
+ "matches": [],
+ "live": [],
+ "results": [
   {
    "id": 567381,
    "utcDate": "2026-12-14T20:15:00Z",
-   "league_code": "PPL",
    "league_name": "Primeira Liga",
    "league_emblem": "https://crests.football-data.org/PPL.png",
    "home_team": {
@@ -935,229 +17,113 @@
     "name": "Braga",
     "crest": "https://crests.football-data.org/5613.png"
    },
-   "prediction": {
-    "xg_home": 2.31,
-    "xg_away": 0.94,
-    "win_probs": {
-     "home": 67.4,
-     "draw": 19.5,
-     "away": 13.1
-    },
-    "over_under_15": {
-     "over": 84.2,
-     "under": 15.8
-    },
-    "over_under_25": {
-     "over": 63.0,
-     "under": 37.0
-    },
-    "over_under_35": {
-     "over": 40.8,
-     "under": 59.2
-    },
-    "btts": {
-     "yes": 55.6,
-     "no": 44.4
-    },
-    "top_scores": [
-     {
-      "score": "2-0",
-      "pct": 10.3
-     },
-     {
-      "score": "2-1",
-      "pct": 9.7
-     },
-     {
-      "score": "1-1",
-      "pct": 9.1
-     }
-    ],
-    "max_confidence": 67.4
+   "score": {
+    "h": 3,
+    "a": 2
    },
-   "detail": {
-    "matchday": 14,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1798,
-      1576
-     ],
-     "attack": [
-      167,
-      109
-     ],
-     "defense": [
-      144,
-      115
-     ],
-     "form": [
-      [
-       15,
-       5
-      ],
-      [
-       10,
-       5
-      ]
-     ],
-     "rest": [
-      9,
-      8
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "high"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 2,
-     "pts": 37,
-     "form": [
-      "W",
-      "W",
-      "W",
-      "W",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-11-30T20:15:00Z",
-       "home": "SL Benfica",
-       "away": "Famalicão",
-       "hs": 4,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-02T20:15:00Z",
-       "home": "SL Benfica",
-       "away": "Alverca",
-       "hs": 1,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-11T17:00:00Z",
-       "home": "SL Benfica",
-       "away": "Vitória SC",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-09-13T17:00:00Z",
-       "home": "SL Benfica",
-       "away": "Gil Vicente",
-       "hs": 3,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-08-31T19:15:00Z",
-       "home": "SL Benfica",
-       "away": "Estoril Praia",
-       "hs": 2,
-       "as": 1,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2026-12-21T18:45:00Z",
-      "home": "Rio Ave",
-      "away": "SL Benfica",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 6,
-     "pts": 21,
-     "form": [
-      "W",
-      "D",
-      "W",
-      "W",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-11-30T20:15:00Z",
-       "home": "Casa Pia",
-       "away": "Braga",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-08T20:30:00Z",
-       "home": "Rio Ave",
-       "away": "Braga",
-       "hs": 0,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-25T18:00:00Z",
-       "home": "CD Nacional",
-       "away": "Braga",
-       "hs": 1,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-09-20T17:00:00Z",
-       "home": "Santa Clara",
-       "away": "Braga",
-       "hs": 0,
-       "as": 0,
-       "r": "D"
-      },
-      {
-       "date": "2026-09-10T19:15:00Z",
-       "home": "Amadora",
-       "away": "Braga",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2026-12-22T18:45:00Z",
-      "home": "Braga",
-      "away": "Acad. Viseu",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [
-      {
-       "date": "2026-05-11T19:15:00Z",
-       "home": "SL Benfica",
-       "away": "Braga",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      },
-      {
-       "date": "2025-12-28T18:00:00Z",
-       "home": "Braga",
-       "away": "SL Benfica",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      }
-     ],
-     "hw": 0,
-     "d": 2,
-     "aw": 0
-    }
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
    }
-  }
- ],
- "live": [],
- "results": [
+  },
+  {
+   "id": 564778,
+   "utcDate": "2026-12-14T20:00:00Z",
+   "league_name": "Primera Division",
+   "league_emblem": "https://crests.football-data.org/laliga.png",
+   "home_team": {
+    "name": "Espanyol",
+    "crest": "https://crests.football-data.org/80.png"
+   },
+   "away_team": {
+    "name": "Celta",
+    "crest": "https://crests.football-data.org/558.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": false
+   }
+  },
+  {
+   "id": 560684,
+   "utcDate": "2026-12-14T20:00:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Hull City",
+    "crest": "https://crests.football-data.org/322.png"
+   },
+   "away_team": {
+    "name": "Tottenham",
+    "crest": "https://crests.football-data.org/73.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 558496,
+   "utcDate": "2026-12-14T19:45:00Z",
+   "league_name": "Serie A",
+   "league_emblem": "https://crests.football-data.org/c111.png",
+   "home_team": {
+    "name": "Juventus",
+    "crest": "https://crests.football-data.org/109.png"
+   },
+   "away_team": {
+    "name": "Monza",
+    "crest": "https://crests.football-data.org/5911.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 558497,
+   "utcDate": "2026-12-14T17:30:00Z",
+   "league_name": "Serie A",
+   "league_emblem": "https://crests.football-data.org/c111.png",
+   "home_team": {
+    "name": "Atalanta",
+    "crest": "https://crests.football-data.org/102.png"
+   },
+   "away_team": {
+    "name": "Genoa",
+    "crest": "https://crests.football-data.org/107.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 0
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": false
+   }
+  },
   {
    "id": 567382,
    "utcDate": "2026-12-13T20:30:00Z",
@@ -1495,30 +461,6 @@
    }
   },
   {
-   "id": 567379,
-   "utcDate": "2026-12-13T15:30:00Z",
-   "league_name": "Primeira Liga",
-   "league_emblem": "https://crests.football-data.org/PPL.png",
-   "home_team": {
-    "name": "Moreirense",
-    "crest": "https://crests.football-data.org/583.png"
-   },
-   "away_team": {
-    "name": "Famalicão",
-    "crest": "https://crests.football-data.org/5531.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 2
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": false,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 567377,
    "utcDate": "2026-12-13T15:30:00Z",
    "league_name": "Primeira Liga",
@@ -1538,6 +480,30 @@
    "check": {
     "pick": "away",
     "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 567379,
+   "utcDate": "2026-12-13T15:30:00Z",
+   "league_name": "Primeira Liga",
+   "league_emblem": "https://crests.football-data.org/PPL.png",
+   "home_team": {
+    "name": "Moreirense",
+    "crest": "https://crests.football-data.org/583.png"
+   },
+   "away_team": {
+    "name": "Famalicão",
+    "crest": "https://crests.football-data.org/5531.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": false,
     "ou_ok": true,
     "btts_ok": true
    }
@@ -1591,30 +557,6 @@
    }
   },
   {
-   "id": 560685,
-   "utcDate": "2026-12-13T14:00:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Brighton Hove",
-    "crest": "https://crests.football-data.org/397.png"
-   },
-   "away_team": {
-    "name": "Everton",
-    "crest": "https://crests.football-data.org/62.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 1
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": true,
-    "ou_ok": false,
-    "btts_ok": false
-   }
-  },
-  {
    "id": 559601,
    "utcDate": "2026-12-13T14:00:00Z",
    "league_name": "Ligue 1",
@@ -1660,6 +602,30 @@
     "pick_ok": false,
     "ou_ok": true,
     "btts_ok": true
+   }
+  },
+  {
+   "id": 560685,
+   "utcDate": "2026-12-13T14:00:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Brighton Hove",
+    "crest": "https://crests.football-data.org/397.png"
+   },
+   "away_team": {
+    "name": "Everton",
+    "crest": "https://crests.football-data.org/62.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
+    "ou_ok": false,
+    "btts_ok": false
    }
   },
   {
@@ -2095,30 +1061,6 @@
    }
   },
   {
-   "id": 565892,
-   "utcDate": "2026-12-12T17:30:00Z",
-   "league_name": "Bundesliga",
-   "league_emblem": "https://crests.football-data.org/BL1.png",
-   "home_team": {
-    "name": "M'gladbach",
-    "crest": "https://crests.football-data.org/18.png"
-   },
-   "away_team": {
-    "name": "Frankfurt",
-    "crest": "https://crests.football-data.org/19.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 2
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": false,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 560689,
    "utcDate": "2026-12-12T17:30:00Z",
    "league_name": "Premier League",
@@ -2137,6 +1079,30 @@
    },
    "check": {
     "pick": "home",
+    "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 565892,
+   "utcDate": "2026-12-12T17:30:00Z",
+   "league_name": "Bundesliga",
+   "league_emblem": "https://crests.football-data.org/BL1.png",
+   "home_team": {
+    "name": "M'gladbach",
+    "crest": "https://crests.football-data.org/18.png"
+   },
+   "away_team": {
+    "name": "Frankfurt",
+    "crest": "https://crests.football-data.org/19.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   },
+   "check": {
+    "pick": "away",
     "pick_ok": false,
     "ou_ok": true,
     "btts_ok": true
@@ -2575,30 +1541,6 @@
    }
   },
   {
-   "id": 565886,
-   "utcDate": "2026-12-12T14:30:00Z",
-   "league_name": "Bundesliga",
-   "league_emblem": "https://crests.football-data.org/BL1.png",
-   "home_team": {
-    "name": "Stuttgart",
-    "crest": "https://crests.football-data.org/10.png"
-   },
-   "away_team": {
-    "name": "Union Berlin",
-    "crest": "https://crests.football-data.org/28.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 1
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 565884,
    "utcDate": "2026-12-12T14:30:00Z",
    "league_name": "Bundesliga",
@@ -2618,6 +1560,30 @@
    "check": {
     "pick": "home",
     "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 565886,
+   "utcDate": "2026-12-12T14:30:00Z",
+   "league_name": "Bundesliga",
+   "league_emblem": "https://crests.football-data.org/BL1.png",
+   "home_team": {
+    "name": "Stuttgart",
+    "crest": "https://crests.football-data.org/10.png"
+   },
+   "away_team": {
+    "name": "Union Berlin",
+    "crest": "https://crests.football-data.org/28.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
     "ou_ok": true,
     "btts_ok": true
    }
@@ -2744,9 +1710,9 @@
   }
  ],
  "stats": {
-  "sample": 131,
-  "pick": 35.9,
-  "ou25": 61.8,
+  "sample": 136,
+  "pick": 36.8,
+  "ou25": 63.2,
   "btts": 58.8
  }
 }
