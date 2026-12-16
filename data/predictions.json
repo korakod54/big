@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-16T11:33:55.364138+00:00",
+ "last_updated": "2026-12-16T17:26:37.921278+00:00",
  "total_matches": 5,
  "matches": [
   {
@@ -286,7 +286,7 @@
       66
      ],
      "defense": [
-      92,
+      91,
       78
      ],
      "form": [
@@ -455,8 +455,8 @@
     "xg_away": 0.91,
     "win_probs": {
      "home": 80.3,
-     "draw": 12.6,
-     "away": 7.1
+     "draw": 12.5,
+     "away": 7.2
     },
     "over_under_15": {
      "over": 91.5,
@@ -693,12 +693,12 @@
      "away": 73.5
     },
     "over_under_15": {
-     "over": 88.8,
-     "under": 11.2
+     "over": 88.7,
+     "under": 11.3
     },
     "over_under_25": {
-     "over": 71.2,
-     "under": 28.8
+     "over": 71.1,
+     "under": 28.9
     },
     "over_under_35": {
      "over": 50.2,
@@ -733,7 +733,7 @@
       1762
      ],
      "attack": [
-      70,
+      71,
       167
      ],
      "defense": [
@@ -923,8 +923,8 @@
     "xg_away": 1.08,
     "win_probs": {
      "home": 44.3,
-     "draw": 28.4,
-     "away": 27.3
+     "draw": 28.3,
+     "away": 27.4
     },
     "over_under_15": {
      "over": 72.7,
@@ -1166,30 +1166,6 @@
    }
   },
   {
-   "id": 564778,
-   "utcDate": "2026-12-14T20:00:00Z",
-   "league_name": "Primera Division",
-   "league_emblem": "https://crests.football-data.org/laliga.png",
-   "home_team": {
-    "name": "Espanyol",
-    "crest": "https://crests.football-data.org/80.png"
-   },
-   "away_team": {
-    "name": "Celta",
-    "crest": "https://crests.football-data.org/558.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 1
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": false,
-    "ou_ok": true,
-    "btts_ok": false
-   }
-  },
-  {
    "id": 560684,
    "utcDate": "2026-12-14T20:00:00Z",
    "league_name": "Premier League",
@@ -1211,6 +1187,30 @@
     "pick_ok": true,
     "ou_ok": true,
     "btts_ok": true
+   }
+  },
+  {
+   "id": 564778,
+   "utcDate": "2026-12-14T20:00:00Z",
+   "league_name": "Primera Division",
+   "league_emblem": "https://crests.football-data.org/laliga.png",
+   "home_team": {
+    "name": "Espanyol",
+    "crest": "https://crests.football-data.org/80.png"
+   },
+   "away_team": {
+    "name": "Celta",
+    "crest": "https://crests.football-data.org/558.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": false
    }
   },
   {
@@ -1310,30 +1310,6 @@
    }
   },
   {
-   "id": 559594,
-   "utcDate": "2026-12-13T19:45:00Z",
-   "league_name": "Ligue 1",
-   "league_emblem": "https://crests.football-data.org/FL1.png",
-   "home_team": {
-    "name": "Olympique Lyon",
-    "crest": "https://crests.football-data.org/523.png"
-   },
-   "away_team": {
-    "name": "Marseille",
-    "crest": "https://crests.football-data.org/516.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 2
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": false,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 558489,
    "utcDate": "2026-12-13T19:45:00Z",
    "league_name": "Serie A",
@@ -1352,6 +1328,30 @@
    },
    "check": {
     "pick": "away",
+    "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 559594,
+   "utcDate": "2026-12-13T19:45:00Z",
+   "league_name": "Ligue 1",
+   "league_emblem": "https://crests.football-data.org/FL1.png",
+   "home_team": {
+    "name": "Olympique Lyon",
+    "crest": "https://crests.football-data.org/523.png"
+   },
+   "away_team": {
+    "name": "Marseille",
+    "crest": "https://crests.football-data.org/516.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   },
+   "check": {
+    "pick": "home",
     "pick_ok": false,
     "ou_ok": true,
     "btts_ok": true
@@ -1598,30 +1598,6 @@
    }
   },
   {
-   "id": 567377,
-   "utcDate": "2026-12-13T15:30:00Z",
-   "league_name": "Primeira Liga",
-   "league_emblem": "https://crests.football-data.org/PPL.png",
-   "home_team": {
-    "name": "Casa Pia",
-    "crest": "https://crests.football-data.org/6618.png"
-   },
-   "away_team": {
-    "name": "CD Nacional",
-    "crest": "https://crests.football-data.org/5529.png"
-   },
-   "score": {
-    "h": 0,
-    "a": 1
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 567379,
    "utcDate": "2026-12-13T15:30:00Z",
    "league_name": "Primeira Liga",
@@ -1641,6 +1617,30 @@
    "check": {
     "pick": "away",
     "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 567377,
+   "utcDate": "2026-12-13T15:30:00Z",
+   "league_name": "Primeira Liga",
+   "league_emblem": "https://crests.football-data.org/PPL.png",
+   "home_team": {
+    "name": "Casa Pia",
+    "crest": "https://crests.football-data.org/6618.png"
+   },
+   "away_team": {
+    "name": "CD Nacional",
+    "crest": "https://crests.football-data.org/5529.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 1
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": true,
     "ou_ok": true,
     "btts_ok": true
    }
@@ -1694,51 +1694,27 @@
    }
   },
   {
-   "id": 562007,
+   "id": 559601,
    "utcDate": "2026-12-13T14:00:00Z",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "league_name": "Ligue 1",
+   "league_emblem": "https://crests.football-data.org/FL1.png",
    "home_team": {
-    "name": "Lincoln City",
-    "crest": "https://crests.football-data.org/1126.png"
+    "name": "Lorient",
+    "crest": "https://crests.football-data.org/525.png"
    },
    "away_team": {
-    "name": "Norwich",
-    "crest": "https://crests.football-data.org/68.png"
+    "name": "Lille",
+    "crest": "https://crests.football-data.org/521.png"
    },
    "score": {
     "h": 2,
-    "a": 2
+    "a": 0
    },
    "check": {
-    "pick": "away",
+    "pick": "draw",
     "pick_ok": false,
     "ou_ok": true,
     "btts_ok": true
-   }
-  },
-  {
-   "id": 560682,
-   "utcDate": "2026-12-13T14:00:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Sunderland",
-    "crest": "https://crests.football-data.org/71.png"
-   },
-   "away_team": {
-    "name": "Nottingham",
-    "crest": "https://crests.football-data.org/351.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 2
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": false,
-    "ou_ok": false,
-    "btts_ok": false
    }
   },
   {
@@ -1814,27 +1790,51 @@
    }
   },
   {
-   "id": 559601,
+   "id": 562007,
    "utcDate": "2026-12-13T14:00:00Z",
-   "league_name": "Ligue 1",
-   "league_emblem": "https://crests.football-data.org/FL1.png",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
    "home_team": {
-    "name": "Lorient",
-    "crest": "https://crests.football-data.org/525.png"
+    "name": "Lincoln City",
+    "crest": "https://crests.football-data.org/1126.png"
    },
    "away_team": {
-    "name": "Lille",
-    "crest": "https://crests.football-data.org/521.png"
+    "name": "Norwich",
+    "crest": "https://crests.football-data.org/68.png"
    },
    "score": {
     "h": 2,
-    "a": 0
+    "a": 2
    },
    "check": {
-    "pick": "draw",
+    "pick": "away",
     "pick_ok": false,
     "ou_ok": true,
     "btts_ok": true
+   }
+  },
+  {
+   "id": 560682,
+   "utcDate": "2026-12-13T14:00:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Sunderland",
+    "crest": "https://crests.football-data.org/71.png"
+   },
+   "away_team": {
+    "name": "Nottingham",
+    "crest": "https://crests.football-data.org/351.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": false,
+    "ou_ok": false,
+    "btts_ok": false
    }
   },
   {
