@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-16T17:26:37.921278+00:00",
+ "last_updated": "2026-12-16T22:23:59.404662+00:00",
  "total_matches": 5,
  "matches": [
   {
@@ -20,9 +20,9 @@
     "xg_home": 1.72,
     "xg_away": 2.04,
     "win_probs": {
-     "home": 32.5,
+     "home": 32.6,
      "draw": 22.5,
-     "away": 45.0
+     "away": 44.9
     },
     "over_under_15": {
      "over": 89.6,
@@ -54,7 +54,7 @@
       "pct": 7.2
      }
     ],
-    "max_confidence": 45.0
+    "max_confidence": 44.9
    },
    "detail": {
     "matchday": 16,
@@ -286,7 +286,7 @@
       66
      ],
      "defense": [
-      91,
+      92,
       78
      ],
      "form": [
@@ -455,12 +455,12 @@
     "xg_away": 0.91,
     "win_probs": {
      "home": 80.3,
-     "draw": 12.5,
-     "away": 7.2
+     "draw": 12.6,
+     "away": 7.1
     },
     "over_under_15": {
-     "over": 91.5,
-     "under": 8.5
+     "over": 91.4,
+     "under": 8.6
     },
     "over_under_25": {
      "over": 76.6,
@@ -688,9 +688,9 @@
     "xg_home": 0.97,
     "xg_away": 2.71,
     "win_probs": {
-     "home": 10.4,
+     "home": 10.5,
      "draw": 16.1,
-     "away": 73.5
+     "away": 73.4
     },
     "over_under_15": {
      "over": 88.7,
@@ -701,8 +701,8 @@
      "under": 28.9
     },
     "over_under_35": {
-     "over": 50.2,
-     "under": 49.8
+     "over": 50.1,
+     "under": 49.9
     },
     "btts": {
      "yes": 58.5,
@@ -722,7 +722,7 @@
       "pct": 8.4
      }
     ],
-    "max_confidence": 73.5
+    "max_confidence": 73.4
    },
    "detail": {
     "matchday": 16,
@@ -734,7 +734,7 @@
      ],
      "attack": [
       71,
-      167
+      166
      ],
      "defense": [
       90,
@@ -923,8 +923,8 @@
     "xg_away": 1.08,
     "win_probs": {
      "home": 44.3,
-     "draw": 28.3,
-     "away": 27.4
+     "draw": 28.4,
+     "away": 27.3
     },
     "over_under_15": {
      "over": 72.7,
@@ -1166,30 +1166,6 @@
    }
   },
   {
-   "id": 560684,
-   "utcDate": "2026-12-14T20:00:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Hull City",
-    "crest": "https://crests.football-data.org/322.png"
-   },
-   "away_team": {
-    "name": "Tottenham",
-    "crest": "https://crests.football-data.org/73.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 0
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 564778,
    "utcDate": "2026-12-14T20:00:00Z",
    "league_name": "Primera Division",
@@ -1211,6 +1187,30 @@
     "pick_ok": false,
     "ou_ok": true,
     "btts_ok": false
+   }
+  },
+  {
+   "id": 560684,
+   "utcDate": "2026-12-14T20:00:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Hull City",
+    "crest": "https://crests.football-data.org/322.png"
+   },
+   "away_team": {
+    "name": "Tottenham",
+    "crest": "https://crests.football-data.org/73.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
    }
   },
   {
