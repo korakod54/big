@@ -1,1143 +1,7 @@
 {
- "last_updated": "2026-12-18T17:25:37.448782+00:00",
- "total_matches": 63,
+ "last_updated": "2026-12-18T22:22:16.838271+00:00",
+ "total_matches": 58,
  "matches": [
-  {
-   "id": 558482,
-   "utcDate": "2026-12-18T17:30:00Z",
-   "league_code": "SA",
-   "league_name": "Serie A",
-   "league_emblem": "https://crests.football-data.org/c111.png",
-   "home_team": {
-    "name": "Frosinone",
-    "crest": "https://crests.football-data.org/470.png"
-   },
-   "away_team": {
-    "name": "Lazio",
-    "crest": "https://crests.football-data.org/110.png"
-   },
-   "prediction": {
-    "xg_home": 1.72,
-    "xg_away": 2.03,
-    "win_probs": {
-     "home": 32.6,
-     "draw": 22.5,
-     "away": 44.9
-    },
-    "over_under_15": {
-     "over": 89.5,
-     "under": 10.5
-    },
-    "over_under_25": {
-     "over": 72.4,
-     "under": 27.6
-    },
-    "over_under_35": {
-     "over": 51.7,
-     "under": 48.3
-    },
-    "btts": {
-     "yes": 72.0,
-     "no": 28.0
-    },
-    "top_scores": [
-     {
-      "score": "1-1",
-      "pct": 8.8
-     },
-     {
-      "score": "1-2",
-      "pct": 8.3
-     },
-     {
-      "score": "2-2",
-      "pct": 7.2
-     }
-    ],
-    "max_confidence": 44.9
-   },
-   "detail": {
-    "matchday": 16,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1568,
-      1684
-     ],
-     "attack": [
-      145,
-      124
-     ],
-     "defense": [
-      84,
-      128
-     ],
-     "form": [
-      [
-       7,
-       5
-      ],
-      [
-       11,
-       5
-      ]
-     ],
-     "rest": [
-      6,
-      5
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "mid"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 6,
-     "pts": 27,
-     "form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05T17:00:00Z",
-       "home": "Frosinone",
-       "away": "Inter",
-       "hs": 4,
-       "as": 4,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-28T14:00:00Z",
-       "home": "Frosinone",
-       "away": "Parma",
-       "hs": 3,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-01T14:00:00Z",
-       "home": "Frosinone",
-       "away": "Torino",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-29T17:30:00Z",
-       "home": "Frosinone",
-       "away": "Lecce",
-       "hs": 5,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-16T18:45:00Z",
-       "home": "Frosinone",
-       "away": "Sassuolo",
-       "hs": 4,
-       "as": 2,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2027-01-02T17:00:00Z",
-      "home": "Roma",
-      "away": "Frosinone",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 1,
-     "pts": 39,
-     "form": [
-      "W",
-      "D",
-      "W",
-      "W",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-11-28T17:00:00Z",
-       "home": "Torino",
-       "away": "Lazio",
-       "hs": 1,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-08T11:30:00Z",
-       "home": "Napoli",
-       "away": "Lazio",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-27T17:30:00Z",
-       "home": "Sassuolo",
-       "away": "Lazio",
-       "hs": 2,
-       "as": 6,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-18T18:45:00Z",
-       "home": "Juventus",
-       "away": "Lazio",
-       "hs": 0,
-       "as": 3,
-       "r": "W"
-      },
-      {
-       "date": "2026-09-19T18:45:00Z",
-       "home": "Venezia FC",
-       "away": "Lazio",
-       "hs": 0,
-       "as": 2,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2027-01-02T14:00:00Z",
-      "home": "Fiorentina",
-      "away": "Lazio",
-      "side": "A"
-     }
-    },
-    "h2h": {
-     "rows": [],
-     "hw": 0,
-     "d": 0,
-     "aw": 0
-    }
-   }
-  },
-  {
-   "id": 558794,
-   "utcDate": "2026-12-18T19:00:00Z",
-   "league_code": "DED",
-   "league_name": "Eredivisie",
-   "league_emblem": "https://crests.football-data.org/ED.png",
-   "home_team": {
-    "name": "Telstar",
-    "crest": "https://crests.football-data.org/1912.png"
-   },
-   "away_team": {
-    "name": "Willem II",
-    "crest": "https://crests.football-data.org/672.png"
-   },
-   "prediction": {
-    "xg_home": 1.94,
-    "xg_away": 1.24,
-    "win_probs": {
-     "home": 52.9,
-     "draw": 23.7,
-     "away": 23.4
-    },
-    "over_under_15": {
-     "over": 83.4,
-     "under": 16.6
-    },
-    "over_under_25": {
-     "over": 61.5,
-     "under": 38.5
-    },
-    "over_under_35": {
-     "over": 39.2,
-     "under": 60.8
-    },
-    "btts": {
-     "yes": 61.6,
-     "no": 38.4
-    },
-    "top_scores": [
-     {
-      "score": "1-1",
-      "pct": 10.8
-     },
-     {
-      "score": "2-1",
-      "pct": 9.7
-     },
-     {
-      "score": "2-0",
-      "pct": 7.8
-     }
-    ],
-    "max_confidence": 52.9
-   },
-   "detail": {
-    "matchday": 17,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1407,
-      1380
-     ],
-     "attack": [
-      86,
-      67
-     ],
-     "defense": [
-      92,
-      78
-     ],
-     "form": [
-      [
-       2,
-       5
-      ],
-      [
-       6,
-       5
-      ]
-     ],
-     "rest": [
-      5,
-      5
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "mid"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 16,
-     "pts": 11,
-     "form": [
-      "L",
-      "D",
-      "L",
-      "L",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-12-04T19:00:00Z",
-       "home": "Telstar",
-       "away": "Groningen",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-21T20:00:00Z",
-       "home": "Telstar",
-       "away": "Zwolle",
-       "hs": 1,
-       "as": 3,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-01T13:30:00Z",
-       "home": "Telstar",
-       "away": "Utrecht",
-       "hs": 4,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-17T18:00:00Z",
-       "home": "Telstar",
-       "away": "Feyenoord",
-       "hs": 3,
-       "as": 4,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-11T12:30:00Z",
-       "home": "Telstar",
-       "away": "Den Haag",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      }
-     ],
-     "next": {
-      "date": "2027-01-10T13:30:00Z",
-      "home": "Den Haag",
-      "away": "Telstar",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 18,
-     "pts": 8,
-     "form": [
-      "D",
-      "W",
-      "D",
-      "L",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-11-27T19:00:00Z",
-       "home": "Groningen",
-       "away": "Willem II",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-22T11:15:00Z",
-       "home": "Twente",
-       "away": "Willem II",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-31T17:45:00Z",
-       "home": "PSV",
-       "away": "Willem II",
-       "hs": 7,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-17T19:00:00Z",
-       "home": "Sparta",
-       "away": "Willem II",
-       "hs": 3,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-11T10:15:00Z",
-       "home": "Utrecht",
-       "away": "Willem II",
-       "hs": 3,
-       "as": 1,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2027-01-09T19:00:00Z",
-      "home": "Willem II",
-      "away": "Ajax",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [],
-     "hw": 0,
-     "d": 0,
-     "aw": 0
-    }
-   }
-  },
-  {
-   "id": 565894,
-   "utcDate": "2026-12-18T19:30:00Z",
-   "league_code": "BL1",
-   "league_name": "Bundesliga",
-   "league_emblem": "https://crests.football-data.org/BL1.png",
-   "home_team": {
-    "name": "Bayern",
-    "crest": "https://crests.football-data.org/5.png"
-   },
-   "away_team": {
-    "name": "Bremen",
-    "crest": "https://crests.football-data.org/12.png"
-   },
-   "prediction": {
-    "xg_home": 3.13,
-    "xg_away": 0.91,
-    "win_probs": {
-     "home": 80.3,
-     "draw": 12.6,
-     "away": 7.1
-    },
-    "over_under_15": {
-     "over": 91.4,
-     "under": 8.6
-    },
-    "over_under_25": {
-     "over": 76.6,
-     "under": 23.4
-    },
-    "over_under_35": {
-     "over": 57.1,
-     "under": 42.9
-    },
-    "btts": {
-     "yes": 57.4,
-     "no": 42.6
-    },
-    "top_scores": [
-     {
-      "score": "3-0",
-      "pct": 9.1
-     },
-     {
-      "score": "2-0",
-      "pct": 8.7
-     },
-     {
-      "score": "3-1",
-      "pct": 8.2
-     }
-    ],
-    "max_confidence": 80.3
-   },
-   "detail": {
-    "matchday": 14,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1775,
-      1454
-     ],
-     "attack": [
-      142,
-      95
-     ],
-     "defense": [
-      134,
-      98
-     ],
-     "form": [
-      [
-       8,
-       5
-      ],
-      [
-       4,
-       5
-      ]
-     ],
-     "rest": [
-      5,
-      5
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "high"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 4,
-     "pts": 26,
-     "form": [
-      "L",
-      "W",
-      "D",
-      "D",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-04T19:30:00Z",
-       "home": "Bayern",
-       "away": "SC Paderborn",
-       "hs": 1,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-20T19:30:00Z",
-       "home": "Bayern",
-       "away": "1. FC Köln",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-31T17:30:00Z",
-       "home": "Bayern",
-       "away": "Dortmund",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-17T16:30:00Z",
-       "home": "Bayern",
-       "away": "RB Leipzig",
-       "hs": 6,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-09-18T18:30:00Z",
-       "home": "Bayern",
-       "away": "Union Berlin",
-       "hs": 7,
-       "as": 0,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2027-01-09T17:30:00Z",
-      "home": "M'gladbach",
-      "away": "Bayern",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 7,
-     "pts": 19,
-     "form": [
-      "L",
-      "L",
-      "D",
-      "W",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05T17:30:00Z",
-       "home": "Frankfurt",
-       "away": "Bremen",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-07T17:30:00Z",
-       "home": "Stuttgart",
-       "away": "Bremen",
-       "hs": 1,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-24T13:30:00Z",
-       "home": "Mainz",
-       "away": "Bremen",
-       "hs": 2,
-       "as": 3,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-09T18:30:00Z",
-       "home": "Dortmund",
-       "away": "Bremen",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      },
-      {
-       "date": "2026-09-12T16:30:00Z",
-       "home": "1. FC Köln",
-       "away": "Bremen",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      }
-     ],
-     "next": {
-      "date": "2027-01-10T14:30:00Z",
-      "home": "Bremen",
-      "away": "Union Berlin",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [
-      {
-       "date": "2026-02-14T14:30:00Z",
-       "home": "Bremen",
-       "away": "Bayern",
-       "hs": 0,
-       "as": 3,
-       "r": "W"
-      },
-      {
-       "date": "2025-09-26T18:30:00Z",
-       "home": "Bayern",
-       "away": "Bremen",
-       "hs": 4,
-       "as": 0,
-       "r": "W"
-      }
-     ],
-     "hw": 2,
-     "d": 0,
-     "aw": 0
-    }
-   }
-  },
-  {
-   "id": 558486,
-   "utcDate": "2026-12-18T19:45:00Z",
-   "league_code": "SA",
-   "league_name": "Serie A",
-   "league_emblem": "https://crests.football-data.org/c111.png",
-   "home_team": {
-    "name": "Lecce",
-    "crest": "https://crests.football-data.org/5890.png"
-   },
-   "away_team": {
-    "name": "Inter",
-    "crest": "https://crests.football-data.org/108.png"
-   },
-   "prediction": {
-    "xg_home": 0.97,
-    "xg_away": 2.71,
-    "win_probs": {
-     "home": 10.5,
-     "draw": 16.1,
-     "away": 73.4
-    },
-    "over_under_15": {
-     "over": 88.7,
-     "under": 11.3
-    },
-    "over_under_25": {
-     "over": 71.1,
-     "under": 28.9
-    },
-    "over_under_35": {
-     "over": 50.1,
-     "under": 49.9
-    },
-    "btts": {
-     "yes": 58.6,
-     "no": 41.4
-    },
-    "top_scores": [
-     {
-      "score": "0-2",
-      "pct": 9.3
-     },
-     {
-      "score": "1-2",
-      "pct": 9.0
-     },
-     {
-      "score": "0-3",
-      "pct": 8.4
-     }
-    ],
-    "max_confidence": 73.4
-   },
-   "detail": {
-    "matchday": 16,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1387,
-      1762
-     ],
-     "attack": [
-      71,
-      166
-     ],
-     "defense": [
-      90,
-      99
-     ],
-     "form": [
-      [
-       4,
-       5
-      ],
-      [
-       9,
-       5
-      ]
-     ],
-     "rest": [
-      6,
-      5
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "high"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 15,
-     "pts": 13,
-     "form": [
-      "L",
-      "W",
-      "L",
-      "L",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-12-12T17:00:00Z",
-       "home": "Lecce",
-       "away": "Sassuolo",
-       "hs": 0,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-30T17:30:00Z",
-       "home": "Lecce",
-       "away": "Atalanta",
-       "hs": 1,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-01T17:00:00Z",
-       "home": "Lecce",
-       "away": "Genoa",
-       "hs": 1,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-25T17:00:00Z",
-       "home": "Lecce",
-       "away": "Juventus",
-       "hs": 0,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-11T13:00:00Z",
-       "home": "Lecce",
-       "away": "Bologna",
-       "hs": 1,
-       "as": 2,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2027-01-03T14:00:00Z",
-      "home": "Como 1907",
-      "away": "Lecce",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 2,
-     "pts": 34,
-     "form": [
-      "D",
-      "D",
-      "W",
-      "D",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05T17:00:00Z",
-       "home": "Frosinone",
-       "away": "Inter",
-       "hs": 4,
-       "as": 4,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-22T19:45:00Z",
-       "home": "Atalanta",
-       "away": "Inter",
-       "hs": 4,
-       "as": 4,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-31T19:45:00Z",
-       "home": "Milan",
-       "away": "Inter",
-       "hs": 3,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-28T17:30:00Z",
-       "home": "Venezia FC",
-       "away": "Inter",
-       "hs": 0,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-17T16:00:00Z",
-       "home": "Bologna",
-       "away": "Inter",
-       "hs": 1,
-       "as": 3,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2027-01-03T11:30:00Z",
-      "home": "Inter",
-      "away": "Sassuolo",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [
-      {
-       "date": "2026-02-21T17:00:00Z",
-       "home": "Lecce",
-       "away": "Inter",
-       "hs": 0,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-01-14T19:45:00Z",
-       "home": "Inter",
-       "away": "Lecce",
-       "hs": 1,
-       "as": 0,
-       "r": "L"
-      }
-     ],
-     "hw": 0,
-     "d": 0,
-     "aw": 2
-    }
-   }
-  },
-  {
-   "id": 562021,
-   "utcDate": "2026-12-18T20:00:00Z",
-   "league_code": "ELC",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
-   "home_team": {
-    "name": "West Brom",
-    "crest": "https://crests.football-data.org/74.png"
-   },
-   "away_team": {
-    "name": "Sheffield Utd",
-    "crest": "https://crests.football-data.org/356.png"
-   },
-   "prediction": {
-    "xg_home": 1.44,
-    "xg_away": 1.08,
-    "win_probs": {
-     "home": 44.3,
-     "draw": 28.3,
-     "away": 27.4
-    },
-    "over_under_15": {
-     "over": 72.7,
-     "under": 27.3
-    },
-    "over_under_25": {
-     "over": 46.2,
-     "under": 53.8
-    },
-    "over_under_35": {
-     "over": 24.7,
-     "under": 75.3
-    },
-    "btts": {
-     "yes": 51.5,
-     "no": 48.5
-    },
-    "top_scores": [
-     {
-      "score": "1-1",
-      "pct": 13.5
-     },
-     {
-      "score": "1-0",
-      "pct": 10.6
-     },
-     {
-      "score": "0-0",
-      "pct": 9.0
-     }
-    ],
-    "max_confidence": 44.3
-   },
-   "detail": {
-    "matchday": 22,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1590,
-      1532
-     ],
-     "attack": [
-      101,
-      114
-     ],
-     "defense": [
-      127,
-      110
-     ],
-     "form": [
-      [
-       10,
-       5
-      ],
-      [
-       7,
-       5
-      ]
-     ],
-     "rest": [
-      6,
-      6
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "high"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 4,
-     "pts": 39,
-     "form": [
-      "L",
-      "D",
-      "W",
-      "W",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-08T19:45:00Z",
-       "home": "West Brom",
-       "away": "Cardiff",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-28T15:00:00Z",
-       "home": "West Brom",
-       "away": "Bristol City",
-       "hs": 1,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-07T15:00:00Z",
-       "home": "West Brom",
-       "away": "Millwall",
-       "hs": 3,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-03T20:00:00Z",
-       "home": "West Brom",
-       "away": "Southampton",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-17T14:00:00Z",
-       "home": "West Brom",
-       "away": "Blackburn",
-       "hs": 3,
-       "as": 2,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2026-12-26T15:00:00Z",
-      "home": "Lincoln City",
-      "away": "West Brom",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 8,
-     "pts": 32,
-     "form": [
-      "W",
-      "D",
-      "D",
-      "D",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-12-08T19:45:00Z",
-       "home": "Millwall",
-       "away": "Sheffield Utd",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-28T15:00:00Z",
-       "home": "QPR",
-       "away": "Sheffield Utd",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-07T15:00:00Z",
-       "home": "Charlton",
-       "away": "Sheffield Utd",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-03T19:45:00Z",
-       "home": "Preston NE",
-       "away": "Sheffield Utd",
-       "hs": 2,
-       "as": 3,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-17T14:00:00Z",
-       "home": "Bristol City",
-       "away": "Sheffield Utd",
-       "hs": 0,
-       "as": 1,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2026-12-26T12:30:00Z",
-      "home": "Sheffield Utd",
-      "away": "Middlesbrough",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [
-      {
-       "date": "2026-03-07T15:00:00Z",
-       "home": "Sheffield Utd",
-       "away": "West Brom",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2025-12-12T20:00:00Z",
-       "home": "West Brom",
-       "away": "Sheffield Utd",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      }
-     ],
-     "hw": 1,
-     "d": 1,
-     "aw": 0
-    }
-   }
-  },
   {
    "id": 562023,
    "utcDate": "2026-12-19T12:30:00Z",
@@ -1157,8 +21,8 @@
     "xg_away": 0.93,
     "win_probs": {
      "home": 62.8,
-     "draw": 22.0,
-     "away": 15.2
+     "draw": 21.9,
+     "away": 15.3
     },
     "over_under_15": {
      "over": 80.6,
@@ -1395,16 +259,16 @@
      "away": 18.8
     },
     "over_under_15": {
-     "over": 78.3,
-     "under": 21.7
+     "over": 78.2,
+     "under": 21.8
     },
     "over_under_25": {
-     "over": 53.8,
-     "under": 46.2
+     "over": 53.7,
+     "under": 46.3
     },
     "over_under_35": {
-     "over": 31.5,
-     "under": 68.5
+     "over": 31.4,
+     "under": 68.6
     },
     "btts": {
      "yes": 53.5,
@@ -1601,223 +465,6 @@
       }
      ],
      "hw": 2,
-     "d": 0,
-     "aw": 0
-    }
-   }
-  },
-  {
-   "id": 562022,
-   "utcDate": "2026-12-19T12:30:00Z",
-   "league_code": "ELC",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
-   "home_team": {
-    "name": "Birmingham",
-    "crest": "https://crests.football-data.org/332.png"
-   },
-   "away_team": {
-    "name": "West Ham",
-    "crest": "https://crests.football-data.org/563.png"
-   },
-   "prediction": {
-    "xg_home": 1.7,
-    "xg_away": 1.34,
-    "win_probs": {
-     "home": 45.2,
-     "draw": 25.4,
-     "away": 29.4
-    },
-    "over_under_15": {
-     "over": 81.5,
-     "under": 18.5
-    },
-    "over_under_25": {
-     "over": 58.5,
-     "under": 41.5
-    },
-    "over_under_35": {
-     "over": 36.1,
-     "under": 63.9
-    },
-    "btts": {
-     "yes": 61.2,
-     "no": 38.8
-    },
-    "top_scores": [
-     {
-      "score": "1-1",
-      "pct": 11.8
-     },
-     {
-      "score": "2-1",
-      "pct": 9.3
-     },
-     {
-      "score": "1-2",
-      "pct": 7.3
-     }
-    ],
-    "max_confidence": 45.2
-   },
-   "detail": {
-    "matchday": 22,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1562,
-      1530
-     ],
-     "attack": [
-      114,
-      125
-     ],
-     "defense": [
-      112,
-      103
-     ],
-     "form": [
-      [
-       7,
-       5
-      ],
-      [
-       7,
-       5
-      ]
-     ],
-     "rest": [
-      6,
-      6
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "mid"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 5,
-     "pts": 36,
-     "form": [
-      "W",
-      "D",
-      "L",
-      "L",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-08T20:00:00Z",
-       "home": "Birmingham",
-       "away": "Watford",
-       "hs": 3,
-       "as": 3,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-28T15:00:00Z",
-       "home": "Birmingham",
-       "away": "Bolton",
-       "hs": 2,
-       "as": 4,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-07T15:00:00Z",
-       "home": "Birmingham",
-       "away": "Swansea",
-       "hs": 2,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-03T20:00:00Z",
-       "home": "Birmingham",
-       "away": "Millwall",
-       "hs": 3,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-17T14:00:00Z",
-       "home": "Birmingham",
-       "away": "QPR",
-       "hs": 3,
-       "as": 0,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2026-12-26T15:00:00Z",
-      "home": "Blackburn",
-      "away": "Birmingham",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 10,
-     "pts": 31,
-     "form": [
-      "W",
-      "L",
-      "D",
-      "W",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-04T20:00:00Z",
-       "home": "Sheffield Utd",
-       "away": "West Ham",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-24T19:45:00Z",
-       "home": "Portsmouth",
-       "away": "West Ham",
-       "hs": 1,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-07T15:00:00Z",
-       "home": "Blackburn",
-       "away": "West Ham",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-04T19:45:00Z",
-       "home": "Cardiff",
-       "away": "West Ham",
-       "hs": 3,
-       "as": 3,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-17T14:00:00Z",
-       "home": "Swansea",
-       "away": "West Ham",
-       "hs": 0,
-       "as": 1,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2026-12-26T15:00:00Z",
-      "home": "West Ham",
-      "away": "Norwich",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [],
-     "hw": 0,
      "d": 0,
      "aw": 0
     }
@@ -2075,8 +722,8 @@
      "under": 63.7
     },
     "btts": {
-     "yes": 60.7,
-     "no": 39.3
+     "yes": 60.6,
+     "no": 39.4
     },
     "top_scores": [
      {
@@ -2275,9 +922,9 @@
     "xg_home": 1.54,
     "xg_away": 0.96,
     "win_probs": {
-     "home": 49.8,
+     "home": 49.9,
      "draw": 27.5,
-     "away": 22.7
+     "away": 22.6
     },
     "over_under_15": {
      "over": 72.4,
@@ -2309,7 +956,7 @@
       "pct": 9.7
      }
     ],
-    "max_confidence": 49.8
+    "max_confidence": 49.9
    },
    "detail": {
     "matchday": 22,
@@ -2487,6 +1134,223 @@
      ],
      "hw": 1,
      "d": 1,
+     "aw": 0
+    }
+   }
+  },
+  {
+   "id": 562022,
+   "utcDate": "2026-12-19T12:30:00Z",
+   "league_code": "ELC",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "Birmingham",
+    "crest": "https://crests.football-data.org/332.png"
+   },
+   "away_team": {
+    "name": "West Ham",
+    "crest": "https://crests.football-data.org/563.png"
+   },
+   "prediction": {
+    "xg_home": 1.7,
+    "xg_away": 1.34,
+    "win_probs": {
+     "home": 45.2,
+     "draw": 25.4,
+     "away": 29.4
+    },
+    "over_under_15": {
+     "over": 81.5,
+     "under": 18.5
+    },
+    "over_under_25": {
+     "over": 58.5,
+     "under": 41.5
+    },
+    "over_under_35": {
+     "over": 36.1,
+     "under": 63.9
+    },
+    "btts": {
+     "yes": 61.1,
+     "no": 38.9
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 11.8
+     },
+     {
+      "score": "2-1",
+      "pct": 9.3
+     },
+     {
+      "score": "1-0",
+      "pct": 7.3
+     }
+    ],
+    "max_confidence": 45.2
+   },
+   "detail": {
+    "matchday": 22,
+    "venue": null,
+    "factors": {
+     "elo": [
+      1562,
+      1530
+     ],
+     "attack": [
+      114,
+      125
+     ],
+     "defense": [
+      112,
+      103
+     ],
+     "form": [
+      [
+       7,
+       5
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "rest": [
+      6,
+      6
+     ],
+     "missing": [
+      0,
+      0
+     ],
+     "quality": "mid"
+    },
+    "injuries": null,
+    "home": {
+     "pos": 5,
+     "pts": 36,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "L",
+      "W"
+     ],
+     "last": [
+      {
+       "date": "2026-12-08T20:00:00Z",
+       "home": "Birmingham",
+       "away": "Watford",
+       "hs": 3,
+       "as": 3,
+       "r": "D"
+      },
+      {
+       "date": "2026-11-28T15:00:00Z",
+       "home": "Birmingham",
+       "away": "Bolton",
+       "hs": 2,
+       "as": 4,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-07T15:00:00Z",
+       "home": "Birmingham",
+       "away": "Swansea",
+       "hs": 2,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-03T20:00:00Z",
+       "home": "Birmingham",
+       "away": "Millwall",
+       "hs": 3,
+       "as": 0,
+       "r": "W"
+      },
+      {
+       "date": "2026-10-17T14:00:00Z",
+       "home": "Birmingham",
+       "away": "QPR",
+       "hs": 3,
+       "as": 0,
+       "r": "W"
+      }
+     ],
+     "next": {
+      "date": "2026-12-26T15:00:00Z",
+      "home": "Blackburn",
+      "away": "Birmingham",
+      "side": "A"
+     }
+    },
+    "away": {
+     "pos": 10,
+     "pts": 31,
+     "form": [
+      "W",
+      "L",
+      "D",
+      "W",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-12-04T20:00:00Z",
+       "home": "Sheffield Utd",
+       "away": "West Ham",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      },
+      {
+       "date": "2026-11-24T19:45:00Z",
+       "home": "Portsmouth",
+       "away": "West Ham",
+       "hs": 1,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-07T15:00:00Z",
+       "home": "Blackburn",
+       "away": "West Ham",
+       "hs": 2,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-04T19:45:00Z",
+       "home": "Cardiff",
+       "away": "West Ham",
+       "hs": 3,
+       "as": 3,
+       "r": "D"
+      },
+      {
+       "date": "2026-10-17T14:00:00Z",
+       "home": "Swansea",
+       "away": "West Ham",
+       "hs": 0,
+       "as": 1,
+       "r": "W"
+      }
+     ],
+     "next": {
+      "date": "2026-12-26T15:00:00Z",
+      "home": "West Ham",
+      "away": "Norwich",
+      "side": "H"
+     }
+    },
+    "h2h": {
+     "rows": [],
+     "hw": 0,
+     "d": 0,
      "aw": 0
     }
    }
@@ -2723,33 +1587,33 @@
     "crest": "https://crests.football-data.org/112.png"
    },
    "prediction": {
-    "xg_home": 1.4,
-    "xg_away": 1.01,
+    "xg_home": 1.37,
+    "xg_away": 1.03,
     "win_probs": {
-     "home": 44.9,
-     "draw": 28.9,
-     "away": 26.2
+     "home": 43.6,
+     "draw": 29.3,
+     "away": 27.1
     },
     "over_under_15": {
-     "over": 70.5,
-     "under": 29.5
+     "over": 70.0,
+     "under": 30.0
     },
     "over_under_25": {
-     "over": 43.4,
-     "under": 56.6
+     "over": 42.8,
+     "under": 57.2
     },
     "over_under_35": {
-     "over": 22.4,
-     "under": 77.6
+     "over": 22.0,
+     "under": 78.0
     },
     "btts": {
-     "yes": 49.0,
-     "no": 51.0
+     "yes": 48.8,
+     "no": 51.2
     },
     "top_scores": [
      {
       "score": "1-1",
-      "pct": 13.7
+      "pct": 13.8
      },
      {
       "score": "1-0",
@@ -2757,10 +1621,10 @@
      },
      {
       "score": "0-0",
-      "pct": 10.0
+      "pct": 10.2
      }
     ],
-    "max_confidence": 44.9
+    "max_confidence": 43.6
    },
    "detail": {
     "matchday": 16,
@@ -2771,12 +1635,12 @@
       1409
      ],
      "attack": [
-      85,
-      65
+      84,
+      64
      ],
      "defense": [
-      81,
-      94
+      83,
+      95
      ],
      "form": [
       [
@@ -2943,6 +1807,440 @@
    }
   },
   {
+   "id": 565895,
+   "utcDate": "2026-12-19T14:30:00Z",
+   "league_code": "BL1",
+   "league_name": "Bundesliga",
+   "league_emblem": "https://crests.football-data.org/BL1.png",
+   "home_team": {
+    "name": "Elversberg",
+    "crest": "https://crests.football-data.org/719.png"
+   },
+   "away_team": {
+    "name": "HSV",
+    "crest": "https://crests.football-data.org/7.png"
+   },
+   "prediction": {
+    "xg_home": 2.48,
+    "xg_away": 1.2,
+    "win_probs": {
+     "home": 64.7,
+     "draw": 19.1,
+     "away": 16.2
+    },
+    "over_under_15": {
+     "over": 88.8,
+     "under": 11.2
+    },
+    "over_under_25": {
+     "over": 71.1,
+     "under": 28.9
+    },
+    "over_under_35": {
+     "over": 50.1,
+     "under": 49.9
+    },
+    "btts": {
+     "yes": 64.6,
+     "no": 35.4
+    },
+    "top_scores": [
+     {
+      "score": "2-1",
+      "pct": 9.3
+     },
+     {
+      "score": "1-1",
+      "pct": 8.1
+     },
+     {
+      "score": "2-0",
+      "pct": 7.8
+     }
+    ],
+    "max_confidence": 64.7
+   },
+   "detail": {
+    "matchday": 14,
+    "venue": null,
+    "factors": {
+     "elo": [
+      1523,
+      1430
+     ],
+     "attack": [
+      113,
+      75
+     ],
+     "defense": [
+      87,
+      92
+     ],
+     "form": [
+      [
+       6,
+       5
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "rest": [
+      7,
+      7
+     ],
+     "missing": [
+      0,
+      0
+     ],
+     "quality": "mid"
+    },
+    "injuries": null,
+    "home": {
+     "pos": 8,
+     "pts": 19,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-12-06T16:30:00Z",
+       "home": "Elversberg",
+       "away": "Stuttgart",
+       "hs": 5,
+       "as": 2,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-21T14:30:00Z",
+       "home": "Elversberg",
+       "away": "Freiburg",
+       "hs": 0,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-30T19:30:00Z",
+       "home": "Elversberg",
+       "away": "Mainz",
+       "hs": 4,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2026-10-17T13:30:00Z",
+       "home": "Elversberg",
+       "away": "Augsburg",
+       "hs": 4,
+       "as": 3,
+       "r": "W"
+      },
+      {
+       "date": "2026-09-13T15:30:00Z",
+       "home": "Elversberg",
+       "away": "Bayern",
+       "hs": 1,
+       "as": 2,
+       "r": "L"
+      }
+     ],
+     "next": {
+      "date": "2027-01-09T14:30:00Z",
+      "home": "Hoffenheim",
+      "away": "Elversberg",
+      "side": "A"
+     }
+    },
+    "away": {
+     "pos": 14,
+     "pts": 16,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "L",
+      "W"
+     ],
+     "last": [
+      {
+       "date": "2026-12-05T14:30:00Z",
+       "home": "Union Berlin",
+       "away": "HSV",
+       "hs": 1,
+       "as": 2,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-22T16:30:00Z",
+       "home": "Bremen",
+       "away": "HSV",
+       "hs": 4,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-01T16:30:00Z",
+       "home": "Frankfurt",
+       "away": "HSV",
+       "hs": 3,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-24T13:30:00Z",
+       "home": "SC Paderborn",
+       "away": "HSV",
+       "hs": 1,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-10T13:30:00Z",
+       "home": "Hoffenheim",
+       "away": "HSV",
+       "hs": 2,
+       "as": 3,
+       "r": "W"
+      }
+     ],
+     "next": {
+      "date": "2027-01-10T16:30:00Z",
+      "home": "HSV",
+      "away": "Leverkusen",
+      "side": "H"
+     }
+    },
+    "h2h": {
+     "rows": [],
+     "hw": 0,
+     "d": 0,
+     "aw": 0
+    }
+   }
+  },
+  {
+   "id": 565901,
+   "utcDate": "2026-12-19T14:30:00Z",
+   "league_code": "BL1",
+   "league_name": "Bundesliga",
+   "league_emblem": "https://crests.football-data.org/BL1.png",
+   "home_team": {
+    "name": "Augsburg",
+    "crest": "https://crests.football-data.org/16.png"
+   },
+   "away_team": {
+    "name": "SC Paderborn",
+    "crest": "https://crests.football-data.org/29.png"
+   },
+   "prediction": {
+    "xg_home": 2.3,
+    "xg_away": 1.33,
+    "win_probs": {
+     "home": 58.4,
+     "draw": 20.9,
+     "away": 20.7
+    },
+    "over_under_15": {
+     "over": 88.4,
+     "under": 11.6
+    },
+    "over_under_25": {
+     "over": 70.3,
+     "under": 29.7
+    },
+    "over_under_35": {
+     "over": 49.1,
+     "under": 50.9
+    },
+    "btts": {
+     "yes": 66.9,
+     "no": 33.1
+    },
+    "top_scores": [
+     {
+      "score": "2-1",
+      "pct": 9.3
+     },
+     {
+      "score": "1-1",
+      "pct": 8.8
+     },
+     {
+      "score": "3-1",
+      "pct": 7.1
+     }
+    ],
+    "max_confidence": 58.4
+   },
+   "detail": {
+    "matchday": 14,
+    "venue": null,
+    "factors": {
+     "elo": [
+      1521,
+      1465
+     ],
+     "attack": [
+      114,
+      90
+     ],
+     "defense": [
+      93,
+      100
+     ],
+     "form": [
+      [
+       9,
+       5
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "rest": [
+      7,
+      7
+     ],
+     "missing": [
+      0,
+      0
+     ],
+     "quality": "mid"
+    },
+    "injuries": null,
+    "home": {
+     "pos": 9,
+     "pts": 18,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-12-05T14:30:00Z",
+       "home": "Augsburg",
+       "away": "1. FC Köln",
+       "hs": 2,
+       "as": 0,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-22T14:30:00Z",
+       "home": "Augsburg",
+       "away": "Mainz",
+       "hs": 3,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2026-10-31T14:30:00Z",
+       "home": "Augsburg",
+       "away": "Freiburg",
+       "hs": 1,
+       "as": 2,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-24T13:30:00Z",
+       "home": "Augsburg",
+       "away": "Union Berlin",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      },
+      {
+       "date": "2026-10-10T13:30:00Z",
+       "home": "Augsburg",
+       "away": "Bayern",
+       "hs": 2,
+       "as": 2,
+       "r": "D"
+      }
+     ],
+     "next": {
+      "date": "2027-01-09T14:30:00Z",
+      "home": "Stuttgart",
+      "away": "Augsburg",
+      "side": "A"
+     }
+    },
+    "away": {
+     "pos": 15,
+     "pts": 13,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "D"
+     ],
+     "last": [
+      {
+       "date": "2026-12-04T19:30:00Z",
+       "home": "Bayern",
+       "away": "SC Paderborn",
+       "hs": 1,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-21T14:30:00Z",
+       "home": "Leverkusen",
+       "away": "SC Paderborn",
+       "hs": 4,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-31T14:30:00Z",
+       "home": "M'gladbach",
+       "away": "SC Paderborn",
+       "hs": 0,
+       "as": 0,
+       "r": "D"
+      },
+      {
+       "date": "2026-10-17T13:30:00Z",
+       "home": "Bremen",
+       "away": "SC Paderborn",
+       "hs": 2,
+       "as": 2,
+       "r": "D"
+      },
+      {
+       "date": "2026-09-12T13:30:00Z",
+       "home": "Dortmund",
+       "away": "SC Paderborn",
+       "hs": 3,
+       "as": 0,
+       "r": "L"
+      }
+     ],
+     "next": {
+      "date": "2027-01-09T14:30:00Z",
+      "home": "SC Paderborn",
+      "away": "RB Leipzig",
+      "side": "H"
+     }
+    },
+    "h2h": {
+     "rows": [],
+     "hw": 0,
+     "d": 0,
+     "aw": 0
+    }
+   }
+  },
+  {
    "id": 565899,
    "utcDate": "2026-12-19T14:30:00Z",
    "league_code": "BL1",
@@ -2958,23 +2256,23 @@
    },
    "prediction": {
     "xg_home": 1.85,
-    "xg_away": 1.5,
+    "xg_away": 1.49,
     "win_probs": {
-     "home": 45.2,
-     "draw": 24.1,
-     "away": 30.7
+     "home": 45.5,
+     "draw": 24.0,
+     "away": 30.5
     },
     "over_under_15": {
-     "over": 85.4,
-     "under": 14.6
+     "over": 85.5,
+     "under": 14.5
     },
     "over_under_25": {
-     "over": 64.9,
-     "under": 35.1
+     "over": 65.0,
+     "under": 35.0
     },
     "over_under_35": {
-     "over": 42.9,
-     "under": 57.1
+     "over": 43.0,
+     "under": 57.0
     },
     "btts": {
      "yes": 66.2,
@@ -2994,7 +2292,7 @@
       "pct": 7.3
      }
     ],
-    "max_confidence": 45.2
+    "max_confidence": 45.5
    },
    "detail": {
     "matchday": 14,
@@ -3005,8 +2303,8 @@
       1443
      ],
      "attack": [
-      100,
-      93
+      101,
+      94
      ],
      "defense": [
       90,
@@ -3177,440 +2475,6 @@
    }
   },
   {
-   "id": 565895,
-   "utcDate": "2026-12-19T14:30:00Z",
-   "league_code": "BL1",
-   "league_name": "Bundesliga",
-   "league_emblem": "https://crests.football-data.org/BL1.png",
-   "home_team": {
-    "name": "Elversberg",
-    "crest": "https://crests.football-data.org/719.png"
-   },
-   "away_team": {
-    "name": "HSV",
-    "crest": "https://crests.football-data.org/7.png"
-   },
-   "prediction": {
-    "xg_home": 2.47,
-    "xg_away": 1.2,
-    "win_probs": {
-     "home": 64.4,
-     "draw": 19.2,
-     "away": 16.4
-    },
-    "over_under_15": {
-     "over": 88.7,
-     "under": 11.3
-    },
-    "over_under_25": {
-     "over": 71.0,
-     "under": 29.0
-    },
-    "over_under_35": {
-     "over": 50.0,
-     "under": 50.0
-    },
-    "btts": {
-     "yes": 64.7,
-     "no": 35.3
-    },
-    "top_scores": [
-     {
-      "score": "2-1",
-      "pct": 9.3
-     },
-     {
-      "score": "1-1",
-      "pct": 8.2
-     },
-     {
-      "score": "2-0",
-      "pct": 7.8
-     }
-    ],
-    "max_confidence": 64.4
-   },
-   "detail": {
-    "matchday": 14,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1523,
-      1430
-     ],
-     "attack": [
-      112,
-      75
-     ],
-     "defense": [
-      88,
-      92
-     ],
-     "form": [
-      [
-       6,
-       5
-      ],
-      [
-       7,
-       5
-      ]
-     ],
-     "rest": [
-      7,
-      7
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "mid"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 8,
-     "pts": 19,
-     "form": [
-      "W",
-      "W",
-      "L",
-      "L",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-06T16:30:00Z",
-       "home": "Elversberg",
-       "away": "Stuttgart",
-       "hs": 5,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-21T14:30:00Z",
-       "home": "Elversberg",
-       "away": "Freiburg",
-       "hs": 0,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-30T19:30:00Z",
-       "home": "Elversberg",
-       "away": "Mainz",
-       "hs": 4,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-17T13:30:00Z",
-       "home": "Elversberg",
-       "away": "Augsburg",
-       "hs": 4,
-       "as": 3,
-       "r": "W"
-      },
-      {
-       "date": "2026-09-13T15:30:00Z",
-       "home": "Elversberg",
-       "away": "Bayern",
-       "hs": 1,
-       "as": 2,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2027-01-09T14:30:00Z",
-      "home": "Hoffenheim",
-      "away": "Elversberg",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 14,
-     "pts": 16,
-     "form": [
-      "L",
-      "W",
-      "D",
-      "L",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05T14:30:00Z",
-       "home": "Union Berlin",
-       "away": "HSV",
-       "hs": 1,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-22T16:30:00Z",
-       "home": "Bremen",
-       "away": "HSV",
-       "hs": 4,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-01T16:30:00Z",
-       "home": "Frankfurt",
-       "away": "HSV",
-       "hs": 3,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-24T13:30:00Z",
-       "home": "SC Paderborn",
-       "away": "HSV",
-       "hs": 1,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-10T13:30:00Z",
-       "home": "Hoffenheim",
-       "away": "HSV",
-       "hs": 2,
-       "as": 3,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2027-01-10T16:30:00Z",
-      "home": "HSV",
-      "away": "Leverkusen",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [],
-     "hw": 0,
-     "d": 0,
-     "aw": 0
-    }
-   }
-  },
-  {
-   "id": 565901,
-   "utcDate": "2026-12-19T14:30:00Z",
-   "league_code": "BL1",
-   "league_name": "Bundesliga",
-   "league_emblem": "https://crests.football-data.org/BL1.png",
-   "home_team": {
-    "name": "Augsburg",
-    "crest": "https://crests.football-data.org/16.png"
-   },
-   "away_team": {
-    "name": "SC Paderborn",
-    "crest": "https://crests.football-data.org/29.png"
-   },
-   "prediction": {
-    "xg_home": 2.29,
-    "xg_away": 1.34,
-    "win_probs": {
-     "home": 58.1,
-     "draw": 21.0,
-     "away": 20.9
-    },
-    "over_under_15": {
-     "over": 88.3,
-     "under": 11.7
-    },
-    "over_under_25": {
-     "over": 70.2,
-     "under": 29.8
-    },
-    "over_under_35": {
-     "over": 49.0,
-     "under": 51.0
-    },
-    "btts": {
-     "yes": 66.9,
-     "no": 33.1
-    },
-    "top_scores": [
-     {
-      "score": "2-1",
-      "pct": 9.3
-     },
-     {
-      "score": "1-1",
-      "pct": 8.8
-     },
-     {
-      "score": "3-1",
-      "pct": 7.1
-     }
-    ],
-    "max_confidence": 58.1
-   },
-   "detail": {
-    "matchday": 14,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1521,
-      1465
-     ],
-     "attack": [
-      113,
-      90
-     ],
-     "defense": [
-      93,
-      100
-     ],
-     "form": [
-      [
-       9,
-       5
-      ],
-      [
-       4,
-       5
-      ]
-     ],
-     "rest": [
-      7,
-      7
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "mid"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 9,
-     "pts": 18,
-     "form": [
-      "L",
-      "W",
-      "W",
-      "W",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05T14:30:00Z",
-       "home": "Augsburg",
-       "away": "1. FC Köln",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-22T14:30:00Z",
-       "home": "Augsburg",
-       "away": "Mainz",
-       "hs": 3,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-31T14:30:00Z",
-       "home": "Augsburg",
-       "away": "Freiburg",
-       "hs": 1,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-24T13:30:00Z",
-       "home": "Augsburg",
-       "away": "Union Berlin",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-10T13:30:00Z",
-       "home": "Augsburg",
-       "away": "Bayern",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      }
-     ],
-     "next": {
-      "date": "2027-01-09T14:30:00Z",
-      "home": "Stuttgart",
-      "away": "Augsburg",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 15,
-     "pts": 13,
-     "form": [
-      "L",
-      "L",
-      "W",
-      "L",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-12-04T19:30:00Z",
-       "home": "Bayern",
-       "away": "SC Paderborn",
-       "hs": 1,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-21T14:30:00Z",
-       "home": "Leverkusen",
-       "away": "SC Paderborn",
-       "hs": 4,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-31T14:30:00Z",
-       "home": "M'gladbach",
-       "away": "SC Paderborn",
-       "hs": 0,
-       "as": 0,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-17T13:30:00Z",
-       "home": "Bremen",
-       "away": "SC Paderborn",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      },
-      {
-       "date": "2026-09-12T13:30:00Z",
-       "home": "Dortmund",
-       "away": "SC Paderborn",
-       "hs": 3,
-       "as": 0,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2027-01-09T14:30:00Z",
-      "home": "SC Paderborn",
-      "away": "RB Leipzig",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [],
-     "hw": 0,
-     "d": 0,
-     "aw": 0
-    }
-   }
-  },
-  {
    "id": 565896,
    "utcDate": "2026-12-19T14:30:00Z",
    "league_code": "BL1",
@@ -3625,33 +2489,33 @@
     "crest": "https://crests.football-data.org/19.png"
    },
    "prediction": {
-    "xg_home": 2.82,
-    "xg_away": 1.22,
+    "xg_home": 2.84,
+    "xg_away": 1.21,
     "win_probs": {
-     "home": 70.2,
-     "draw": 16.5,
-     "away": 13.3
+     "home": 70.5,
+     "draw": 16.3,
+     "away": 13.2
     },
     "over_under_15": {
-     "over": 91.6,
-     "under": 8.4
+     "over": 91.7,
+     "under": 8.3
     },
     "over_under_25": {
-     "over": 76.7,
-     "under": 23.3
+     "over": 76.9,
+     "under": 23.1
     },
     "over_under_35": {
-     "over": 57.3,
-     "under": 42.7
+     "over": 57.5,
+     "under": 42.5
     },
     "btts": {
-     "yes": 66.7,
-     "no": 33.3
+     "yes": 66.6,
+     "no": 33.4
     },
     "top_scores": [
      {
       "score": "2-1",
-      "pct": 8.6
+      "pct": 8.5
      },
      {
       "score": "3-1",
@@ -3662,7 +2526,7 @@
       "pct": 7.0
      }
     ],
-    "max_confidence": 70.2
+    "max_confidence": 70.5
    },
    "detail": {
     "matchday": 14,
@@ -3677,7 +2541,7 @@
       99
      ],
      "defense": [
-      115,
+      114,
       95
      ],
      "form": [
@@ -3702,7 +2566,7 @@
     },
     "injuries": null,
     "home": {
-     "pos": 2,
+     "pos": 3,
      "pts": 28,
      "form": [
       "W",
@@ -3839,223 +2703,6 @@
       }
      ],
      "hw": 2,
-     "d": 0,
-     "aw": 0
-    }
-   }
-  },
-  {
-   "id": 562017,
-   "utcDate": "2026-12-19T15:00:00Z",
-   "league_code": "ELC",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
-   "home_team": {
-    "name": "Burnley",
-    "crest": "https://crests.football-data.org/328.png"
-   },
-   "away_team": {
-    "name": "Stoke",
-    "crest": "https://crests.football-data.org/70.png"
-   },
-   "prediction": {
-    "xg_home": 1.16,
-    "xg_away": 1.47,
-    "win_probs": {
-     "home": 28.7,
-     "draw": 27.8,
-     "away": 43.5
-    },
-    "over_under_15": {
-     "over": 74.8,
-     "under": 25.2
-    },
-    "over_under_25": {
-     "over": 48.9,
-     "under": 51.1
-    },
-    "over_under_35": {
-     "over": 27.0,
-     "under": 73.0
-    },
-    "btts": {
-     "yes": 53.8,
-     "no": 46.2
-    },
-    "top_scores": [
-     {
-      "score": "1-1",
-      "pct": 13.3
-     },
-     {
-      "score": "0-1",
-      "pct": 9.7
-     },
-     {
-      "score": "1-2",
-      "pct": 9.0
-     }
-    ],
-    "max_confidence": 43.5
-   },
-   "detail": {
-    "matchday": 22,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1418,
-      1544
-     ],
-     "attack": [
-      94,
-      92
-     ],
-     "defense": [
-      80,
-      118
-     ],
-     "form": [
-      [
-       5,
-       5
-      ],
-      [
-       9,
-       5
-      ]
-     ],
-     "rest": [
-      7,
-      7
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "mid"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 23,
-     "pts": 16,
-     "form": [
-      "L",
-      "D",
-      "D",
-      "W",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-06T12:00:00Z",
-       "home": "Burnley",
-       "away": "Preston NE",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-25T19:45:00Z",
-       "home": "Burnley",
-       "away": "Birmingham",
-       "hs": 0,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-22T12:00:00Z",
-       "home": "Burnley",
-       "away": "Blackburn",
-       "hs": 2,
-       "as": 2,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-31T15:00:00Z",
-       "home": "Burnley",
-       "away": "Portsmouth",
-       "hs": 0,
-       "as": 0,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-16T19:00:00Z",
-       "home": "Burnley",
-       "away": "Wolverhampton",
-       "hs": 1,
-       "as": 2,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2026-12-26T12:30:00Z",
-      "home": "Bolton",
-      "away": "Burnley",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 3,
-     "pts": 41,
-     "form": [
-      "W",
-      "L",
-      "W",
-      "L",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-09T19:45:00Z",
-       "home": "Lincoln City",
-       "away": "Stoke",
-       "hs": 2,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-28T15:00:00Z",
-       "home": "West Ham",
-       "away": "Stoke",
-       "hs": 1,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-07T12:30:00Z",
-       "home": "Portsmouth",
-       "away": "Stoke",
-       "hs": 1,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-03T19:45:00Z",
-       "home": "Blackburn",
-       "away": "Stoke",
-       "hs": 1,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-17T14:00:00Z",
-       "home": "Derby County",
-       "away": "Stoke",
-       "hs": 0,
-       "as": 1,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2026-12-26T15:00:00Z",
-      "home": "Stoke",
-      "away": "Wrexham",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [],
-     "hw": 0,
      "d": 0,
      "aw": 0
     }
@@ -4314,8 +2961,8 @@
     "xg_away": 1.05,
     "win_probs": {
      "home": 43.9,
-     "draw": 28.9,
-     "away": 27.2
+     "draw": 28.8,
+     "away": 27.3
     },
     "over_under_15": {
      "over": 71.2,
@@ -4326,8 +2973,8 @@
      "under": 55.7
     },
     "over_under_35": {
-     "over": 23.1,
-     "under": 76.9
+     "over": 23.2,
+     "under": 76.8
     },
     "btts": {
      "yes": 50.0,
@@ -4747,6 +3394,223 @@
    }
   },
   {
+   "id": 562017,
+   "utcDate": "2026-12-19T15:00:00Z",
+   "league_code": "ELC",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "Burnley",
+    "crest": "https://crests.football-data.org/328.png"
+   },
+   "away_team": {
+    "name": "Stoke",
+    "crest": "https://crests.football-data.org/70.png"
+   },
+   "prediction": {
+    "xg_home": 1.16,
+    "xg_away": 1.47,
+    "win_probs": {
+     "home": 28.7,
+     "draw": 27.8,
+     "away": 43.5
+    },
+    "over_under_15": {
+     "over": 74.8,
+     "under": 25.2
+    },
+    "over_under_25": {
+     "over": 48.9,
+     "under": 51.1
+    },
+    "over_under_35": {
+     "over": 27.0,
+     "under": 73.0
+    },
+    "btts": {
+     "yes": 53.8,
+     "no": 46.2
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 13.3
+     },
+     {
+      "score": "0-1",
+      "pct": 9.6
+     },
+     {
+      "score": "1-2",
+      "pct": 9.0
+     }
+    ],
+    "max_confidence": 43.5
+   },
+   "detail": {
+    "matchday": 22,
+    "venue": null,
+    "factors": {
+     "elo": [
+      1418,
+      1544
+     ],
+     "attack": [
+      94,
+      92
+     ],
+     "defense": [
+      80,
+      118
+     ],
+     "form": [
+      [
+       5,
+       5
+      ],
+      [
+       9,
+       5
+      ]
+     ],
+     "rest": [
+      7,
+      7
+     ],
+     "missing": [
+      0,
+      0
+     ],
+     "quality": "mid"
+    },
+    "injuries": null,
+    "home": {
+     "pos": 23,
+     "pts": 16,
+     "form": [
+      "L",
+      "D",
+      "D",
+      "W",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-12-06T12:00:00Z",
+       "home": "Burnley",
+       "away": "Preston NE",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      },
+      {
+       "date": "2026-11-25T19:45:00Z",
+       "home": "Burnley",
+       "away": "Birmingham",
+       "hs": 0,
+       "as": 2,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-22T12:00:00Z",
+       "home": "Burnley",
+       "away": "Blackburn",
+       "hs": 2,
+       "as": 2,
+       "r": "D"
+      },
+      {
+       "date": "2026-10-31T15:00:00Z",
+       "home": "Burnley",
+       "away": "Portsmouth",
+       "hs": 0,
+       "as": 0,
+       "r": "D"
+      },
+      {
+       "date": "2026-10-16T19:00:00Z",
+       "home": "Burnley",
+       "away": "Wolverhampton",
+       "hs": 1,
+       "as": 2,
+       "r": "L"
+      }
+     ],
+     "next": {
+      "date": "2026-12-26T12:30:00Z",
+      "home": "Bolton",
+      "away": "Burnley",
+      "side": "A"
+     }
+    },
+    "away": {
+     "pos": 4,
+     "pts": 41,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "last": [
+      {
+       "date": "2026-12-09T19:45:00Z",
+       "home": "Lincoln City",
+       "away": "Stoke",
+       "hs": 2,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-28T15:00:00Z",
+       "home": "West Ham",
+       "away": "Stoke",
+       "hs": 1,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-07T12:30:00Z",
+       "home": "Portsmouth",
+       "away": "Stoke",
+       "hs": 1,
+       "as": 2,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-03T19:45:00Z",
+       "home": "Blackburn",
+       "away": "Stoke",
+       "hs": 1,
+       "as": 2,
+       "r": "W"
+      },
+      {
+       "date": "2026-10-17T14:00:00Z",
+       "home": "Derby County",
+       "away": "Stoke",
+       "hs": 0,
+       "as": 1,
+       "r": "W"
+      }
+     ],
+     "next": {
+      "date": "2026-12-26T15:00:00Z",
+      "home": "Stoke",
+      "away": "Wrexham",
+      "side": "H"
+     }
+    },
+    "h2h": {
+     "rows": [],
+     "hw": 0,
+     "d": 0,
+     "aw": 0
+    }
+   }
+  },
+  {
    "id": 562018,
    "utcDate": "2026-12-19T15:00:00Z",
    "league_code": "ELC",
@@ -4773,8 +3637,8 @@
      "under": 24.6
     },
     "over_under_25": {
-     "over": 49.8,
-     "under": 50.2
+     "over": 49.7,
+     "under": 50.3
     },
     "over_under_35": {
      "over": 27.8,
@@ -5437,8 +4301,8 @@
      "away": 18.4
     },
     "over_under_15": {
-     "over": 66.0,
-     "under": 34.0
+     "over": 65.9,
+     "under": 34.1
     },
     "over_under_25": {
      "over": 38.2,
@@ -5455,7 +4319,7 @@
     "top_scores": [
      {
       "score": "1-0",
-      "pct": 14.9
+      "pct": 15.0
      },
      {
       "score": "1-1",
@@ -5888,16 +4752,16 @@
      "away": 29.3
     },
     "over_under_15": {
-     "over": 64.4,
-     "under": 35.6
+     "over": 64.5,
+     "under": 35.5
     },
     "over_under_25": {
-     "over": 36.4,
-     "under": 63.6
+     "over": 36.5,
+     "under": 63.5
     },
     "over_under_35": {
-     "over": 17.1,
-     "under": 82.9
+     "over": 17.2,
+     "under": 82.8
     },
     "btts": {
      "yes": 44.2,
@@ -6115,27 +4979,27 @@
    },
    "prediction": {
     "xg_home": 1.32,
-    "xg_away": 1.86,
+    "xg_away": 1.85,
     "win_probs": {
-     "home": 26.4,
+     "home": 26.6,
      "draw": 24.3,
-     "away": 49.3
+     "away": 49.1
     },
     "over_under_15": {
-     "over": 83.3,
-     "under": 16.7
+     "over": 83.4,
+     "under": 16.6
     },
     "over_under_25": {
-     "over": 61.4,
-     "under": 38.6
+     "over": 61.5,
+     "under": 38.5
     },
     "over_under_35": {
-     "over": 39.1,
-     "under": 60.9
+     "over": 39.2,
+     "under": 60.8
     },
     "btts": {
-     "yes": 62.6,
-     "no": 37.4
+     "yes": 62.7,
+     "no": 37.3
     },
     "top_scores": [
      {
@@ -6151,7 +5015,7 @@
       "pct": 7.2
      }
     ],
-    "max_confidence": 49.3
+    "max_confidence": 49.1
    },
    "detail": {
     "matchday": 17,
@@ -6163,10 +5027,10 @@
      ],
      "attack": [
       86,
-      100
+      101
      ],
      "defense": [
-      94,
+      93,
       117
      ],
      "form": [
@@ -6348,44 +5212,44 @@
     "crest": "https://crests.football-data.org/7397.png"
    },
    "prediction": {
-    "xg_home": 1.32,
-    "xg_away": 1.17,
+    "xg_home": 1.29,
+    "xg_away": 1.19,
     "win_probs": {
-     "home": 38.9,
-     "draw": 29.0,
-     "away": 32.1
+     "home": 37.7,
+     "draw": 29.2,
+     "away": 33.1
     },
     "over_under_15": {
-     "over": 72.1,
-     "under": 27.9
+     "over": 71.8,
+     "under": 28.2
     },
     "over_under_25": {
-     "over": 45.3,
-     "under": 54.7
+     "over": 45.0,
+     "under": 55.0
     },
     "over_under_35": {
-     "over": 24.0,
-     "under": 76.0
+     "over": 23.7,
+     "under": 76.3
     },
     "btts": {
-     "yes": 51.6,
-     "no": 48.4
+     "yes": 51.3,
+     "no": 48.7
     },
     "top_scores": [
      {
       "score": "1-1",
-      "pct": 13.8
+      "pct": 13.9
      },
      {
       "score": "1-0",
-      "pct": 9.9
+      "pct": 9.8
      },
      {
       "score": "0-0",
-      "pct": 9.3
+      "pct": 9.5
      }
     ],
-    "max_confidence": 38.9
+    "max_confidence": 37.7
    },
    "detail": {
     "matchday": 16,
@@ -6396,12 +5260,12 @@
       1678
      ],
      "attack": [
-      118,
-      114
+      117,
+      113
      ],
      "defense": [
-      128,
-      145
+      129,
+      147
      ],
      "form": [
       [
@@ -6602,8 +5466,8 @@
      "under": 67.2
     },
     "btts": {
-     "yes": 55.7,
-     "no": 44.3
+     "yes": 55.8,
+     "no": 44.2
     },
     "top_scores": [
      {
@@ -7050,12 +5914,12 @@
     "crest": "https://crests.football-data.org/4.png"
    },
    "prediction": {
-    "xg_home": 1.66,
-    "xg_away": 1.68,
+    "xg_home": 1.67,
+    "xg_away": 1.67,
     "win_probs": {
-     "home": 37.4,
+     "home": 37.7,
      "draw": 24.5,
-     "away": 38.1
+     "away": 37.8
     },
     "over_under_15": {
      "over": 85.4,
@@ -7087,7 +5951,7 @@
       "pct": 8.2
      }
     ],
-    "max_confidence": 38.1
+    "max_confidence": 37.8
    },
    "detail": {
     "matchday": 14,
@@ -7098,7 +5962,7 @@
       1710
      ],
      "attack": [
-      131,
+      132,
       107
      ],
      "defense": [
@@ -7284,24 +6148,24 @@
     "crest": "https://crests.football-data.org/6806.png"
    },
    "prediction": {
-    "xg_home": 1.88,
+    "xg_home": 1.89,
     "xg_away": 1.25,
     "win_probs": {
-     "home": 51.1,
-     "draw": 24.2,
-     "away": 24.7
+     "home": 51.4,
+     "draw": 24.1,
+     "away": 24.5
     },
     "over_under_15": {
-     "over": 82.8,
-     "under": 17.2
+     "over": 82.9,
+     "under": 17.1
     },
     "over_under_25": {
-     "over": 60.6,
-     "under": 39.4
+     "over": 60.7,
+     "under": 39.3
     },
     "over_under_35": {
-     "over": 38.2,
-     "under": 61.8
+     "over": 38.3,
+     "under": 61.7
     },
     "btts": {
      "yes": 61.4,
@@ -7314,14 +6178,14 @@
      },
      {
       "score": "2-1",
-      "pct": 9.6
+      "pct": 9.7
      },
      {
       "score": "2-0",
       "pct": 7.7
      }
     ],
-    "max_confidence": 51.1
+    "max_confidence": 51.4
    },
    "detail": {
     "matchday": 17,
@@ -7420,7 +6284,7 @@
      }
     },
     "away": {
-     "pos": 15,
+     "pos": 16,
      "pts": 13,
      "form": [
       "L",
@@ -7752,24 +6616,24 @@
     "crest": "https://crests.football-data.org/109.png"
    },
    "prediction": {
-    "xg_home": 1.97,
-    "xg_away": 1.03,
+    "xg_home": 1.92,
+    "xg_away": 1.05,
     "win_probs": {
-     "home": 58.3,
-     "draw": 23.2,
-     "away": 18.5
+     "home": 56.8,
+     "draw": 23.7,
+     "away": 19.5
     },
     "over_under_15": {
-     "over": 80.9,
-     "under": 19.1
+     "over": 80.3,
+     "under": 19.7
     },
     "over_under_25": {
-     "over": 57.6,
-     "under": 42.4
+     "over": 56.8,
+     "under": 43.2
     },
     "over_under_35": {
-     "over": 35.2,
-     "under": 64.8
+     "over": 34.4,
+     "under": 65.6
     },
     "btts": {
      "yes": 56.2,
@@ -7778,18 +6642,18 @@
     "top_scores": [
      {
       "score": "1-1",
-      "pct": 10.9
+      "pct": 11.2
      },
      {
       "score": "2-1",
-      "pct": 10.0
+      "pct": 9.9
      },
      {
       "score": "2-0",
-      "pct": 9.6
+      "pct": 9.5
      }
     ],
-    "max_confidence": 58.3
+    "max_confidence": 56.8
    },
    "detail": {
     "matchday": 16,
@@ -7800,12 +6664,12 @@
       1578
      ],
      "attack": [
-      149,
-      110
+      147,
+      109
      ],
      "defense": [
-      132,
-      122
+      134,
+      123
      ],
      "form": [
       [
@@ -7987,11 +6851,11 @@
    },
    "prediction": {
     "xg_home": 1.34,
-    "xg_away": 2.52,
+    "xg_away": 2.51,
     "win_probs": {
-     "home": 18.3,
-     "draw": 19.2,
-     "away": 62.5
+     "home": 18.5,
+     "draw": 19.3,
+     "away": 62.2
     },
     "over_under_15": {
      "over": 90.3,
@@ -8006,8 +6870,8 @@
      "under": 46.3
     },
     "btts": {
-     "yes": 68.4,
-     "no": 31.6
+     "yes": 68.5,
+     "no": 31.5
     },
     "top_scores": [
      {
@@ -8023,7 +6887,7 @@
       "pct": 7.5
      }
     ],
-    "max_confidence": 62.5
+    "max_confidence": 62.2
    },
    "detail": {
     "matchday": 17,
@@ -8034,7 +6898,7 @@
       1649
      ],
      "attack": [
-      98,
+      99,
       113
      ],
      "defense": [
@@ -8458,8 +7322,8 @@
     "xg_away": 0.74,
     "win_probs": {
      "home": 55.1,
-     "draw": 27.7,
-     "away": 17.2
+     "draw": 27.8,
+     "away": 17.1
     },
     "over_under_15": {
      "over": 66.9,
@@ -8688,24 +7552,24 @@
     "crest": "https://crests.football-data.org/680.png"
    },
    "prediction": {
-    "xg_home": 2.06,
+    "xg_home": 2.07,
     "xg_away": 1.21,
     "win_probs": {
-     "home": 56.2,
-     "draw": 22.6,
-     "away": 21.2
+     "home": 56.5,
+     "draw": 22.5,
+     "away": 21.0
     },
     "over_under_15": {
-     "over": 84.5,
-     "under": 15.5
+     "over": 84.6,
+     "under": 15.4
     },
     "over_under_25": {
-     "over": 63.4,
-     "under": 36.6
+     "over": 63.6,
+     "under": 36.4
     },
     "over_under_35": {
-     "over": 41.3,
-     "under": 58.7
+     "over": 41.4,
+     "under": 58.6
     },
     "btts": {
      "yes": 62.0,
@@ -8725,7 +7589,7 @@
       "pct": 8.1
      }
     ],
-    "max_confidence": 56.2
+    "max_confidence": 56.5
    },
    "detail": {
     "matchday": 17,
@@ -8905,44 +7769,44 @@
     "crest": "https://crests.football-data.org/103.png"
    },
    "prediction": {
-    "xg_home": 1.15,
-    "xg_away": 1.43,
+    "xg_home": 1.12,
+    "xg_away": 1.44,
     "win_probs": {
-     "home": 29.5,
+     "home": 28.4,
      "draw": 28.2,
-     "away": 42.3
+     "away": 43.4
     },
     "over_under_15": {
-     "over": 73.8,
-     "under": 26.2
+     "over": 73.6,
+     "under": 26.4
     },
     "over_under_25": {
-     "over": 47.6,
-     "under": 52.4
+     "over": 47.3,
+     "under": 52.7
     },
     "over_under_35": {
-     "over": 25.9,
-     "under": 74.1
+     "over": 25.7,
+     "under": 74.3
     },
     "btts": {
-     "yes": 53.0,
-     "no": 47.0
+     "yes": 52.6,
+     "no": 47.4
     },
     "top_scores": [
      {
       "score": "1-1",
-      "pct": 13.5
+      "pct": 13.4
      },
      {
       "score": "0-1",
-      "pct": 9.8
+      "pct": 10.1
      },
      {
       "score": "1-2",
-      "pct": 8.9
+      "pct": 9.0
      }
     ],
-    "max_confidence": 42.3
+    "max_confidence": 43.4
    },
    "detail": {
     "matchday": 16,
@@ -8953,12 +7817,12 @@
       1564
      ],
      "attack": [
-      91,
-      93
+      90,
+      92
      ],
      "defense": [
-      88,
-      116
+      89,
+      117
      ],
      "form": [
       [
@@ -9356,28 +8220,28 @@
     "crest": "https://crests.football-data.org/666.png"
    },
    "prediction": {
-    "xg_home": 1.61,
-    "xg_away": 2.06,
+    "xg_home": 1.62,
+    "xg_away": 2.05,
     "win_probs": {
-     "home": 29.9,
+     "home": 30.1,
      "draw": 22.6,
-     "away": 47.5
+     "away": 47.3
     },
     "over_under_15": {
      "over": 88.8,
      "under": 11.2
     },
     "over_under_25": {
-     "over": 70.9,
-     "under": 29.1
+     "over": 71.0,
+     "under": 29.0
     },
     "over_under_35": {
-     "over": 49.9,
-     "under": 50.1
+     "over": 50.0,
+     "under": 50.0
     },
     "btts": {
-     "yes": 70.5,
-     "no": 29.5
+     "yes": 70.6,
+     "no": 29.4
     },
     "top_scores": [
      {
@@ -9393,7 +8257,7 @@
       "pct": 7.0
      }
     ],
-    "max_confidence": 47.5
+    "max_confidence": 47.3
    },
    "detail": {
     "matchday": 17,
@@ -9409,7 +8273,7 @@
      ],
      "defense": [
       101,
-      134
+      133
      ],
      "form": [
       [
@@ -9590,33 +8454,33 @@
     "crest": "https://crests.football-data.org/677.png"
    },
    "prediction": {
-    "xg_home": 2.25,
+    "xg_home": 2.26,
     "xg_away": 2.21,
     "win_probs": {
-     "home": 40.5,
+     "home": 40.8,
      "draw": 20.4,
-     "away": 39.1
+     "away": 38.8
     },
     "over_under_15": {
      "over": 94.2,
      "under": 5.8
     },
     "over_under_25": {
-     "over": 82.2,
-     "under": 17.8
+     "over": 82.3,
+     "under": 17.7
     },
     "over_under_35": {
-     "over": 65.1,
-     "under": 34.9
+     "over": 65.2,
+     "under": 34.8
     },
     "btts": {
-     "yes": 80.1,
-     "no": 19.9
+     "yes": 80.2,
+     "no": 19.8
     },
     "top_scores": [
      {
       "score": "2-2",
-      "pct": 7.2
+      "pct": 7.1
      },
      {
       "score": "2-1",
@@ -9624,10 +8488,10 @@
      },
      {
       "score": "1-2",
-      "pct": 6.4
+      "pct": 6.3
      }
     ],
-    "max_confidence": 40.5
+    "max_confidence": 40.8
    },
    "detail": {
     "matchday": 17,
@@ -9638,7 +8502,7 @@
       1498
      ],
      "attack": [
-      111,
+      112,
       115
      ],
      "defense": [
@@ -9807,12 +8671,12 @@
     "crest": "https://crests.football-data.org/5911.png"
    },
    "prediction": {
-    "xg_home": 1.22,
-    "xg_away": 1.57,
+    "xg_home": 1.19,
+    "xg_away": 1.59,
     "win_probs": {
-     "home": 28.6,
-     "draw": 26.8,
-     "away": 44.6
+     "home": 27.6,
+     "draw": 26.6,
+     "away": 45.8
     },
     "over_under_15": {
      "over": 77.6,
@@ -9827,8 +8691,8 @@
      "under": 69.5
     },
     "btts": {
-     "yes": 56.7,
-     "no": 43.3
+     "yes": 56.5,
+     "no": 43.5
     },
     "top_scores": [
      {
@@ -9837,14 +8701,14 @@
      },
      {
       "score": "1-2",
-      "pct": 9.2
+      "pct": 9.3
      },
      {
       "score": "0-1",
-      "pct": 8.7
+      "pct": 8.9
      }
     ],
-    "max_confidence": 44.6
+    "max_confidence": 45.8
    },
    "detail": {
     "matchday": 16,
@@ -9856,10 +8720,10 @@
      ],
      "attack": [
       65,
-      108
+      107
      ],
      "defense": [
-      92,
+      93,
       83
      ],
      "form": [
@@ -10266,16 +9130,16 @@
      "away": 9.1
     },
     "over_under_15": {
-     "over": 81.0,
-     "under": 19.0
+     "over": 81.1,
+     "under": 18.9
     },
     "over_under_25": {
-     "over": 58.1,
-     "under": 41.9
+     "over": 58.2,
+     "under": 41.8
     },
     "over_under_35": {
-     "over": 35.7,
-     "under": 64.3
+     "over": 35.8,
+     "under": 64.2
     },
     "btts": {
      "yes": 46.4,
@@ -10292,7 +9156,7 @@
      },
      {
       "score": "3-0",
-      "pct": 10.1
+      "pct": 10.0
      }
     ],
     "max_confidence": 72.8
@@ -10307,7 +9171,7 @@
      ],
      "attack": [
       108,
-      87
+      88
      ],
      "defense": [
       138,
@@ -10457,6 +9321,240 @@
      "hw": 0,
      "d": 0,
      "aw": 0
+    }
+   }
+  },
+  {
+   "id": 558487,
+   "utcDate": "2026-12-20T14:00:00Z",
+   "league_code": "SA",
+   "league_name": "Serie A",
+   "league_emblem": "https://crests.football-data.org/c111.png",
+   "home_team": {
+    "name": "Torino",
+    "crest": "https://crests.football-data.org/586.png"
+   },
+   "away_team": {
+    "name": "Cagliari",
+    "crest": "https://crests.football-data.org/104.png"
+   },
+   "prediction": {
+    "xg_home": 1.48,
+    "xg_away": 0.98,
+    "win_probs": {
+     "home": 47.7,
+     "draw": 28.2,
+     "away": 24.1
+    },
+    "over_under_15": {
+     "over": 71.5,
+     "under": 28.5
+    },
+    "over_under_25": {
+     "over": 44.7,
+     "under": 55.3
+    },
+    "over_under_35": {
+     "over": 23.5,
+     "under": 76.5
+    },
+    "btts": {
+     "yes": 49.4,
+     "no": 50.6
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 13.4
+     },
+     {
+      "score": "1-0",
+      "pct": 11.6
+     },
+     {
+      "score": "0-0",
+      "pct": 9.5
+     }
+    ],
+    "max_confidence": 47.7
+   },
+   "detail": {
+    "matchday": 16,
+    "venue": null,
+    "factors": {
+     "elo": [
+      1453,
+      1434
+     ],
+     "attack": [
+      96,
+      68
+     ],
+     "defense": [
+      90,
+      100
+     ],
+     "form": [
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "rest": [
+      7,
+      8
+     ],
+     "missing": [
+      0,
+      0
+     ],
+     "quality": "high"
+    },
+    "injuries": null,
+    "home": {
+     "pos": 13,
+     "pts": 16,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "L",
+      "D"
+     ],
+     "last": [
+      {
+       "date": "2026-11-28T17:00:00Z",
+       "home": "Torino",
+       "away": "Lazio",
+       "hs": 1,
+       "as": 2,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-07T14:00:00Z",
+       "home": "Torino",
+       "away": "Lecce",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      },
+      {
+       "date": "2026-10-27T19:45:00Z",
+       "home": "Torino",
+       "away": "Como 1907",
+       "hs": 1,
+       "as": 3,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-23T18:45:00Z",
+       "home": "Torino",
+       "away": "Monza",
+       "hs": 3,
+       "as": 2,
+       "r": "W"
+      },
+      {
+       "date": "2026-10-12T18:45:00Z",
+       "home": "Torino",
+       "away": "Udinese",
+       "hs": 2,
+       "as": 1,
+       "r": "W"
+      }
+     ],
+     "next": {
+      "date": "2027-01-02T14:00:00Z",
+      "home": "Torino",
+      "away": "Venezia FC",
+      "side": "H"
+     }
+    },
+    "away": {
+     "pos": 12,
+     "pts": 17,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "last": [
+      {
+       "date": "2026-12-07T19:45:00Z",
+       "home": "Fiorentina",
+       "away": "Cagliari",
+       "hs": 3,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-21T14:00:00Z",
+       "home": "Como 1907",
+       "away": "Cagliari",
+       "hs": 2,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-01T14:00:00Z",
+       "home": "Lazio",
+       "away": "Cagliari",
+       "hs": 2,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-27T19:45:00Z",
+       "home": "Roma",
+       "away": "Cagliari",
+       "hs": 4,
+       "as": 2,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-19T16:30:00Z",
+       "home": "Monza",
+       "away": "Cagliari",
+       "hs": 4,
+       "as": 0,
+       "r": "L"
+      }
+     ],
+     "next": {
+      "date": "2027-01-02T11:30:00Z",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "side": "H"
+     }
+    },
+    "h2h": {
+     "rows": [
+      {
+       "date": "2026-05-17T18:45:00Z",
+       "home": "Cagliari",
+       "away": "Torino",
+       "hs": 2,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2025-12-27T14:00:00Z",
+       "home": "Torino",
+       "away": "Cagliari",
+       "hs": 1,
+       "as": 2,
+       "r": "L"
+      }
+     ],
+     "hw": 0,
+     "d": 0,
+     "aw": 2
     }
    }
   },
@@ -10695,240 +9793,6 @@
    }
   },
   {
-   "id": 558487,
-   "utcDate": "2026-12-20T14:00:00Z",
-   "league_code": "SA",
-   "league_name": "Serie A",
-   "league_emblem": "https://crests.football-data.org/c111.png",
-   "home_team": {
-    "name": "Torino",
-    "crest": "https://crests.football-data.org/586.png"
-   },
-   "away_team": {
-    "name": "Cagliari",
-    "crest": "https://crests.football-data.org/104.png"
-   },
-   "prediction": {
-    "xg_home": 1.52,
-    "xg_away": 0.97,
-    "win_probs": {
-     "home": 49.0,
-     "draw": 27.8,
-     "away": 23.2
-    },
-    "over_under_15": {
-     "over": 72.0,
-     "under": 28.0
-    },
-    "over_under_25": {
-     "over": 45.4,
-     "under": 54.6
-    },
-    "over_under_35": {
-     "over": 24.0,
-     "under": 76.0
-    },
-    "btts": {
-     "yes": 49.5,
-     "no": 50.5
-    },
-    "top_scores": [
-     {
-      "score": "1-1",
-      "pct": 13.2
-     },
-     {
-      "score": "1-0",
-      "pct": 11.6
-     },
-     {
-      "score": "2-0",
-      "pct": 9.6
-     }
-    ],
-    "max_confidence": 49.0
-   },
-   "detail": {
-    "matchday": 16,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1453,
-      1434
-     ],
-     "attack": [
-      97,
-      69
-     ],
-     "defense": [
-      89,
-      99
-     ],
-     "form": [
-      [
-       3,
-       5
-      ],
-      [
-       4,
-       5
-      ]
-     ],
-     "rest": [
-      7,
-      8
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "high"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 13,
-     "pts": 16,
-     "form": [
-      "D",
-      "D",
-      "L",
-      "L",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-11-28T17:00:00Z",
-       "home": "Torino",
-       "away": "Lazio",
-       "hs": 1,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-07T14:00:00Z",
-       "home": "Torino",
-       "away": "Lecce",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-27T19:45:00Z",
-       "home": "Torino",
-       "away": "Como 1907",
-       "hs": 1,
-       "as": 3,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-23T18:45:00Z",
-       "home": "Torino",
-       "away": "Monza",
-       "hs": 3,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-12T18:45:00Z",
-       "home": "Torino",
-       "away": "Udinese",
-       "hs": 2,
-       "as": 1,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2027-01-02T14:00:00Z",
-      "home": "Torino",
-      "away": "Venezia FC",
-      "side": "H"
-     }
-    },
-    "away": {
-     "pos": 12,
-     "pts": 17,
-     "form": [
-      "D",
-      "L",
-      "L",
-      "L",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-07T19:45:00Z",
-       "home": "Fiorentina",
-       "away": "Cagliari",
-       "hs": 3,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-21T14:00:00Z",
-       "home": "Como 1907",
-       "away": "Cagliari",
-       "hs": 2,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-01T14:00:00Z",
-       "home": "Lazio",
-       "away": "Cagliari",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-27T19:45:00Z",
-       "home": "Roma",
-       "away": "Cagliari",
-       "hs": 4,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-19T16:30:00Z",
-       "home": "Monza",
-       "away": "Cagliari",
-       "hs": 4,
-       "as": 0,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2027-01-02T11:30:00Z",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [
-      {
-       "date": "2026-05-17T18:45:00Z",
-       "home": "Cagliari",
-       "away": "Torino",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2025-12-27T14:00:00Z",
-       "home": "Torino",
-       "away": "Cagliari",
-       "hs": 1,
-       "as": 2,
-       "r": "L"
-      }
-     ],
-     "hw": 0,
-     "d": 0,
-     "aw": 2
-    }
-   }
-  },
-  {
    "id": 565897,
    "utcDate": "2026-12-20T14:30:00Z",
    "league_code": "BL1",
@@ -10943,24 +9807,24 @@
     "crest": "https://crests.football-data.org/10.png"
    },
    "prediction": {
-    "xg_home": 2.17,
+    "xg_home": 2.18,
     "xg_away": 1.26,
     "win_probs": {
-     "home": 57.4,
-     "draw": 21.7,
-     "away": 20.9
+     "home": 57.7,
+     "draw": 21.6,
+     "away": 20.7
     },
     "over_under_15": {
-     "over": 86.4,
-     "under": 13.6
+     "over": 86.5,
+     "under": 13.5
     },
     "over_under_25": {
-     "over": 66.7,
-     "under": 33.3
+     "over": 66.9,
+     "under": 33.1
     },
     "over_under_35": {
-     "over": 45.0,
-     "under": 55.0
+     "over": 45.1,
+     "under": 54.9
     },
     "btts": {
      "yes": 64.3,
@@ -10980,7 +9844,7 @@
       "pct": 7.6
      }
     ],
-    "max_confidence": 57.4
+    "max_confidence": 57.7
    },
    "detail": {
     "matchday": 14,
@@ -11020,7 +9884,7 @@
     },
     "injuries": null,
     "home": {
-     "pos": 3,
+     "pos": 4,
      "pts": 27,
      "form": [
       "W",
@@ -11189,8 +10053,8 @@
      "under": 23.1
     },
     "over_under_25": {
-     "over": 51.8,
-     "under": 48.2
+     "over": 51.7,
+     "under": 48.3
     },
     "over_under_35": {
      "over": 29.6,
@@ -11431,8 +10295,8 @@
      "under": 73.5
     },
     "btts": {
-     "yes": 53.7,
-     "no": 46.3
+     "yes": 53.8,
+     "no": 46.2
     },
     "top_scores": [
      {
@@ -11645,12 +10509,12 @@
     "crest": "https://crests.football-data.org/678.png"
    },
    "prediction": {
-    "xg_home": 1.07,
-    "xg_away": 2.67,
+    "xg_home": 1.08,
+    "xg_away": 2.66,
     "win_probs": {
-     "home": 12.3,
-     "draw": 17.0,
-     "away": 70.7
+     "home": 12.5,
+     "draw": 17.1,
+     "away": 70.4
     },
     "over_under_15": {
      "over": 89.2,
@@ -11665,8 +10529,8 @@
      "under": 48.7
     },
     "btts": {
-     "yes": 61.7,
-     "no": 38.3
+     "yes": 61.8,
+     "no": 38.2
     },
     "top_scores": [
      {
@@ -11675,14 +10539,14 @@
      },
      {
       "score": "0-2",
-      "pct": 8.5
+      "pct": 8.4
      },
      {
       "score": "1-3",
       "pct": 8.1
      }
     ],
-    "max_confidence": 70.7
+    "max_confidence": 70.4
    },
    "detail": {
     "matchday": 17,
@@ -11697,7 +10561,7 @@
       124
      ],
      "defense": [
-      88,
+      87,
       141
      ],
      "form": [
@@ -11931,7 +10795,7 @@
       103
      ],
      "defense": [
-      145,
+      144,
       80
      ],
      "form": [
@@ -12116,9 +10980,9 @@
     "xg_home": 1.29,
     "xg_away": 1.72,
     "win_probs": {
-     "home": 27.8,
+     "home": 28.1,
      "draw": 25.4,
-     "away": 46.8
+     "away": 46.5
     },
     "over_under_15": {
      "over": 81.1,
@@ -12133,8 +10997,8 @@
      "under": 64.5
     },
     "btts": {
-     "yes": 60.3,
-     "no": 39.7
+     "yes": 60.4,
+     "no": 39.6
     },
     "top_scores": [
      {
@@ -12150,7 +11014,7 @@
       "pct": 7.6
      }
     ],
-    "max_confidence": 46.8
+    "max_confidence": 46.5
    },
    "detail": {
     "matchday": 14,
@@ -12165,7 +11029,7 @@
       96
      ],
      "defense": [
-      85,
+      84,
       99
      ],
      "form": [
@@ -12347,33 +11211,33 @@
     "crest": "https://crests.football-data.org/115.png"
    },
    "prediction": {
-    "xg_home": 1.5,
-    "xg_away": 1.09,
+    "xg_home": 1.46,
+    "xg_away": 1.1,
     "win_probs": {
-     "home": 45.8,
-     "draw": 27.8,
-     "away": 26.4
+     "home": 44.5,
+     "draw": 28.1,
+     "away": 27.4
     },
     "over_under_15": {
-     "over": 74.0,
-     "under": 26.0
+     "over": 73.5,
+     "under": 26.5
     },
     "over_under_25": {
-     "over": 47.8,
-     "under": 52.2
+     "over": 47.2,
+     "under": 52.8
     },
     "over_under_35": {
-     "over": 26.1,
-     "under": 73.9
+     "over": 25.6,
+     "under": 74.4
     },
     "btts": {
-     "yes": 52.4,
-     "no": 47.6
+     "yes": 52.3,
+     "no": 47.7
     },
     "top_scores": [
      {
       "score": "1-1",
-      "pct": 13.2
+      "pct": 13.4
      },
      {
       "score": "1-0",
@@ -12381,10 +11245,10 @@
      },
      {
       "score": "2-1",
-      "pct": 9.2
+      "pct": 9.1
      }
     ],
-    "max_confidence": 45.8
+    "max_confidence": 44.5
    },
    "detail": {
     "matchday": 16,
@@ -12395,12 +11259,12 @@
       1390
      ],
      "attack": [
-      80,
-      83
+      79,
+      82
      ],
      "defense": [
-      94,
-      83
+      96,
+      84
      ],
      "form": [
       [
@@ -12818,8 +11682,8 @@
     "xg_home": 0.98,
     "xg_away": 1.21,
     "win_probs": {
-     "home": 28.5,
-     "draw": 31.1,
+     "home": 28.6,
+     "draw": 31.0,
      "away": 40.4
     },
     "over_under_15": {
@@ -12827,16 +11691,16 @@
      "under": 34.6
     },
     "over_under_25": {
-     "over": 37.5,
-     "under": 62.5
+     "over": 37.6,
+     "under": 62.4
     },
     "over_under_35": {
      "over": 17.9,
      "under": 82.1
     },
     "btts": {
-     "yes": 44.9,
-     "no": 55.1
+     "yes": 45.0,
+     "no": 55.0
     },
     "top_scores": [
      {
@@ -13052,9 +11916,9 @@
     "xg_home": 1.9,
     "xg_away": 1.25,
     "win_probs": {
-     "home": 51.9,
+     "home": 51.8,
      "draw": 24.0,
-     "away": 24.1
+     "away": 24.2
     },
     "over_under_15": {
      "over": 83.0,
@@ -13065,8 +11929,8 @@
      "under": 39.1
     },
     "over_under_35": {
-     "over": 38.6,
-     "under": 61.4
+     "over": 38.5,
+     "under": 61.5
     },
     "btts": {
      "yes": 61.4,
@@ -13086,7 +11950,7 @@
       "pct": 7.8
      }
     ],
-    "max_confidence": 51.9
+    "max_confidence": 51.8
    },
    "detail": {
     "matchday": 15,
@@ -13269,17 +12133,17 @@
     "xg_home": 1.51,
     "xg_away": 1.19,
     "win_probs": {
-     "home": 43.6,
+     "home": 43.8,
      "draw": 27.4,
-     "away": 29.0
+     "away": 28.8
     },
     "over_under_15": {
      "over": 76.0,
      "under": 24.0
     },
     "over_under_25": {
-     "over": 50.5,
-     "under": 49.5
+     "over": 50.6,
+     "under": 49.4
     },
     "over_under_35": {
      "over": 28.5,
@@ -13292,7 +12156,7 @@
     "top_scores": [
      {
       "score": "1-1",
-      "pct": 13.1
+      "pct": 13.0
      },
      {
       "score": "1-0",
@@ -13303,7 +12167,7 @@
       "pct": 9.1
      }
     ],
-    "max_confidence": 43.6
+    "max_confidence": 43.8
    },
    "detail": {
     "matchday": 14,
@@ -13318,8 +12182,8 @@
       86
      ],
      "defense": [
-      100,
-      85
+      99,
+      84
      ],
      "form": [
       [
@@ -13483,28 +12347,28 @@
     "crest": "https://crests.football-data.org/684.png"
    },
    "prediction": {
-    "xg_home": 3.46,
+    "xg_home": 3.47,
     "xg_away": 0.85,
     "win_probs": {
-     "home": 84.8,
-     "draw": 10.1,
-     "away": 5.1
+     "home": 85.0,
+     "draw": 10.0,
+     "away": 5.0
     },
     "over_under_15": {
-     "over": 93.1,
-     "under": 6.9
+     "over": 93.2,
+     "under": 6.8
     },
     "over_under_25": {
-     "over": 80.1,
-     "under": 19.9
+     "over": 80.3,
+     "under": 19.7
     },
     "over_under_35": {
-     "over": 62.0,
-     "under": 38.0
+     "over": 62.3,
+     "under": 37.7
     },
     "btts": {
-     "yes": 55.7,
-     "no": 44.3
+     "yes": 55.6,
+     "no": 44.4
     },
     "top_scores": [
      {
@@ -13512,15 +12376,15 @@
       "pct": 9.4
      },
      {
-      "score": "2-0",
+      "score": "4-0",
       "pct": 8.1
      },
      {
-      "score": "4-0",
+      "score": "2-0",
       "pct": 8.1
      }
     ],
-    "max_confidence": 84.8
+    "max_confidence": 85.0
    },
    "detail": {
     "matchday": 17,
@@ -13531,11 +12395,11 @@
       1419
      ],
      "attack": [
-      163,
+      164,
       74
      ],
      "defense": [
-      133,
+      132,
       100
      ],
      "form": [
@@ -13717,44 +12581,44 @@
     "crest": "https://crests.football-data.org/113.png"
    },
    "prediction": {
-    "xg_home": 1.45,
-    "xg_away": 1.31,
+    "xg_home": 1.42,
+    "xg_away": 1.32,
     "win_probs": {
-     "home": 39.6,
-     "draw": 27.4,
-     "away": 33.0
+     "home": 38.4,
+     "draw": 27.5,
+     "away": 34.1
     },
     "over_under_15": {
-     "over": 77.1,
-     "under": 22.9
+     "over": 76.8,
+     "under": 23.2
     },
     "over_under_25": {
-     "over": 52.0,
-     "under": 48.0
+     "over": 51.6,
+     "under": 48.4
     },
     "over_under_35": {
-     "over": 29.8,
-     "under": 70.2
+     "over": 29.4,
+     "under": 70.6
     },
     "btts": {
-     "yes": 56.8,
-     "no": 43.2
+     "yes": 56.5,
+     "no": 43.5
     },
     "top_scores": [
      {
       "score": "1-1",
-      "pct": 13.0
+      "pct": 13.1
      },
      {
       "score": "2-1",
-      "pct": 8.7
+      "pct": 8.6
      },
      {
       "score": "1-0",
       "pct": 8.2
      }
     ],
-    "max_confidence": 39.6
+    "max_confidence": 38.4
    },
    "detail": {
     "matchday": 16,
@@ -13765,12 +12629,12 @@
       1575
      ],
      "attack": [
-      117,
-      96
+      115,
+      95
      ],
      "defense": [
-      96,
-      128
+      97,
+      130
      ],
      "form": [
       [
@@ -14389,11 +13253,132 @@
   }
  ],
  "live": [],
- "results": [],
+ "results": [
+  {
+   "id": 562021,
+   "utcDate": "2026-12-18T20:00:00Z",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "West Brom",
+    "crest": "https://crests.football-data.org/74.png"
+   },
+   "away_team": {
+    "name": "Sheffield Utd",
+    "crest": "https://crests.football-data.org/356.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": false
+   }
+  },
+  {
+   "id": 558486,
+   "utcDate": "2026-12-18T19:45:00Z",
+   "league_name": "Serie A",
+   "league_emblem": "https://crests.football-data.org/c111.png",
+   "home_team": {
+    "name": "Lecce",
+    "crest": "https://crests.football-data.org/5890.png"
+   },
+   "away_team": {
+    "name": "Inter",
+    "crest": "https://crests.football-data.org/108.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 5
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 565894,
+   "utcDate": "2026-12-18T19:30:00Z",
+   "league_name": "Bundesliga",
+   "league_emblem": "https://crests.football-data.org/BL1.png",
+   "home_team": {
+    "name": "Bayern",
+    "crest": "https://crests.football-data.org/5.png"
+   },
+   "away_team": {
+    "name": "Bremen",
+    "crest": "https://crests.football-data.org/12.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
+    "ou_ok": false,
+    "btts_ok": false
+   }
+  },
+  {
+   "id": 558794,
+   "utcDate": "2026-12-18T19:00:00Z",
+   "league_name": "Eredivisie",
+   "league_emblem": "https://crests.football-data.org/ED.png",
+   "home_team": {
+    "name": "Telstar",
+    "crest": "https://crests.football-data.org/1912.png"
+   },
+   "away_team": {
+    "name": "Willem II",
+    "crest": "https://crests.football-data.org/672.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
+    "ou_ok": false,
+    "btts_ok": false
+   }
+  },
+  {
+   "id": 558482,
+   "utcDate": "2026-12-18T17:30:00Z",
+   "league_name": "Serie A",
+   "league_emblem": "https://crests.football-data.org/c111.png",
+   "home_team": {
+    "name": "Frosinone",
+    "crest": "https://crests.football-data.org/470.png"
+   },
+   "away_team": {
+    "name": "Lazio",
+    "crest": "https://crests.football-data.org/110.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 6
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  }
+ ],
  "stats": {
-  "sample": 136,
-  "pick": 36.8,
-  "ou25": 63.2,
-  "btts": 58.8
+  "sample": 141,
+  "pick": 39.0,
+  "ou25": 63.1,
+  "btts": 58.2
  }
 }
