@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-21T02:07:51.797495+00:00",
+ "last_updated": "2026-12-21T06:57:22.177447+00:00",
  "total_matches": 6,
  "matches": [
   {
@@ -1825,30 +1825,6 @@
    }
   },
   {
-   "id": 558487,
-   "utcDate": "2026-12-20T14:00:00Z",
-   "league_name": "Serie A",
-   "league_emblem": "https://crests.football-data.org/c111.png",
-   "home_team": {
-    "name": "Torino",
-    "crest": "https://crests.football-data.org/586.png"
-   },
-   "away_team": {
-    "name": "Cagliari",
-    "crest": "https://crests.football-data.org/104.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 0
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 560694,
    "utcDate": "2026-12-20T14:00:00Z",
    "league_name": "Premier League",
@@ -1869,6 +1845,30 @@
     "pick": "home",
     "pick_ok": true,
     "ou_ok": false,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 558487,
+   "utcDate": "2026-12-20T14:00:00Z",
+   "league_name": "Serie A",
+   "league_emblem": "https://crests.football-data.org/c111.png",
+   "home_team": {
+    "name": "Torino",
+    "crest": "https://crests.football-data.org/586.png"
+   },
+   "away_team": {
+    "name": "Cagliari",
+    "crest": "https://crests.football-data.org/104.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
+    "ou_ok": true,
     "btts_ok": true
    }
   },
@@ -2281,6 +2281,30 @@
    }
   },
   {
+   "id": 562017,
+   "utcDate": "2026-12-19T15:00:00Z",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "Burnley",
+    "crest": "https://crests.football-data.org/328.png"
+   },
+   "away_team": {
+    "name": "Stoke",
+    "crest": "https://crests.football-data.org/70.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 3
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": false,
+    "ou_ok": false,
+    "btts_ok": true
+   }
+  },
+  {
    "id": 562013,
    "utcDate": "2026-12-19T15:00:00Z",
    "league_name": "Championship",
@@ -2353,24 +2377,24 @@
    }
   },
   {
-   "id": 562017,
+   "id": 560698,
    "utcDate": "2026-12-19T15:00:00Z",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
    "home_team": {
-    "name": "Burnley",
-    "crest": "https://crests.football-data.org/328.png"
+    "name": "Bournemouth",
+    "crest": "https://crests.football-data.org/bournemouth.png"
    },
    "away_team": {
-    "name": "Stoke",
-    "crest": "https://crests.football-data.org/70.png"
+    "name": "Coventry City",
+    "crest": "https://crests.football-data.org/1076.png"
    },
    "score": {
-    "h": 3,
-    "a": 3
+    "h": 1,
+    "a": 1
    },
    "check": {
-    "pick": "away",
+    "pick": "home",
     "pick_ok": false,
     "ou_ok": false,
     "btts_ok": true
@@ -2473,17 +2497,17 @@
    }
   },
   {
-   "id": 560698,
-   "utcDate": "2026-12-19T15:00:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
+   "id": 565895,
+   "utcDate": "2026-12-19T14:30:00Z",
+   "league_name": "Bundesliga",
+   "league_emblem": "https://crests.football-data.org/BL1.png",
    "home_team": {
-    "name": "Bournemouth",
-    "crest": "https://crests.football-data.org/bournemouth.png"
+    "name": "Elversberg",
+    "crest": "https://crests.football-data.org/719.png"
    },
    "away_team": {
-    "name": "Coventry City",
-    "crest": "https://crests.football-data.org/1076.png"
+    "name": "HSV",
+    "crest": "https://crests.football-data.org/7.png"
    },
    "score": {
     "h": 1,
@@ -2541,30 +2565,6 @@
     "pick": "home",
     "pick_ok": false,
     "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
-   "id": 565895,
-   "utcDate": "2026-12-19T14:30:00Z",
-   "league_name": "Bundesliga",
-   "league_emblem": "https://crests.football-data.org/BL1.png",
-   "home_team": {
-    "name": "Elversberg",
-    "crest": "https://crests.football-data.org/719.png"
-   },
-   "away_team": {
-    "name": "HSV",
-    "crest": "https://crests.football-data.org/7.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 1
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": false,
-    "ou_ok": false,
     "btts_ok": true
    }
   },
@@ -2689,6 +2689,30 @@
    }
   },
   {
+   "id": 562016,
+   "utcDate": "2026-12-19T12:30:00Z",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "Millwall",
+    "crest": "https://crests.football-data.org/384.png"
+   },
+   "away_team": {
+    "name": "Charlton",
+    "crest": "https://crests.football-data.org/348.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": false
+   }
+  },
+  {
    "id": 562022,
    "utcDate": "2026-12-19T12:30:00Z",
    "league_name": "Championship",
@@ -2758,30 +2782,6 @@
     "pick_ok": false,
     "ou_ok": true,
     "btts_ok": true
-   }
-  },
-  {
-   "id": 562016,
-   "utcDate": "2026-12-19T12:30:00Z",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
-   "home_team": {
-    "name": "Millwall",
-    "crest": "https://crests.football-data.org/384.png"
-   },
-   "away_team": {
-    "name": "Charlton",
-    "crest": "https://crests.football-data.org/348.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 1
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": false,
-    "ou_ok": true,
-    "btts_ok": false
    }
   },
   {
