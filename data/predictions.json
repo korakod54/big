@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-21T22:28:40.719229+00:00",
+ "last_updated": "2026-12-22T01:52:19.078484+00:00",
  "total_matches": 2,
  "matches": [
   {
@@ -17,28 +17,28 @@
     "crest": "https://crests.football-data.org/5527.png"
    },
    "prediction": {
-    "xg_home": 1.61,
+    "xg_home": 1.6,
     "xg_away": 1.12,
     "win_probs": {
-     "home": 47.9,
-     "draw": 26.6,
-     "away": 25.5
+     "home": 47.6,
+     "draw": 26.7,
+     "away": 25.7
     },
     "over_under_15": {
-     "over": 76.7,
-     "under": 23.3
+     "over": 76.5,
+     "under": 23.5
     },
     "over_under_25": {
-     "over": 51.4,
-     "under": 48.6
+     "over": 51.2,
+     "under": 48.8
     },
     "over_under_35": {
-     "over": 29.3,
-     "under": 70.7
+     "over": 29.1,
+     "under": 70.9
     },
     "btts": {
-     "yes": 54.9,
-     "no": 45.1
+     "yes": 54.7,
+     "no": 45.3
     },
     "top_scores": [
      {
@@ -54,7 +54,7 @@
       "pct": 9.5
      }
     ],
-    "max_confidence": 47.9
+    "max_confidence": 47.6
    },
    "detail": {
     "matchday": 15,
@@ -65,12 +65,12 @@
       1507
      ],
      "attack": [
-      110,
-      96
+      109,
+      95
      ],
      "defense": [
-      108,
-      99
+      109,
+      100
      ],
      "form": [
       [
@@ -234,44 +234,44 @@
     "crest": "https://crests.football-data.org/582.png"
    },
    "prediction": {
-    "xg_home": 2.92,
-    "xg_away": 0.73,
+    "xg_home": 2.89,
+    "xg_away": 0.74,
     "win_probs": {
-     "home": 81.1,
-     "draw": 12.9,
-     "away": 6.0
+     "home": 80.7,
+     "draw": 13.1,
+     "away": 6.2
     },
     "over_under_15": {
-     "over": 88.4,
-     "under": 11.6
+     "over": 88.1,
+     "under": 11.9
     },
     "over_under_25": {
-     "over": 70.6,
-     "under": 29.4
+     "over": 70.1,
+     "under": 29.9
     },
     "over_under_35": {
-     "over": 49.5,
-     "under": 50.5
+     "over": 48.9,
+     "under": 51.1
     },
     "btts": {
-     "yes": 49.7,
-     "no": 50.3
+     "yes": 49.6,
+     "no": 50.4
     },
     "top_scores": [
      {
       "score": "2-0",
-      "pct": 11.1
+      "pct": 11.2
      },
      {
       "score": "3-0",
-      "pct": 10.8
+      "pct": 10.7
      },
      {
       "score": "2-1",
-      "pct": 8.1
+      "pct": 8.2
      }
     ],
-    "max_confidence": 81.1
+    "max_confidence": 80.7
    },
    "detail": {
     "matchday": 15,
@@ -282,11 +282,11 @@
       1370
      ],
      "attack": [
-      150,
+      149,
       79
      ],
      "defense": [
-      126,
+      127,
       84
      ],
      "form": [
@@ -454,11 +454,13 @@
    }
   }
  ],
- "live": [
+ "live": [],
+ "results": [
   {
    "id": 567387,
+   "utcDate": "2026-12-21T20:45:00Z",
    "league_name": "Primeira Liga",
-   "minute": null,
+   "league_emblem": "https://crests.football-data.org/PPL.png",
    "home_team": {
     "name": "Famalicão",
     "crest": "https://crests.football-data.org/5531.png"
@@ -470,32 +472,12 @@
    "score": {
     "h": 3,
     "a": 4
-   }
-  }
- ],
- "results": [
-  {
-   "id": 560701,
-   "utcDate": "2026-12-21T20:00:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Chelsea",
-    "crest": "https://crests.football-data.org/61.png"
-   },
-   "away_team": {
-    "name": "Aston Villa",
-    "crest": "https://crests.football-data.org/58.png"
-   },
-   "score": {
-    "h": 0,
-    "a": 2
    },
    "check": {
-    "pick": "home",
-    "pick_ok": false,
-    "ou_ok": false,
-    "btts_ok": false
+    "pick": "away",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
    }
   },
   {
@@ -520,6 +502,30 @@
     "pick_ok": true,
     "ou_ok": true,
     "btts_ok": true
+   }
+  },
+  {
+   "id": 560701,
+   "utcDate": "2026-12-21T20:00:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Chelsea",
+    "crest": "https://crests.football-data.org/61.png"
+   },
+   "away_team": {
+    "name": "Aston Villa",
+    "crest": "https://crests.football-data.org/58.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 2
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": false,
+    "ou_ok": false,
+    "btts_ok": false
    }
   },
   {
@@ -763,30 +769,6 @@
    }
   },
   {
-   "id": 560699,
-   "utcDate": "2026-12-20T16:30:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Arsenal",
-    "crest": "https://crests.football-data.org/57.png"
-   },
-   "away_team": {
-    "name": "Man United",
-    "crest": "https://crests.football-data.org/66.png"
-   },
-   "score": {
-    "h": 3,
-    "a": 2
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 565900,
    "utcDate": "2026-12-20T16:30:00Z",
    "league_name": "Bundesliga",
@@ -805,6 +787,30 @@
    },
    "check": {
     "pick": "away",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 560699,
+   "utcDate": "2026-12-20T16:30:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Arsenal",
+    "crest": "https://crests.football-data.org/57.png"
+   },
+   "away_team": {
+    "name": "Man United",
+    "crest": "https://crests.football-data.org/66.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 2
+   },
+   "check": {
+    "pick": "home",
     "pick_ok": true,
     "ou_ok": true,
     "btts_ok": true
@@ -907,78 +913,6 @@
    }
   },
   {
-   "id": 558488,
-   "utcDate": "2026-12-20T14:00:00Z",
-   "league_name": "Serie A",
-   "league_emblem": "https://crests.football-data.org/c111.png",
-   "home_team": {
-    "name": "Venezia FC",
-    "crest": "https://crests.football-data.org/454.png"
-   },
-   "away_team": {
-    "name": "Monza",
-    "crest": "https://crests.football-data.org/5911.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 2
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
-   "id": 560697,
-   "utcDate": "2026-12-20T14:00:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Sunderland",
-    "crest": "https://crests.football-data.org/71.png"
-   },
-   "away_team": {
-    "name": "Crystal Palace",
-    "crest": "https://crests.football-data.org/354.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 2
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": false,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
-   "id": 560693,
-   "utcDate": "2026-12-20T14:00:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Brighton Hove",
-    "crest": "https://crests.football-data.org/397.png"
-   },
-   "away_team": {
-    "name": "Ipswich Town",
-    "crest": "https://crests.football-data.org/349.png"
-   },
-   "score": {
-    "h": 4,
-    "a": 0
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 560694,
    "utcDate": "2026-12-20T14:00:00Z",
    "league_name": "Premier League",
@@ -1022,6 +956,78 @@
    "check": {
     "pick": "home",
     "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 560693,
+   "utcDate": "2026-12-20T14:00:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Brighton Hove",
+    "crest": "https://crests.football-data.org/397.png"
+   },
+   "away_team": {
+    "name": "Ipswich Town",
+    "crest": "https://crests.football-data.org/349.png"
+   },
+   "score": {
+    "h": 4,
+    "a": 0
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 558488,
+   "utcDate": "2026-12-20T14:00:00Z",
+   "league_name": "Serie A",
+   "league_emblem": "https://crests.football-data.org/c111.png",
+   "home_team": {
+    "name": "Venezia FC",
+    "crest": "https://crests.football-data.org/454.png"
+   },
+   "away_team": {
+    "name": "Monza",
+    "crest": "https://crests.football-data.org/5911.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 560697,
+   "utcDate": "2026-12-20T14:00:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Sunderland",
+    "crest": "https://crests.football-data.org/71.png"
+   },
+   "away_team": {
+    "name": "Crystal Palace",
+    "crest": "https://crests.football-data.org/354.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": false,
     "ou_ok": true,
     "btts_ok": true
    }
@@ -1291,27 +1297,27 @@
    }
   },
   {
-   "id": 564792,
+   "id": 565898,
    "utcDate": "2026-12-19T17:30:00Z",
-   "league_name": "Primera Division",
-   "league_emblem": "https://crests.football-data.org/laliga.png",
+   "league_name": "Bundesliga",
+   "league_emblem": "https://crests.football-data.org/BL1.png",
    "home_team": {
-    "name": "Osasuna",
-    "crest": "https://crests.football-data.org/79.png"
+    "name": "RB Leipzig",
+    "crest": "https://crests.football-data.org/721.png"
    },
    "away_team": {
-    "name": "Villarreal",
-    "crest": "https://crests.football-data.org/94.png"
+    "name": "Dortmund",
+    "crest": "https://crests.football-data.org/4.png"
    },
    "score": {
-    "h": 1,
-    "a": 3
+    "h": 2,
+    "a": 0
    },
    "check": {
     "pick": "away",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
+    "pick_ok": false,
+    "ou_ok": false,
+    "btts_ok": false
    }
   },
   {
@@ -1339,27 +1345,27 @@
    }
   },
   {
-   "id": 565898,
+   "id": 564792,
    "utcDate": "2026-12-19T17:30:00Z",
-   "league_name": "Bundesliga",
-   "league_emblem": "https://crests.football-data.org/BL1.png",
+   "league_name": "Primera Division",
+   "league_emblem": "https://crests.football-data.org/laliga.png",
    "home_team": {
-    "name": "RB Leipzig",
-    "crest": "https://crests.football-data.org/721.png"
+    "name": "Osasuna",
+    "crest": "https://crests.football-data.org/79.png"
    },
    "away_team": {
-    "name": "Dortmund",
-    "crest": "https://crests.football-data.org/4.png"
+    "name": "Villarreal",
+    "crest": "https://crests.football-data.org/94.png"
    },
    "score": {
-    "h": 2,
-    "a": 0
+    "h": 1,
+    "a": 3
    },
    "check": {
     "pick": "away",
-    "pick_ok": false,
-    "ou_ok": false,
-    "btts_ok": false
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
    }
   },
   {
@@ -1431,6 +1437,30 @@
     "pick": "home",
     "pick_ok": false,
     "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 560698,
+   "utcDate": "2026-12-19T15:00:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Bournemouth",
+    "crest": "https://crests.football-data.org/bournemouth.png"
+   },
+   "away_team": {
+    "name": "Coventry City",
+    "crest": "https://crests.football-data.org/1076.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": false,
+    "ou_ok": false,
     "btts_ok": true
    }
   },
@@ -1507,54 +1537,6 @@
    }
   },
   {
-   "id": 562017,
-   "utcDate": "2026-12-19T15:00:00Z",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
-   "home_team": {
-    "name": "Burnley",
-    "crest": "https://crests.football-data.org/328.png"
-   },
-   "away_team": {
-    "name": "Stoke",
-    "crest": "https://crests.football-data.org/70.png"
-   },
-   "score": {
-    "h": 3,
-    "a": 3
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": false,
-    "ou_ok": false,
-    "btts_ok": true
-   }
-  },
-  {
-   "id": 562018,
-   "utcDate": "2026-12-19T15:00:00Z",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
-   "home_team": {
-    "name": "Derby County",
-    "crest": "https://crests.football-data.org/342.png"
-   },
-   "away_team": {
-    "name": "Lincoln City",
-    "crest": "https://crests.football-data.org/1126.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 1
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": false,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 560696,
    "utcDate": "2026-12-19T15:00:00Z",
    "league_name": "Premier League",
@@ -1603,6 +1585,54 @@
    }
   },
   {
+   "id": 562017,
+   "utcDate": "2026-12-19T15:00:00Z",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "Burnley",
+    "crest": "https://crests.football-data.org/328.png"
+   },
+   "away_team": {
+    "name": "Stoke",
+    "crest": "https://crests.football-data.org/70.png"
+   },
+   "score": {
+    "h": 3,
+    "a": 3
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": false,
+    "ou_ok": false,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 562018,
+   "utcDate": "2026-12-19T15:00:00Z",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "Derby County",
+    "crest": "https://crests.football-data.org/342.png"
+   },
+   "away_team": {
+    "name": "Lincoln City",
+    "crest": "https://crests.football-data.org/1126.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
    "id": 562020,
    "utcDate": "2026-12-19T15:00:00Z",
    "league_name": "Championship",
@@ -1627,26 +1657,26 @@
    }
   },
   {
-   "id": 560698,
-   "utcDate": "2026-12-19T15:00:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
+   "id": 565896,
+   "utcDate": "2026-12-19T14:30:00Z",
+   "league_name": "Bundesliga",
+   "league_emblem": "https://crests.football-data.org/BL1.png",
    "home_team": {
-    "name": "Bournemouth",
-    "crest": "https://crests.football-data.org/bournemouth.png"
+    "name": "Leverkusen",
+    "crest": "https://crests.football-data.org/3.png"
    },
    "away_team": {
-    "name": "Coventry City",
-    "crest": "https://crests.football-data.org/1076.png"
+    "name": "Frankfurt",
+    "crest": "https://crests.football-data.org/19.png"
    },
    "score": {
-    "h": 1,
+    "h": 4,
     "a": 1
    },
    "check": {
     "pick": "home",
-    "pick_ok": false,
-    "ou_ok": false,
+    "pick_ok": true,
+    "ou_ok": true,
     "btts_ok": true
    }
   },
@@ -1723,30 +1753,6 @@
    }
   },
   {
-   "id": 565896,
-   "utcDate": "2026-12-19T14:30:00Z",
-   "league_name": "Bundesliga",
-   "league_emblem": "https://crests.football-data.org/BL1.png",
-   "home_team": {
-    "name": "Leverkusen",
-    "crest": "https://crests.football-data.org/3.png"
-   },
-   "away_team": {
-    "name": "Frankfurt",
-    "crest": "https://crests.football-data.org/19.png"
-   },
-   "score": {
-    "h": 4,
-    "a": 1
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 558480,
    "utcDate": "2026-12-19T14:00:00Z",
    "league_name": "Serie A",
@@ -1795,51 +1801,51 @@
    }
   },
   {
-   "id": 562023,
+   "id": 562024,
    "utcDate": "2026-12-19T12:30:00Z",
    "league_name": "Championship",
    "league_emblem": "https://crests.football-data.org/ELC.png",
    "home_team": {
-    "name": "Swansea",
-    "crest": "https://crests.football-data.org/72.png"
+    "name": "Watford",
+    "crest": "https://crests.football-data.org/346.png"
    },
    "away_team": {
-    "name": "Preston NE",
-    "crest": "https://crests.football-data.org/1081.png"
+    "name": "Bolton",
+    "crest": "https://crests.football-data.org/60.png"
    },
    "score": {
-    "h": 1,
-    "a": 1
+    "h": 3,
+    "a": 2
+   },
+   "check": {
+    "pick": "away",
+    "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 562022,
+   "utcDate": "2026-12-19T12:30:00Z",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "Birmingham",
+    "crest": "https://crests.football-data.org/332.png"
+   },
+   "away_team": {
+    "name": "West Ham",
+    "crest": "https://crests.football-data.org/563.png"
+   },
+   "score": {
+    "h": 0,
+    "a": 2
    },
    "check": {
     "pick": "home",
     "pick_ok": false,
     "ou_ok": false,
-    "btts_ok": true
-   }
-  },
-  {
-   "id": 560695,
-   "utcDate": "2026-12-19T12:30:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Brentford",
-    "crest": "https://crests.football-data.org/402.png"
-   },
-   "away_team": {
-    "name": "Newcastle",
-    "crest": "https://crests.football-data.org/67.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 4
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": false,
-    "ou_ok": true,
-    "btts_ok": true
+    "btts_ok": false
    }
   },
   {
@@ -1867,24 +1873,24 @@
    }
   },
   {
-   "id": 562024,
+   "id": 560695,
    "utcDate": "2026-12-19T12:30:00Z",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
    "home_team": {
-    "name": "Watford",
-    "crest": "https://crests.football-data.org/346.png"
+    "name": "Brentford",
+    "crest": "https://crests.football-data.org/402.png"
    },
    "away_team": {
-    "name": "Bolton",
-    "crest": "https://crests.football-data.org/60.png"
+    "name": "Newcastle",
+    "crest": "https://crests.football-data.org/67.png"
    },
    "score": {
-    "h": 3,
-    "a": 2
+    "h": 1,
+    "a": 4
    },
    "check": {
-    "pick": "away",
+    "pick": "home",
     "pick_ok": false,
     "ou_ok": true,
     "btts_ok": true
@@ -1915,154 +1921,34 @@
    }
   },
   {
-   "id": 562022,
+   "id": 562023,
    "utcDate": "2026-12-19T12:30:00Z",
    "league_name": "Championship",
    "league_emblem": "https://crests.football-data.org/ELC.png",
    "home_team": {
-    "name": "Birmingham",
-    "crest": "https://crests.football-data.org/332.png"
+    "name": "Swansea",
+    "crest": "https://crests.football-data.org/72.png"
    },
    "away_team": {
-    "name": "West Ham",
-    "crest": "https://crests.football-data.org/563.png"
+    "name": "Preston NE",
+    "crest": "https://crests.football-data.org/1081.png"
    },
    "score": {
-    "h": 0,
-    "a": 2
+    "h": 1,
+    "a": 1
    },
    "check": {
     "pick": "home",
     "pick_ok": false,
     "ou_ok": false,
-    "btts_ok": false
-   }
-  },
-  {
-   "id": 562021,
-   "utcDate": "2026-12-18T20:00:00Z",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
-   "home_team": {
-    "name": "West Brom",
-    "crest": "https://crests.football-data.org/74.png"
-   },
-   "away_team": {
-    "name": "Sheffield Utd",
-    "crest": "https://crests.football-data.org/356.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 0
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": false
-   }
-  },
-  {
-   "id": 558486,
-   "utcDate": "2026-12-18T19:45:00Z",
-   "league_name": "Serie A",
-   "league_emblem": "https://crests.football-data.org/c111.png",
-   "home_team": {
-    "name": "Lecce",
-    "crest": "https://crests.football-data.org/5890.png"
-   },
-   "away_team": {
-    "name": "Inter",
-    "crest": "https://crests.football-data.org/108.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 5
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
-   "id": 565894,
-   "utcDate": "2026-12-18T19:30:00Z",
-   "league_name": "Bundesliga",
-   "league_emblem": "https://crests.football-data.org/BL1.png",
-   "home_team": {
-    "name": "Bayern",
-    "crest": "https://crests.football-data.org/5.png"
-   },
-   "away_team": {
-    "name": "Bremen",
-    "crest": "https://crests.football-data.org/12.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 0
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": true,
-    "ou_ok": false,
-    "btts_ok": false
-   }
-  },
-  {
-   "id": 558794,
-   "utcDate": "2026-12-18T19:00:00Z",
-   "league_name": "Eredivisie",
-   "league_emblem": "https://crests.football-data.org/ED.png",
-   "home_team": {
-    "name": "Telstar",
-    "crest": "https://crests.football-data.org/1912.png"
-   },
-   "away_team": {
-    "name": "Willem II",
-    "crest": "https://crests.football-data.org/672.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 0
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": true,
-    "ou_ok": false,
-    "btts_ok": false
-   }
-  },
-  {
-   "id": 558482,
-   "utcDate": "2026-12-18T17:30:00Z",
-   "league_name": "Serie A",
-   "league_emblem": "https://crests.football-data.org/c111.png",
-   "home_team": {
-    "name": "Frosinone",
-    "crest": "https://crests.football-data.org/470.png"
-   },
-   "away_team": {
-    "name": "Lazio",
-    "crest": "https://crests.football-data.org/110.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 6
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": true,
-    "ou_ok": true,
     "btts_ok": true
    }
   }
  ],
  "stats": {
-  "sample": 202,
-  "pick": 43.1,
-  "ou25": 64.9,
-  "btts": 60.9
+  "sample": 203,
+  "pick": 43.3,
+  "ou25": 65.0,
+  "btts": 61.1
  }
 }
