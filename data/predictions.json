@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-23T01:51:42.571761+00:00",
+ "last_updated": "2026-12-23T06:42:49.530734+00:00",
  "total_matches": 0,
  "matches": [],
  "live": [],
@@ -77,30 +77,6 @@
    }
   },
   {
-   "id": 564788,
-   "utcDate": "2026-12-21T20:00:00Z",
-   "league_name": "Primera Division",
-   "league_emblem": "https://crests.football-data.org/laliga.png",
-   "home_team": {
-    "name": "Athletic",
-    "crest": "https://crests.football-data.org/77.png"
-   },
-   "away_team": {
-    "name": "Real Betis",
-    "crest": "https://crests.football-data.org/90.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 1
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 560701,
    "utcDate": "2026-12-21T20:00:00Z",
    "league_name": "Premier League",
@@ -122,6 +98,30 @@
     "pick_ok": false,
     "ou_ok": false,
     "btts_ok": false
+   }
+  },
+  {
+   "id": 564788,
+   "utcDate": "2026-12-21T20:00:00Z",
+   "league_name": "Primera Division",
+   "league_emblem": "https://crests.football-data.org/laliga.png",
+   "home_team": {
+    "name": "Athletic",
+    "crest": "https://crests.football-data.org/77.png"
+   },
+   "away_team": {
+    "name": "Real Betis",
+    "crest": "https://crests.football-data.org/90.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
    }
   },
   {
@@ -557,30 +557,6 @@
    }
   },
   {
-   "id": 560697,
-   "utcDate": "2026-12-20T14:00:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Sunderland",
-    "crest": "https://crests.football-data.org/71.png"
-   },
-   "away_team": {
-    "name": "Crystal Palace",
-    "crest": "https://crests.football-data.org/354.png"
-   },
-   "score": {
-    "h": 2,
-    "a": 2
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": false,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 558487,
    "utcDate": "2026-12-20T14:00:00Z",
    "league_name": "Serie A",
@@ -624,6 +600,30 @@
    "check": {
     "pick": "home",
     "pick_ok": true,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
+   "id": 560697,
+   "utcDate": "2026-12-20T14:00:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Sunderland",
+    "crest": "https://crests.football-data.org/71.png"
+   },
+   "away_team": {
+    "name": "Crystal Palace",
+    "crest": "https://crests.football-data.org/354.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": false,
     "ou_ok": true,
     "btts_ok": true
    }
