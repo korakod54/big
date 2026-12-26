@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-26T01:46:43.636513+00:00",
+ "last_updated": "2026-12-26T06:32:02.401310+00:00",
  "total_matches": 26,
  "matches": [
   {
@@ -233,223 +233,6 @@
      "hw": 0,
      "d": 0,
      "aw": 2
-    }
-   }
-  },
-  {
-   "id": 562025,
-   "utcDate": "2026-12-26T12:30:00Z",
-   "league_code": "ELC",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
-   "home_team": {
-    "name": "Bolton",
-    "crest": "https://crests.football-data.org/60.png"
-   },
-   "away_team": {
-    "name": "Burnley",
-    "crest": "https://crests.football-data.org/328.png"
-   },
-   "prediction": {
-    "xg_home": 2.32,
-    "xg_away": 1.44,
-    "win_probs": {
-     "home": 56.7,
-     "draw": 20.8,
-     "away": 22.5
-    },
-    "over_under_15": {
-     "over": 89.5,
-     "under": 10.5
-    },
-    "over_under_25": {
-     "over": 72.4,
-     "under": 27.6
-    },
-    "over_under_35": {
-     "over": 51.8,
-     "under": 48.2
-    },
-    "btts": {
-     "yes": 69.4,
-     "no": 30.6
-    },
-    "top_scores": [
-     {
-      "score": "2-1",
-      "pct": 9.0
-     },
-     {
-      "score": "1-1",
-      "pct": 8.4
-     },
-     {
-      "score": "3-1",
-      "pct": 7.0
-     }
-    ],
-    "max_confidence": 56.7
-   },
-   "detail": {
-    "matchday": 23,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1502,
-      1420
-     ],
-     "attack": [
-      112,
-      99
-     ],
-     "defense": [
-      82,
-      78
-     ],
-     "form": [
-      [
-       12,
-       5
-      ],
-      [
-       6,
-       5
-      ]
-     ],
-     "rest": [
-      7,
-      6
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "mid"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 13,
-     "pts": 30,
-     "form": [
-      "L",
-      "W",
-      "W",
-      "W",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-11T20:00:00Z",
-       "home": "Bolton",
-       "away": "Wrexham",
-       "hs": 1,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-12-05T12:30:00Z",
-       "home": "Bolton",
-       "away": "Blackburn",
-       "hs": 3,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-25T19:45:00Z",
-       "home": "Bolton",
-       "away": "West Brom",
-       "hs": 1,
-       "as": 3,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-21T15:00:00Z",
-       "home": "Bolton",
-       "away": "Portsmouth",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-31T15:00:00Z",
-       "home": "Bolton",
-       "away": "Bristol City",
-       "hs": 2,
-       "as": 3,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2026-12-29T19:45:00Z",
-      "home": "Middlesbrough",
-      "away": "Bolton",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 23,
-     "pts": 17,
-     "form": [
-      "D",
-      "L",
-      "D",
-      "D",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-12T15:00:00Z",
-       "home": "Sheffield Utd",
-       "away": "Burnley",
-       "hs": 3,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-12-09T20:00:00Z",
-       "home": "Southampton",
-       "away": "Burnley",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-28T15:00:00Z",
-       "home": "Millwall",
-       "away": "Burnley",
-       "hs": 0,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-07T15:00:00Z",
-       "home": "Cardiff",
-       "away": "Burnley",
-       "hs": 5,
-       "as": 4,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-03T19:45:00Z",
-       "home": "QPR",
-       "away": "Burnley",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      }
-     ],
-     "next": {
-      "date": "2026-12-29T19:45:00Z",
-      "home": "Burnley",
-      "away": "Lincoln City",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [],
-     "hw": 0,
-     "d": 0,
-     "aw": 0
     }
    }
   },
@@ -688,88 +471,88 @@
    }
   },
   {
-   "id": 562030,
-   "utcDate": "2026-12-26T15:00:00Z",
+   "id": 562025,
+   "utcDate": "2026-12-26T12:30:00Z",
    "league_code": "ELC",
    "league_name": "Championship",
    "league_emblem": "https://crests.football-data.org/ELC.png",
    "home_team": {
-    "name": "Wolverhampton",
-    "crest": "https://crests.football-data.org/76.png"
+    "name": "Bolton",
+    "crest": "https://crests.football-data.org/60.png"
    },
    "away_team": {
-    "name": "Swansea",
-    "crest": "https://crests.football-data.org/72.png"
+    "name": "Burnley",
+    "crest": "https://crests.football-data.org/328.png"
    },
    "prediction": {
-    "xg_home": 1.77,
-    "xg_away": 1.08,
+    "xg_home": 2.32,
+    "xg_away": 1.44,
     "win_probs": {
-     "home": 52.8,
-     "draw": 25.1,
-     "away": 22.1
+     "home": 56.7,
+     "draw": 20.8,
+     "away": 22.5
     },
     "over_under_15": {
-     "over": 78.6,
-     "under": 21.4
+     "over": 89.5,
+     "under": 10.5
     },
     "over_under_25": {
-     "over": 54.2,
-     "under": 45.8
+     "over": 72.4,
+     "under": 27.6
     },
     "over_under_35": {
-     "over": 31.9,
-     "under": 68.1
+     "over": 51.8,
+     "under": 48.2
     },
     "btts": {
-     "yes": 55.6,
-     "no": 44.4
+     "yes": 69.4,
+     "no": 30.6
     },
     "top_scores": [
      {
-      "score": "1-1",
-      "pct": 11.9
-     },
-     {
       "score": "2-1",
-      "pct": 9.8
+      "pct": 9.0
      },
      {
-      "score": "1-0",
-      "pct": 9.4
+      "score": "1-1",
+      "pct": 8.4
+     },
+     {
+      "score": "3-1",
+      "pct": 7.0
      }
     ],
-    "max_confidence": 52.8
+    "max_confidence": 56.7
    },
    "detail": {
     "matchday": 23,
     "venue": null,
     "factors": {
      "elo": [
-      1593,
-      1538
+      1502,
+      1420
      ],
      "attack": [
-      116,
-      108
+      112,
+      99
      ],
      "defense": [
-      122,
-      103
+      82,
+      78
      ],
      "form": [
       [
-       8,
+       12,
        5
       ],
       [
-       8,
+       6,
        5
       ]
      ],
      "rest": [
       7,
-      7
+      6
      ],
      "missing": [
       0,
@@ -779,120 +562,120 @@
     },
     "injuries": null,
     "home": {
-     "pos": 2,
-     "pts": 42,
+     "pos": 13,
+     "pts": 30,
      "form": [
       "L",
-      "D",
       "W",
       "W",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-12-12T15:00:00Z",
-       "home": "Wolverhampton",
-       "away": "Millwall",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-12-05T15:00:00Z",
-       "home": "Wolverhampton",
-       "away": "Southampton",
-       "hs": 4,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-24T20:00:00Z",
-       "home": "Wolverhampton",
-       "away": "Derby County",
-       "hs": 3,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-21T15:00:00Z",
-       "home": "Wolverhampton",
-       "away": "Charlton",
-       "hs": 2,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-31T15:00:00Z",
-       "home": "Wolverhampton",
-       "away": "Cardiff",
-       "hs": 3,
-       "as": 0,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2026-12-29T19:45:00Z",
-      "home": "Watford",
-      "away": "Wolverhampton",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 7,
-     "pts": 35,
-     "form": [
-      "D",
-      "D",
-      "L",
       "W",
       "W"
      ],
      "last": [
       {
-       "date": "2026-12-12T15:00:00Z",
-       "home": "Charlton",
-       "away": "Swansea",
+       "date": "2026-12-11T20:00:00Z",
+       "home": "Bolton",
+       "away": "Wrexham",
+       "hs": 1,
+       "as": 0,
+       "r": "W"
+      },
+      {
+       "date": "2026-12-05T12:30:00Z",
+       "home": "Bolton",
+       "away": "Blackburn",
+       "hs": 3,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-25T19:45:00Z",
+       "home": "Bolton",
+       "away": "West Brom",
+       "hs": 1,
+       "as": 3,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-21T15:00:00Z",
+       "home": "Bolton",
+       "away": "Portsmouth",
        "hs": 1,
        "as": 1,
        "r": "D"
       },
       {
-       "date": "2026-12-05T12:30:00Z",
-       "home": "Bristol City",
-       "away": "Swansea",
+       "date": "2026-10-31T15:00:00Z",
+       "home": "Bolton",
+       "away": "Bristol City",
        "hs": 2,
-       "as": 4,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-24T19:45:00Z",
-       "home": "Middlesbrough",
-       "away": "Swansea",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-07T15:00:00Z",
-       "home": "Birmingham",
-       "away": "Swansea",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-03T19:45:00Z",
-       "home": "Portsmouth",
-       "away": "Swansea",
-       "hs": 3,
-       "as": 1,
+       "as": 3,
        "r": "L"
       }
      ],
      "next": {
       "date": "2026-12-29T19:45:00Z",
-      "home": "Swansea",
-      "away": "QPR",
+      "home": "Middlesbrough",
+      "away": "Bolton",
+      "side": "A"
+     }
+    },
+    "away": {
+     "pos": 23,
+     "pts": 17,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "D",
+      "W"
+     ],
+     "last": [
+      {
+       "date": "2026-12-12T15:00:00Z",
+       "home": "Sheffield Utd",
+       "away": "Burnley",
+       "hs": 3,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-12-09T20:00:00Z",
+       "home": "Southampton",
+       "away": "Burnley",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      },
+      {
+       "date": "2026-11-28T15:00:00Z",
+       "home": "Millwall",
+       "away": "Burnley",
+       "hs": 0,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-07T15:00:00Z",
+       "home": "Cardiff",
+       "away": "Burnley",
+       "hs": 5,
+       "as": 4,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-03T19:45:00Z",
+       "home": "QPR",
+       "away": "Burnley",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      }
+     ],
+     "next": {
+      "date": "2026-12-29T19:45:00Z",
+      "home": "Burnley",
+      "away": "Lincoln City",
       "side": "H"
      }
     },
@@ -2509,82 +2292,82 @@
    }
   },
   {
-   "id": 562035,
+   "id": 562030,
    "utcDate": "2026-12-26T15:00:00Z",
    "league_code": "ELC",
    "league_name": "Championship",
    "league_emblem": "https://crests.football-data.org/ELC.png",
    "home_team": {
-    "name": "Preston NE",
-    "crest": "https://crests.football-data.org/1081.png"
+    "name": "Wolverhampton",
+    "crest": "https://crests.football-data.org/76.png"
    },
    "away_team": {
-    "name": "Derby County",
-    "crest": "https://crests.football-data.org/342.png"
+    "name": "Swansea",
+    "crest": "https://crests.football-data.org/72.png"
    },
    "prediction": {
-    "xg_home": 1.31,
-    "xg_away": 1.2,
+    "xg_home": 1.77,
+    "xg_away": 1.08,
     "win_probs": {
-     "home": 38.0,
-     "draw": 29.0,
-     "away": 33.0
+     "home": 52.8,
+     "draw": 25.1,
+     "away": 22.1
     },
     "over_under_15": {
-     "over": 72.4,
-     "under": 27.6
+     "over": 78.6,
+     "under": 21.4
     },
     "over_under_25": {
-     "over": 45.7,
-     "under": 54.3
+     "over": 54.2,
+     "under": 45.8
     },
     "over_under_35": {
-     "over": 24.3,
-     "under": 75.7
+     "over": 31.9,
+     "under": 68.1
     },
     "btts": {
-     "yes": 51.9,
-     "no": 48.1
+     "yes": 55.6,
+     "no": 44.4
     },
     "top_scores": [
      {
       "score": "1-1",
-      "pct": 13.8
+      "pct": 11.9
+     },
+     {
+      "score": "2-1",
+      "pct": 9.8
      },
      {
       "score": "1-0",
-      "pct": 9.7
-     },
-     {
-      "score": "0-0",
-      "pct": 9.2
+      "pct": 9.4
      }
     ],
-    "max_confidence": 38.0
+    "max_confidence": 52.8
    },
    "detail": {
     "matchday": 23,
     "venue": null,
     "factors": {
      "elo": [
-      1383,
-      1438
+      1593,
+      1538
      ],
      "attack": [
-      82,
-      83
+      116,
+      108
      ],
      "defense": [
-      88,
-      93
+      122,
+      103
      ],
      "form": [
       [
-       3,
+       8,
        5
       ],
       [
-       9,
+       8,
        5
       ]
      ],
@@ -2596,94 +2379,35 @@
       0,
       0
      ],
-     "quality": "high"
+     "quality": "mid"
     },
     "injuries": null,
     "home": {
-     "pos": 24,
-     "pts": 15,
+     "pos": 2,
+     "pts": 42,
      "form": [
-      "D",
       "L",
-      "L",
-      "D",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-12-12T12:30:00Z",
-       "home": "Preston NE",
-       "away": "Middlesbrough",
-       "hs": 1,
-       "as": 3,
-       "r": "L"
-      },
-      {
-       "date": "2026-12-09T19:45:00Z",
-       "home": "Preston NE",
-       "away": "Portsmouth",
-       "hs": 0,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-28T12:30:00Z",
-       "home": "Preston NE",
-       "away": "Norwich",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-07T15:00:00Z",
-       "home": "Preston NE",
-       "away": "Southampton",
-       "hs": 1,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-03T19:45:00Z",
-       "home": "Preston NE",
-       "away": "Sheffield Utd",
-       "hs": 2,
-       "as": 3,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2026-12-29T19:45:00Z",
-      "home": "West Brom",
-      "away": "Preston NE",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 21,
-     "pts": 19,
-     "form": [
       "D",
       "W",
       "W",
-      "D",
       "D"
      ],
      "last": [
       {
        "date": "2026-12-12T15:00:00Z",
-       "home": "Blackburn",
-       "away": "Derby County",
-       "hs": 0,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-12-05T12:30:00Z",
-       "home": "Middlesbrough",
-       "away": "Derby County",
+       "home": "Wolverhampton",
+       "away": "Millwall",
        "hs": 1,
        "as": 1,
        "r": "D"
+      },
+      {
+       "date": "2026-12-05T15:00:00Z",
+       "home": "Wolverhampton",
+       "away": "Southampton",
+       "hs": 4,
+       "as": 1,
+       "r": "W"
       },
       {
        "date": "2026-11-24T20:00:00Z",
@@ -2691,54 +2415,96 @@
        "away": "Derby County",
        "hs": 3,
        "as": 0,
-       "r": "L"
+       "r": "W"
       },
       {
-       "date": "2026-11-21T12:30:00Z",
-       "home": "Southampton",
-       "away": "Derby County",
+       "date": "2026-11-21T15:00:00Z",
+       "home": "Wolverhampton",
+       "away": "Charlton",
        "hs": 2,
-       "as": 0,
-       "r": "L"
+       "as": 1,
+       "r": "W"
       },
       {
        "date": "2026-10-31T15:00:00Z",
-       "home": "Millwall",
-       "away": "Derby County",
-       "hs": 4,
+       "home": "Wolverhampton",
+       "away": "Cardiff",
+       "hs": 3,
+       "as": 0,
+       "r": "W"
+      }
+     ],
+     "next": {
+      "date": "2026-12-29T19:45:00Z",
+      "home": "Watford",
+      "away": "Wolverhampton",
+      "side": "A"
+     }
+    },
+    "away": {
+     "pos": 7,
+     "pts": 35,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "W",
+      "W"
+     ],
+     "last": [
+      {
+       "date": "2026-12-12T15:00:00Z",
+       "home": "Charlton",
+       "away": "Swansea",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      },
+      {
+       "date": "2026-12-05T12:30:00Z",
+       "home": "Bristol City",
+       "away": "Swansea",
+       "hs": 2,
+       "as": 4,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-24T19:45:00Z",
+       "home": "Middlesbrough",
+       "away": "Swansea",
+       "hs": 2,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-07T15:00:00Z",
+       "home": "Birmingham",
+       "away": "Swansea",
+       "hs": 2,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-03T19:45:00Z",
+       "home": "Portsmouth",
+       "away": "Swansea",
+       "hs": 3,
        "as": 1,
        "r": "L"
       }
      ],
      "next": {
       "date": "2026-12-29T19:45:00Z",
-      "home": "Derby County",
-      "away": "Sheffield Utd",
+      "home": "Swansea",
+      "away": "QPR",
       "side": "H"
      }
     },
     "h2h": {
-     "rows": [
-      {
-       "date": "2026-01-17T15:00:00Z",
-       "home": "Preston NE",
-       "away": "Derby County",
-       "hs": 0,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2025-09-20T14:00:00Z",
-       "home": "Derby County",
-       "away": "Preston NE",
-       "hs": 0,
-       "as": 1,
-       "r": "W"
-      }
-     ],
-     "hw": 1,
+     "rows": [],
+     "hw": 0,
      "d": 0,
-     "aw": 1
+     "aw": 0
     }
    }
   },
@@ -3875,6 +3641,240 @@
      "hw": 0,
      "d": 0,
      "aw": 0
+    }
+   }
+  },
+  {
+   "id": 562035,
+   "utcDate": "2026-12-26T15:00:00Z",
+   "league_code": "ELC",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "Preston NE",
+    "crest": "https://crests.football-data.org/1081.png"
+   },
+   "away_team": {
+    "name": "Derby County",
+    "crest": "https://crests.football-data.org/342.png"
+   },
+   "prediction": {
+    "xg_home": 1.31,
+    "xg_away": 1.2,
+    "win_probs": {
+     "home": 38.0,
+     "draw": 29.0,
+     "away": 33.0
+    },
+    "over_under_15": {
+     "over": 72.4,
+     "under": 27.6
+    },
+    "over_under_25": {
+     "over": 45.7,
+     "under": 54.3
+    },
+    "over_under_35": {
+     "over": 24.3,
+     "under": 75.7
+    },
+    "btts": {
+     "yes": 51.9,
+     "no": 48.1
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 13.8
+     },
+     {
+      "score": "1-0",
+      "pct": 9.7
+     },
+     {
+      "score": "0-0",
+      "pct": 9.2
+     }
+    ],
+    "max_confidence": 38.0
+   },
+   "detail": {
+    "matchday": 23,
+    "venue": null,
+    "factors": {
+     "elo": [
+      1383,
+      1438
+     ],
+     "attack": [
+      82,
+      83
+     ],
+     "defense": [
+      88,
+      93
+     ],
+     "form": [
+      [
+       3,
+       5
+      ],
+      [
+       9,
+       5
+      ]
+     ],
+     "rest": [
+      7,
+      7
+     ],
+     "missing": [
+      0,
+      0
+     ],
+     "quality": "high"
+    },
+    "injuries": null,
+    "home": {
+     "pos": 24,
+     "pts": 15,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "D",
+      "D"
+     ],
+     "last": [
+      {
+       "date": "2026-12-12T12:30:00Z",
+       "home": "Preston NE",
+       "away": "Middlesbrough",
+       "hs": 1,
+       "as": 3,
+       "r": "L"
+      },
+      {
+       "date": "2026-12-09T19:45:00Z",
+       "home": "Preston NE",
+       "away": "Portsmouth",
+       "hs": 0,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-28T12:30:00Z",
+       "home": "Preston NE",
+       "away": "Norwich",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      },
+      {
+       "date": "2026-11-07T15:00:00Z",
+       "home": "Preston NE",
+       "away": "Southampton",
+       "hs": 1,
+       "as": 0,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-03T19:45:00Z",
+       "home": "Preston NE",
+       "away": "Sheffield Utd",
+       "hs": 2,
+       "as": 3,
+       "r": "L"
+      }
+     ],
+     "next": {
+      "date": "2026-12-29T19:45:00Z",
+      "home": "West Brom",
+      "away": "Preston NE",
+      "side": "A"
+     }
+    },
+    "away": {
+     "pos": 21,
+     "pts": 19,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "D",
+      "D"
+     ],
+     "last": [
+      {
+       "date": "2026-12-12T15:00:00Z",
+       "home": "Blackburn",
+       "away": "Derby County",
+       "hs": 0,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2026-12-05T12:30:00Z",
+       "home": "Middlesbrough",
+       "away": "Derby County",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      },
+      {
+       "date": "2026-11-24T20:00:00Z",
+       "home": "Wolverhampton",
+       "away": "Derby County",
+       "hs": 3,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-21T12:30:00Z",
+       "home": "Southampton",
+       "away": "Derby County",
+       "hs": 2,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-31T15:00:00Z",
+       "home": "Millwall",
+       "away": "Derby County",
+       "hs": 4,
+       "as": 1,
+       "r": "L"
+      }
+     ],
+     "next": {
+      "date": "2026-12-29T19:45:00Z",
+      "home": "Derby County",
+      "away": "Sheffield Utd",
+      "side": "H"
+     }
+    },
+    "h2h": {
+     "rows": [
+      {
+       "date": "2026-01-17T15:00:00Z",
+       "home": "Preston NE",
+       "away": "Derby County",
+       "hs": 0,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2025-09-20T14:00:00Z",
+       "home": "Derby County",
+       "away": "Preston NE",
+       "hs": 0,
+       "as": 1,
+       "r": "W"
+      }
+     ],
+     "hw": 1,
+     "d": 0,
+     "aw": 1
     }
    }
   },
