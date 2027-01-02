@@ -1,5 +1,5 @@
 {
- "last_updated": "2027-01-02T06:31:03.262323+00:00",
+ "last_updated": "2027-01-02T11:21:30.058375+00:00",
  "total_matches": 42,
  "matches": [
   {
@@ -2960,240 +2960,6 @@
    }
   },
   {
-   "id": 564799,
-   "utcDate": "2027-01-02T17:30:00Z",
-   "league_code": "PD",
-   "league_name": "Primera Division",
-   "league_emblem": "https://crests.football-data.org/laliga.png",
-   "home_team": {
-    "name": "Real Sociedad",
-    "crest": "https://crests.football-data.org/92.png"
-   },
-   "away_team": {
-    "name": "Osasuna",
-    "crest": "https://crests.football-data.org/79.png"
-   },
-   "prediction": {
-    "xg_home": 1.89,
-    "xg_away": 1.31,
-    "win_probs": {
-     "home": 50.2,
-     "draw": 24.1,
-     "away": 25.7
-    },
-    "over_under_15": {
-     "over": 83.6,
-     "under": 16.4
-    },
-    "over_under_25": {
-     "over": 61.9,
-     "under": 38.1
-    },
-    "over_under_35": {
-     "over": 39.6,
-     "under": 60.4
-    },
-    "btts": {
-     "yes": 62.7,
-     "no": 37.3
-    },
-    "top_scores": [
-     {
-      "score": "1-1",
-      "pct": 10.9
-     },
-     {
-      "score": "2-1",
-      "pct": 9.5
-     },
-     {
-      "score": "2-0",
-      "pct": 7.3
-     }
-    ],
-    "max_confidence": 50.2
-   },
-   "detail": {
-    "matchday": 18,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1469,
-      1410
-     ],
-     "attack": [
-      104,
-      79
-     ],
-     "defense": [
-      80,
-      88
-     ],
-     "form": [
-      [
-       3,
-       5
-      ],
-      [
-       7,
-       5
-      ]
-     ],
-     "rest": [
-      13,
-      14
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "high"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 8,
-     "pts": 25,
-     "form": [
-      "L",
-      "W",
-      "L",
-      "L",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-13T17:30:00Z",
-       "home": "Real Sociedad",
-       "away": "Getafe",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-12-02T18:00:00Z",
-       "home": "Real Sociedad",
-       "away": "Real Madrid",
-       "hs": 0,
-       "as": 4,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-29T20:00:00Z",
-       "home": "Real Sociedad",
-       "away": "Sevilla FC",
-       "hs": 2,
-       "as": 4,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-08T15:15:00Z",
-       "home": "Real Sociedad",
-       "away": "Rayo Vallecano",
-       "hs": 1,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-25T17:30:00Z",
-       "home": "Real Sociedad",
-       "away": "Levante",
-       "hs": 2,
-       "as": 1,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2027-01-10T13:00:00Z",
-      "home": "Alavés",
-      "away": "Real Sociedad",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 14,
-     "pts": 19,
-     "form": [
-      "L",
-      "L",
-      "W",
-      "D",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-13T20:00:00Z",
-       "home": "Real Madrid",
-       "away": "Osasuna",
-       "hs": 5,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-29T13:00:00Z",
-       "home": "Valencia",
-       "away": "Osasuna",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-02T20:00:00Z",
-       "home": "Deportivo",
-       "away": "Osasuna",
-       "hs": 2,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-26T20:00:00Z",
-       "home": "Sevilla FC",
-       "away": "Osasuna",
-       "hs": 2,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-11T16:30:00Z",
-       "home": "Real Betis",
-       "away": "Osasuna",
-       "hs": 5,
-       "as": 2,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2027-01-10T20:00:00Z",
-      "home": "Osasuna",
-      "away": "Barça",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [
-      {
-       "date": "2026-03-15T20:00:00Z",
-       "home": "Real Sociedad",
-       "away": "Osasuna",
-       "hs": 3,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2025-11-22T17:30:00Z",
-       "home": "Osasuna",
-       "away": "Real Sociedad",
-       "hs": 1,
-       "as": 3,
-       "r": "W"
-      }
-     ],
-     "hw": 2,
-     "d": 0,
-     "aw": 0
-    }
-   }
-  },
-  {
    "id": 560722,
    "utcDate": "2027-01-02T17:30:00Z",
    "league_code": "PL",
@@ -3428,6 +3194,240 @@
    }
   },
   {
+   "id": 564799,
+   "utcDate": "2027-01-02T17:30:00Z",
+   "league_code": "PD",
+   "league_name": "Primera Division",
+   "league_emblem": "https://crests.football-data.org/laliga.png",
+   "home_team": {
+    "name": "Real Sociedad",
+    "crest": "https://crests.football-data.org/92.png"
+   },
+   "away_team": {
+    "name": "Osasuna",
+    "crest": "https://crests.football-data.org/79.png"
+   },
+   "prediction": {
+    "xg_home": 1.89,
+    "xg_away": 1.31,
+    "win_probs": {
+     "home": 50.2,
+     "draw": 24.1,
+     "away": 25.7
+    },
+    "over_under_15": {
+     "over": 83.6,
+     "under": 16.4
+    },
+    "over_under_25": {
+     "over": 61.9,
+     "under": 38.1
+    },
+    "over_under_35": {
+     "over": 39.6,
+     "under": 60.4
+    },
+    "btts": {
+     "yes": 62.7,
+     "no": 37.3
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 10.9
+     },
+     {
+      "score": "2-1",
+      "pct": 9.5
+     },
+     {
+      "score": "2-0",
+      "pct": 7.3
+     }
+    ],
+    "max_confidence": 50.2
+   },
+   "detail": {
+    "matchday": 18,
+    "venue": null,
+    "factors": {
+     "elo": [
+      1469,
+      1410
+     ],
+     "attack": [
+      104,
+      79
+     ],
+     "defense": [
+      80,
+      88
+     ],
+     "form": [
+      [
+       3,
+       5
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "rest": [
+      13,
+      14
+     ],
+     "missing": [
+      0,
+      0
+     ],
+     "quality": "high"
+    },
+    "injuries": null,
+    "home": {
+     "pos": 8,
+     "pts": 25,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-12-13T17:30:00Z",
+       "home": "Real Sociedad",
+       "away": "Getafe",
+       "hs": 2,
+       "as": 0,
+       "r": "W"
+      },
+      {
+       "date": "2026-12-02T18:00:00Z",
+       "home": "Real Sociedad",
+       "away": "Real Madrid",
+       "hs": 0,
+       "as": 4,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-29T20:00:00Z",
+       "home": "Real Sociedad",
+       "away": "Sevilla FC",
+       "hs": 2,
+       "as": 4,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-08T15:15:00Z",
+       "home": "Real Sociedad",
+       "away": "Rayo Vallecano",
+       "hs": 1,
+       "as": 0,
+       "r": "W"
+      },
+      {
+       "date": "2026-10-25T17:30:00Z",
+       "home": "Real Sociedad",
+       "away": "Levante",
+       "hs": 2,
+       "as": 1,
+       "r": "W"
+      }
+     ],
+     "next": {
+      "date": "2027-01-10T13:00:00Z",
+      "home": "Alavés",
+      "away": "Real Sociedad",
+      "side": "A"
+     }
+    },
+    "away": {
+     "pos": 14,
+     "pts": 19,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "D",
+      "W"
+     ],
+     "last": [
+      {
+       "date": "2026-12-13T20:00:00Z",
+       "home": "Real Madrid",
+       "away": "Osasuna",
+       "hs": 5,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-29T13:00:00Z",
+       "home": "Valencia",
+       "away": "Osasuna",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      },
+      {
+       "date": "2026-11-02T20:00:00Z",
+       "home": "Deportivo",
+       "away": "Osasuna",
+       "hs": 2,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-26T20:00:00Z",
+       "home": "Sevilla FC",
+       "away": "Osasuna",
+       "hs": 2,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-11T16:30:00Z",
+       "home": "Real Betis",
+       "away": "Osasuna",
+       "hs": 5,
+       "as": 2,
+       "r": "L"
+      }
+     ],
+     "next": {
+      "date": "2027-01-10T20:00:00Z",
+      "home": "Osasuna",
+      "away": "Barça",
+      "side": "H"
+     }
+    },
+    "h2h": {
+     "rows": [
+      {
+       "date": "2026-03-15T20:00:00Z",
+       "home": "Real Sociedad",
+       "away": "Osasuna",
+       "hs": 3,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2025-11-22T17:30:00Z",
+       "home": "Osasuna",
+       "away": "Real Sociedad",
+       "hs": 1,
+       "as": 3,
+       "r": "W"
+      }
+     ],
+     "hw": 2,
+     "d": 0,
+     "aw": 0
+    }
+   }
+  },
+  {
    "id": 558475,
    "utcDate": "2027-01-02T19:45:00Z",
    "league_code": "SA",
@@ -3633,6 +3633,223 @@
       "date": "2027-01-05T19:45:00Z",
       "home": "Milan",
       "away": "Fiorentina",
+      "side": "H"
+     }
+    },
+    "h2h": {
+     "rows": [],
+     "hw": 0,
+     "d": 0,
+     "aw": 0
+    }
+   }
+  },
+  {
+   "id": 559588,
+   "utcDate": "2027-01-02T20:00:00Z",
+   "league_code": "FL1",
+   "league_name": "Ligue 1",
+   "league_emblem": "https://crests.football-data.org/FL1.png",
+   "home_team": {
+    "name": "Troyes",
+    "crest": "https://crests.football-data.org/531.png"
+   },
+   "away_team": {
+    "name": "Stade Rennais",
+    "crest": "https://crests.football-data.org/529.png"
+   },
+   "prediction": {
+    "xg_home": 1.5,
+    "xg_away": 2.06,
+    "win_probs": {
+     "home": 27.5,
+     "draw": 22.7,
+     "away": 49.8
+    },
+    "over_under_15": {
+     "over": 87.7,
+     "under": 12.3
+    },
+    "over_under_25": {
+     "over": 69.0,
+     "under": 31.0
+    },
+    "over_under_35": {
+     "over": 47.6,
+     "under": 52.4
+    },
+    "btts": {
+     "yes": 68.5,
+     "no": 31.5
+    },
+    "top_scores": [
+     {
+      "score": "1-1",
+      "pct": 9.5
+     },
+     {
+      "score": "1-2",
+      "pct": 9.0
+     },
+     {
+      "score": "2-2",
+      "pct": 6.8
+     }
+    ],
+    "max_confidence": 49.8
+   },
+   "detail": {
+    "matchday": 15,
+    "venue": null,
+    "factors": {
+     "elo": [
+      1445,
+      1573
+     ],
+     "attack": [
+      80,
+      136
+     ],
+     "defense": [
+      92,
+      80
+     ],
+     "form": [
+      [
+       6,
+       5
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "rest": [
+      14,
+      14
+     ],
+     "missing": [
+      0,
+      0
+     ],
+     "quality": "mid"
+    },
+    "injuries": null,
+    "home": {
+     "pos": 14,
+     "pts": 14,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-12-06T14:00:00Z",
+       "home": "Troyes",
+       "away": "Olympique Lyon",
+       "hs": 1,
+       "as": 2,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-20T19:45:00Z",
+       "home": "Troyes",
+       "away": "Le Havre",
+       "hs": 3,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2026-10-31T19:45:00Z",
+       "home": "Troyes",
+       "away": "Le Mans",
+       "hs": 2,
+       "as": 0,
+       "r": "W"
+      },
+      {
+       "date": "2026-10-17T18:45:00Z",
+       "home": "Troyes",
+       "away": "RC Lens",
+       "hs": 1,
+       "as": 3,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-11T18:45:00Z",
+       "home": "Troyes",
+       "away": "Marseille",
+       "hs": 0,
+       "as": 2,
+       "r": "L"
+      }
+     ],
+     "next": {
+      "date": "2027-01-16T19:45:00Z",
+      "home": "Auxerre",
+      "away": "Troyes",
+      "side": "A"
+     }
+    },
+    "away": {
+     "pos": 6,
+     "pts": 23,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "D",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-11-29T16:15:00Z",
+       "home": "Toulouse",
+       "away": "Stade Rennais",
+       "hs": 3,
+       "as": 2,
+       "r": "L"
+      },
+      {
+       "date": "2026-11-22T16:15:00Z",
+       "home": "Lorient",
+       "away": "Stade Rennais",
+       "hs": 1,
+       "as": 1,
+       "r": "D"
+      },
+      {
+       "date": "2026-10-30T18:00:00Z",
+       "home": "Nice",
+       "away": "Stade Rennais",
+       "hs": 5,
+       "as": 2,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-18T15:15:00Z",
+       "home": "Paris FC",
+       "away": "Stade Rennais",
+       "hs": 4,
+       "as": 3,
+       "r": "L"
+      },
+      {
+       "date": "2026-09-19T18:45:00Z",
+       "home": "Olympique Lyon",
+       "away": "Stade Rennais",
+       "hs": 4,
+       "as": 0,
+       "r": "L"
+      }
+     ],
+     "next": {
+      "date": "2027-01-16T19:45:00Z",
+      "home": "Stade Rennais",
+      "away": "RC Lens",
       "side": "H"
      }
     },
@@ -4343,223 +4560,6 @@
      "hw": 0,
      "d": 1,
      "aw": 1
-    }
-   }
-  },
-  {
-   "id": 559588,
-   "utcDate": "2027-01-02T20:00:00Z",
-   "league_code": "FL1",
-   "league_name": "Ligue 1",
-   "league_emblem": "https://crests.football-data.org/FL1.png",
-   "home_team": {
-    "name": "Troyes",
-    "crest": "https://crests.football-data.org/531.png"
-   },
-   "away_team": {
-    "name": "Stade Rennais",
-    "crest": "https://crests.football-data.org/529.png"
-   },
-   "prediction": {
-    "xg_home": 1.5,
-    "xg_away": 2.06,
-    "win_probs": {
-     "home": 27.5,
-     "draw": 22.7,
-     "away": 49.8
-    },
-    "over_under_15": {
-     "over": 87.7,
-     "under": 12.3
-    },
-    "over_under_25": {
-     "over": 69.0,
-     "under": 31.0
-    },
-    "over_under_35": {
-     "over": 47.6,
-     "under": 52.4
-    },
-    "btts": {
-     "yes": 68.5,
-     "no": 31.5
-    },
-    "top_scores": [
-     {
-      "score": "1-1",
-      "pct": 9.5
-     },
-     {
-      "score": "1-2",
-      "pct": 9.0
-     },
-     {
-      "score": "2-2",
-      "pct": 6.8
-     }
-    ],
-    "max_confidence": 49.8
-   },
-   "detail": {
-    "matchday": 15,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1445,
-      1573
-     ],
-     "attack": [
-      80,
-      136
-     ],
-     "defense": [
-      92,
-      80
-     ],
-     "form": [
-      [
-       6,
-       5
-      ],
-      [
-       7,
-       5
-      ]
-     ],
-     "rest": [
-      14,
-      14
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "mid"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 14,
-     "pts": 14,
-     "form": [
-      "W",
-      "L",
-      "L",
-      "W",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-06T14:00:00Z",
-       "home": "Troyes",
-       "away": "Olympique Lyon",
-       "hs": 1,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-20T19:45:00Z",
-       "home": "Troyes",
-       "away": "Le Havre",
-       "hs": 3,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-31T19:45:00Z",
-       "home": "Troyes",
-       "away": "Le Mans",
-       "hs": 2,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-17T18:45:00Z",
-       "home": "Troyes",
-       "away": "RC Lens",
-       "hs": 1,
-       "as": 3,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-11T18:45:00Z",
-       "home": "Troyes",
-       "away": "Marseille",
-       "hs": 0,
-       "as": 2,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2027-01-16T19:45:00Z",
-      "home": "Auxerre",
-      "away": "Troyes",
-      "side": "A"
-     }
-    },
-    "away": {
-     "pos": 6,
-     "pts": 23,
-     "form": [
-      "W",
-      "W",
-      "L",
-      "D",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-11-29T16:15:00Z",
-       "home": "Toulouse",
-       "away": "Stade Rennais",
-       "hs": 3,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-11-22T16:15:00Z",
-       "home": "Lorient",
-       "away": "Stade Rennais",
-       "hs": 1,
-       "as": 1,
-       "r": "D"
-      },
-      {
-       "date": "2026-10-30T18:00:00Z",
-       "home": "Nice",
-       "away": "Stade Rennais",
-       "hs": 5,
-       "as": 2,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-18T15:15:00Z",
-       "home": "Paris FC",
-       "away": "Stade Rennais",
-       "hs": 4,
-       "as": 3,
-       "r": "L"
-      },
-      {
-       "date": "2026-09-19T18:45:00Z",
-       "home": "Olympique Lyon",
-       "away": "Stade Rennais",
-       "hs": 4,
-       "as": 0,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2027-01-16T19:45:00Z",
-      "home": "Stade Rennais",
-      "away": "RC Lens",
-      "side": "H"
-     }
-    },
-    "h2h": {
-     "rows": [],
-     "hw": 0,
-     "d": 0,
-     "aw": 0
     }
    }
   },
@@ -5977,8 +5977,8 @@
      "under": 21.8
     },
     "over_under_25": {
-     "over": 54.0,
-     "under": 46.0
+     "over": 54.1,
+     "under": 45.9
     },
     "over_under_35": {
      "over": 31.7,
@@ -6870,240 +6870,6 @@
    }
   },
   {
-   "id": 559591,
-   "utcDate": "2027-01-03T16:15:00Z",
-   "league_code": "FL1",
-   "league_name": "Ligue 1",
-   "league_emblem": "https://crests.football-data.org/FL1.png",
-   "home_team": {
-    "name": "Paris FC",
-    "crest": "https://crests.football-data.org/1045.png"
-   },
-   "away_team": {
-    "name": "Le Havre",
-    "crest": "https://crests.football-data.org/533.png"
-   },
-   "prediction": {
-    "xg_home": 1.91,
-    "xg_away": 0.82,
-    "win_probs": {
-     "home": 62.3,
-     "draw": 23.1,
-     "away": 14.6
-    },
-    "over_under_15": {
-     "over": 76.4,
-     "under": 23.6
-    },
-    "over_under_25": {
-     "over": 51.3,
-     "under": 48.7
-    },
-    "over_under_35": {
-     "over": 29.1,
-     "under": 70.9
-    },
-    "btts": {
-     "yes": 48.4,
-     "no": 51.6
-    },
-    "top_scores": [
-     {
-      "score": "2-0",
-      "pct": 11.9
-     },
-     {
-      "score": "1-0",
-      "pct": 11.7
-     },
-     {
-      "score": "1-1",
-      "pct": 11.0
-     }
-    ],
-    "max_confidence": 62.3
-   },
-   "detail": {
-    "matchday": 15,
-    "venue": null,
-    "factors": {
-     "elo": [
-      1571,
-      1371
-     ],
-     "attack": [
-      100,
-      80
-     ],
-     "defense": [
-      122,
-      87
-     ],
-     "form": [
-      [
-       7,
-       5
-      ],
-      [
-       6,
-       5
-      ]
-     ],
-     "rest": [
-      14,
-      14
-     ],
-     "missing": [
-      0,
-      0
-     ],
-     "quality": "high"
-    },
-    "injuries": null,
-    "home": {
-     "pos": 3,
-     "pts": 24,
-     "form": [
-      "L",
-      "D",
-      "L",
-      "W",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05T19:45:00Z",
-       "home": "Paris FC",
-       "away": "Le Mans",
-       "hs": 0,
-       "as": 0,
-       "r": "D"
-      },
-      {
-       "date": "2026-11-22T14:00:00Z",
-       "home": "Paris FC",
-       "away": "Angers SCO",
-       "hs": 4,
-       "as": 0,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-01T16:15:00Z",
-       "home": "Paris FC",
-       "away": "Monaco",
-       "hs": 3,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-10-18T15:15:00Z",
-       "home": "Paris FC",
-       "away": "Stade Rennais",
-       "hs": 4,
-       "as": 3,
-       "r": "W"
-      },
-      {
-       "date": "2026-09-19T15:15:00Z",
-       "home": "Paris FC",
-       "away": "Strasbourg",
-       "hs": 2,
-       "as": 1,
-       "r": "W"
-      }
-     ],
-     "next": {
-      "date": "2027-01-17T14:00:00Z",
-      "home": "Paris FC",
-      "away": "Toulouse",
-      "side": "H"
-     }
-    },
-    "away": {
-     "pos": 18,
-     "pts": 8,
-     "form": [
-      "W",
-      "W",
-      "L",
-      "L",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05T19:45:00Z",
-       "home": "RC Lens",
-       "away": "Le Havre",
-       "hs": 0,
-       "as": 1,
-       "r": "W"
-      },
-      {
-       "date": "2026-11-20T19:45:00Z",
-       "home": "Troyes",
-       "away": "Le Havre",
-       "hs": 3,
-       "as": 1,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-25T16:15:00Z",
-       "home": "Marseille",
-       "away": "Le Havre",
-       "hs": 4,
-       "as": 3,
-       "r": "L"
-      },
-      {
-       "date": "2026-10-10T15:15:00Z",
-       "home": "Lille",
-       "away": "Le Havre",
-       "hs": 1,
-       "as": 0,
-       "r": "L"
-      },
-      {
-       "date": "2026-09-19T18:45:00Z",
-       "home": "Toulouse",
-       "away": "Le Havre",
-       "hs": 3,
-       "as": 2,
-       "r": "L"
-      }
-     ],
-     "next": {
-      "date": "2027-01-16T19:45:00Z",
-      "home": "Nice",
-      "away": "Le Havre",
-      "side": "A"
-     }
-    },
-    "h2h": {
-     "rows": [
-      {
-       "date": "2026-03-22T16:15:00Z",
-       "home": "Paris FC",
-       "away": "Le Havre",
-       "hs": 3,
-       "as": 2,
-       "r": "W"
-      },
-      {
-       "date": "2025-12-07T16:15:00Z",
-       "home": "Le Havre",
-       "away": "Paris FC",
-       "hs": 0,
-       "as": 0,
-       "r": "D"
-      }
-     ],
-     "hw": 1,
-     "d": 1,
-     "aw": 0
-    }
-   }
-  },
-  {
    "id": 559593,
    "utcDate": "2027-01-03T16:15:00Z",
    "league_code": "FL1",
@@ -7334,6 +7100,240 @@
      "hw": 0,
      "d": 0,
      "aw": 2
+    }
+   }
+  },
+  {
+   "id": 559591,
+   "utcDate": "2027-01-03T16:15:00Z",
+   "league_code": "FL1",
+   "league_name": "Ligue 1",
+   "league_emblem": "https://crests.football-data.org/FL1.png",
+   "home_team": {
+    "name": "Paris FC",
+    "crest": "https://crests.football-data.org/1045.png"
+   },
+   "away_team": {
+    "name": "Le Havre",
+    "crest": "https://crests.football-data.org/533.png"
+   },
+   "prediction": {
+    "xg_home": 1.91,
+    "xg_away": 0.82,
+    "win_probs": {
+     "home": 62.3,
+     "draw": 23.1,
+     "away": 14.6
+    },
+    "over_under_15": {
+     "over": 76.4,
+     "under": 23.6
+    },
+    "over_under_25": {
+     "over": 51.3,
+     "under": 48.7
+    },
+    "over_under_35": {
+     "over": 29.1,
+     "under": 70.9
+    },
+    "btts": {
+     "yes": 48.4,
+     "no": 51.6
+    },
+    "top_scores": [
+     {
+      "score": "2-0",
+      "pct": 11.9
+     },
+     {
+      "score": "1-0",
+      "pct": 11.7
+     },
+     {
+      "score": "1-1",
+      "pct": 11.0
+     }
+    ],
+    "max_confidence": 62.3
+   },
+   "detail": {
+    "matchday": 15,
+    "venue": null,
+    "factors": {
+     "elo": [
+      1571,
+      1371
+     ],
+     "attack": [
+      100,
+      80
+     ],
+     "defense": [
+      122,
+      87
+     ],
+     "form": [
+      [
+       7,
+       5
+      ],
+      [
+       6,
+       5
+      ]
+     ],
+     "rest": [
+      14,
+      14
+     ],
+     "missing": [
+      0,
+      0
+     ],
+     "quality": "high"
+    },
+    "injuries": null,
+    "home": {
+     "pos": 3,
+     "pts": 24,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "W",
+      "W"
+     ],
+     "last": [
+      {
+       "date": "2026-12-05T19:45:00Z",
+       "home": "Paris FC",
+       "away": "Le Mans",
+       "hs": 0,
+       "as": 0,
+       "r": "D"
+      },
+      {
+       "date": "2026-11-22T14:00:00Z",
+       "home": "Paris FC",
+       "away": "Angers SCO",
+       "hs": 4,
+       "as": 0,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-01T16:15:00Z",
+       "home": "Paris FC",
+       "away": "Monaco",
+       "hs": 3,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2026-10-18T15:15:00Z",
+       "home": "Paris FC",
+       "away": "Stade Rennais",
+       "hs": 4,
+       "as": 3,
+       "r": "W"
+      },
+      {
+       "date": "2026-09-19T15:15:00Z",
+       "home": "Paris FC",
+       "away": "Strasbourg",
+       "hs": 2,
+       "as": 1,
+       "r": "W"
+      }
+     ],
+     "next": {
+      "date": "2027-01-17T14:00:00Z",
+      "home": "Paris FC",
+      "away": "Toulouse",
+      "side": "H"
+     }
+    },
+    "away": {
+     "pos": 18,
+     "pts": 8,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-12-05T19:45:00Z",
+       "home": "RC Lens",
+       "away": "Le Havre",
+       "hs": 0,
+       "as": 1,
+       "r": "W"
+      },
+      {
+       "date": "2026-11-20T19:45:00Z",
+       "home": "Troyes",
+       "away": "Le Havre",
+       "hs": 3,
+       "as": 1,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-25T16:15:00Z",
+       "home": "Marseille",
+       "away": "Le Havre",
+       "hs": 4,
+       "as": 3,
+       "r": "L"
+      },
+      {
+       "date": "2026-10-10T15:15:00Z",
+       "home": "Lille",
+       "away": "Le Havre",
+       "hs": 1,
+       "as": 0,
+       "r": "L"
+      },
+      {
+       "date": "2026-09-19T18:45:00Z",
+       "home": "Toulouse",
+       "away": "Le Havre",
+       "hs": 3,
+       "as": 2,
+       "r": "L"
+      }
+     ],
+     "next": {
+      "date": "2027-01-16T19:45:00Z",
+      "home": "Nice",
+      "away": "Le Havre",
+      "side": "A"
+     }
+    },
+    "h2h": {
+     "rows": [
+      {
+       "date": "2026-03-22T16:15:00Z",
+       "home": "Paris FC",
+       "away": "Le Havre",
+       "hs": 3,
+       "as": 2,
+       "r": "W"
+      },
+      {
+       "date": "2025-12-07T16:15:00Z",
+       "home": "Le Havre",
+       "away": "Paris FC",
+       "hs": 0,
+       "as": 0,
+       "r": "D"
+      }
+     ],
+     "hw": 1,
+     "d": 1,
+     "aw": 0
     }
    }
   },
@@ -9661,6 +9661,30 @@
    }
   },
   {
+   "id": 562053,
+   "utcDate": "2027-01-01T15:00:00Z",
+   "league_name": "Championship",
+   "league_emblem": "https://crests.football-data.org/ELC.png",
+   "home_team": {
+    "name": "Derby County",
+    "crest": "https://crests.football-data.org/342.png"
+   },
+   "away_team": {
+    "name": "Blackburn",
+    "crest": "https://crests.football-data.org/59.png"
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": false
+   }
+  },
+  {
    "id": 562049,
    "utcDate": "2027-01-01T15:00:00Z",
    "league_name": "Championship",
@@ -9757,27 +9781,27 @@
    }
   },
   {
-   "id": 562053,
+   "id": 562058,
    "utcDate": "2027-01-01T15:00:00Z",
    "league_name": "Championship",
    "league_emblem": "https://crests.football-data.org/ELC.png",
    "home_team": {
-    "name": "Derby County",
-    "crest": "https://crests.football-data.org/342.png"
+    "name": "Wrexham",
+    "crest": "https://crests.football-data.org/404.png"
    },
    "away_team": {
-    "name": "Blackburn",
-    "crest": "https://crests.football-data.org/59.png"
+    "name": "Bolton",
+    "crest": "https://crests.football-data.org/60.png"
    },
    "score": {
     "h": 1,
-    "a": 1
+    "a": 2
    },
    "check": {
     "pick": "home",
     "pick_ok": false,
     "ou_ok": true,
-    "btts_ok": false
+    "btts_ok": true
    }
   },
   {
@@ -9877,30 +9901,6 @@
    }
   },
   {
-   "id": 562058,
-   "utcDate": "2027-01-01T15:00:00Z",
-   "league_name": "Championship",
-   "league_emblem": "https://crests.football-data.org/ELC.png",
-   "home_team": {
-    "name": "Wrexham",
-    "crest": "https://crests.football-data.org/404.png"
-   },
-   "away_team": {
-    "name": "Bolton",
-    "crest": "https://crests.football-data.org/60.png"
-   },
-   "score": {
-    "h": 1,
-    "a": 2
-   },
-   "check": {
-    "pick": "home",
-    "pick_ok": false,
-    "ou_ok": true,
-    "btts_ok": true
-   }
-  },
-  {
    "id": 562059,
    "utcDate": "2027-01-01T12:30:00Z",
    "league_name": "Championship",
@@ -9949,6 +9949,30 @@
    }
   },
   {
+   "id": 560714,
+   "utcDate": "2026-12-30T20:15:00Z",
+   "league_name": "Premier League",
+   "league_emblem": "https://crests.football-data.org/PL.png",
+   "home_team": {
+    "name": "Aston Villa",
+    "crest": "https://crests.football-data.org/58.png"
+   },
+   "away_team": {
+    "name": "Liverpool",
+    "crest": "https://crests.football-data.org/64.png"
+   },
+   "score": {
+    "h": 2,
+    "a": 5
+   },
+   "check": {
+    "pick": "home",
+    "pick_ok": false,
+    "ou_ok": true,
+    "btts_ok": true
+   }
+  },
+  {
    "id": 567400,
    "utcDate": "2026-12-30T20:15:00Z",
    "league_name": "Primeira Liga",
@@ -9973,25 +9997,25 @@
    }
   },
   {
-   "id": 560714,
-   "utcDate": "2026-12-30T20:15:00Z",
+   "id": 560713,
+   "utcDate": "2026-12-30T19:30:00Z",
    "league_name": "Premier League",
    "league_emblem": "https://crests.football-data.org/PL.png",
    "home_team": {
-    "name": "Aston Villa",
-    "crest": "https://crests.football-data.org/58.png"
+    "name": "Coventry City",
+    "crest": "https://crests.football-data.org/1076.png"
    },
    "away_team": {
-    "name": "Liverpool",
-    "crest": "https://crests.football-data.org/64.png"
+    "name": "Brentford",
+    "crest": "https://crests.football-data.org/402.png"
    },
    "score": {
-    "h": 2,
-    "a": 5
+    "h": 1,
+    "a": 3
    },
    "check": {
-    "pick": "home",
-    "pick_ok": false,
+    "pick": "away",
+    "pick_ok": true,
     "ou_ok": true,
     "btts_ok": true
    }
@@ -10021,27 +10045,27 @@
    }
   },
   {
-   "id": 560713,
+   "id": 560721,
    "utcDate": "2026-12-30T19:30:00Z",
    "league_name": "Premier League",
    "league_emblem": "https://crests.football-data.org/PL.png",
    "home_team": {
-    "name": "Coventry City",
-    "crest": "https://crests.football-data.org/1076.png"
+    "name": "Crystal Palace",
+    "crest": "https://crests.football-data.org/354.png"
    },
    "away_team": {
-    "name": "Brentford",
-    "crest": "https://crests.football-data.org/402.png"
+    "name": "Bournemouth",
+    "crest": "https://crests.football-data.org/bournemouth.png"
    },
    "score": {
-    "h": 1,
-    "a": 3
+    "h": 0,
+    "a": 2
    },
    "check": {
     "pick": "away",
     "pick_ok": true,
-    "ou_ok": true,
-    "btts_ok": true
+    "ou_ok": false,
+    "btts_ok": false
    }
   },
   {
@@ -10083,30 +10107,6 @@
    },
    "score": {
     "h": 1,
-    "a": 2
-   },
-   "check": {
-    "pick": "away",
-    "pick_ok": true,
-    "ou_ok": false,
-    "btts_ok": false
-   }
-  },
-  {
-   "id": 560721,
-   "utcDate": "2026-12-30T19:30:00Z",
-   "league_name": "Premier League",
-   "league_emblem": "https://crests.football-data.org/PL.png",
-   "home_team": {
-    "name": "Crystal Palace",
-    "crest": "https://crests.football-data.org/354.png"
-   },
-   "away_team": {
-    "name": "Bournemouth",
-    "crest": "https://crests.football-data.org/bournemouth.png"
-   },
-   "score": {
-    "h": 0,
     "a": 2
    },
    "check": {
